@@ -1,8 +1,8 @@
 {
   "is_sample": false,
   "source": "Yahoo Finance Kursdaten + Google News RSS Kontext",
-  "generated_at_utc": "2026-11-28T22:22:08+00:00",
-  "generated_at_vienna": "28.11.2026, 23:22 Uhr",
+  "generated_at_utc": "2026-11-29T12:56:16+00:00",
+  "generated_at_vienna": "29.11.2026, 13:56 Uhr",
   "market_mood_internal": "risk-on",
   "assets": [
     {
@@ -390,37 +390,37 @@
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
-          "Regulierung"
+          "China/EM"
         ],
         "bullets": [
           "Der Kurs ist deutlich gestiegen: +1.09 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: Regulierung.",
-          "Wichtigste gefundene Headlines: Ocugen Aktie: Nasdaq lässt die Notierung vorerst in Ruhe - Börse Express | S&P 500 verzeichnet stärkste Thanksgiving-Rallye seit 2008: Wie geht es weiter? - BeInCrypto."
+          "Gefundene Nachrichten-Themen: China/EM.",
+          "Wichtigste gefundene Headlines: MSCI World aktuell | Index | Stand | Kurs | (A3DR38,GB00BJDQQQ59) - Finanzen.net | IncomeShares Nasdaq 100 Options ETP | XS2875105608 | A4A50Q - extraETF."
         ],
         "headlines": [
           {
-            "title": "Ocugen Aktie: Nasdaq lässt die Notierung vorerst in Ruhe - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWVpHMnRRMkF1OHNJMHhzRFAxQjU1QUUyLTc5d21RMUdCbWlORlJhM0tCSExSdTRmcGJnT2JuR2w4QVBuSk8yTk5XS1Q4TUozZE9jdDcxNG90U2dFcGFiOWZqcG9MLW9tS0thb195d01vWjd0Tm1nUE9XQldxejg2NThZeGo3WW50LWF5RndyT0xXRkxmelAwY1FrdlVzcGhVREpWel9PVk5GcFFG?oc=5",
-            "source": "Börse Express",
-            "published": "27.11., 07:15"
+            "title": "MSCI World aktuell | Index | Stand | Kurs | (A3DR38,GB00BJDQQQ59) - Finanzen.net",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81b1RKWWVtVTlINjA5b1FUZXhXWHRQazNFMG85UkI3enk0eTF0OEUwMU9OVHA2YmdzeEhGQlNqX3JUQzBYSkVIZ1doSVkwb1VqUHJn?oc=5",
+            "source": "Finanzen.net",
+            "published": "27.11., 22:29"
           },
           {
-            "title": "S&P 500 verzeichnet stärkste Thanksgiving-Rallye seit 2008: Wie geht es weiter? - BeInCrypto",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KTC1SbnN3TXJkTHVZWUNuXzZzQXdMb3kzM0FYT0kxUW04d0pxRzRQRU9ydEpJUkdhR29KRVJ0LV96WS02TTd3QTlaSm5wTE9MNC1MSG5YSGdlMENPY2NFcFlNSVRkSllFVENIVlpNbnUyZWl5OHRz?oc=5",
-            "source": "BeInCrypto",
-            "published": "28.11., 02:00"
+            "title": "IncomeShares Nasdaq 100 Options ETP | XS2875105608 | A4A50Q - extraETF",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pOXp6WnVQUmdKMWRkY1JPdlZxbHU3UnVkclh1OTctTGxtMmliSUV1NUFPUV9RODRsY2tQUTBUOHViZG5uS2hOTVh1MUNnMGFwTllGRGJtMHdBNExs?oc=5",
+            "source": "extraETF",
+            "published": "26.11., 09:00"
           },
           {
-            "title": "US-Aktien brechen erneut ein, Nasdaq fällt im Tagesverlauf um über 4 % und nähert sich dem Vorwochentief: Was hat den Börseneinbruch verurs…",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeE1VNkpsNkJxWU10TUtOZFVDT0poLUwtUXQ1b2thVnRTZnpaNjVqVmRKSzJ1M01WTVBlcWtXTW56Qmd2eHEwR1loQ0V5Z09JbTduZGVjZGswRUV5WUFtS1pZZ1JMdlJJbmpJZC0yeFVYM3A5QmVmalg1cXpsd01uQTcxWmVTMlptVlc0VnFaWUdUQWRCcUZLS1BQM1NlZkZhel9qVllJajJUSTVQWUItc1o1ZkZvYU5UbEJZ?oc=5",
-            "source": "TradingKey",
-            "published": "25.11., 08:38"
+            "title": "Templeton Emerging Markets Income Fund Inc. Cash Flow – NASDAQ:XTEIX - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGV3g3VDBFTzE2MzY5TXZYM0xCN0ttc29NTzdSTTBycl9qQl9SYUVxVU9tWWlPR01SdTRqalNvTjI2aHhaZVpYQkE4RktKQXRKSHExeVZPVVU0RUFNLVlhTXVfTGVLajJwZnB0b2kzdkFJZmpPNjNHOA?oc=5",
+            "source": "TradingView",
+            "published": "25.11., 22:32"
           },
           {
-            "title": "MSCI World Änderungen November 2026: ETF-Leitfaden - Admirals",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSkJ3NFBLbW5DVEs3YTVVdDV6NTR3M1h4YkZxaW0wZDFaSlNka0RISWlodFBXb3hqQUhNZVh1MFd0bjFrdWFoUEZLSWR2d2g2WWluYUEwTnR0YzdCOE4zSjU1X29MTnN0YXE0c2p3WkU1WmNHdXVRbG5pTWQ0WXYwM0Z5TTRuY0k2U210SFZWS0xCdw?oc=5",
-            "source": "Admirals",
-            "published": "27.11., 12:05"
+            "title": "Leverage Shares 3x Long S&P 500 ETP Securities | XS2472197149 | A3GZVK - extraETF",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tRDBqb0NfTnlGeDkyaVU5TVQ2d2gtTWM2aU9MYzNKNG04SU9XMGstNEJjd0xud1FhUE84aFFGVTZDbkJpRmc0V0tNU1phNTNhZVB3ZlZnb0ZtdFdl?oc=5",
+            "source": "extraETF",
+            "published": "20.11., 09:00"
           }
         ]
       }
@@ -1233,11 +1233,12 @@
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
+          "Zinsen/Fed",
           "KI/Tech"
         ],
         "bullets": [
           "Der Kurs ist deutlich gestiegen: +1.28 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: KI/Tech.",
+          "Gefundene Nachrichten-Themen: Zinsen/Fed, KI/Tech.",
           "Wichtigste gefundene Headlines: „Unfassbar!“ Nvidia und AMD rasen mit 100 Millionen km/h – „das digitale Fließband“ - Der Aktionär | Russell 2000: KI allein ist nicht das Problem - LYNX Online Broker."
         ],
         "headlines": [
@@ -1254,16 +1255,16 @@
             "published": "23.11., 09:00"
           },
           {
-            "title": "S&P 500, Nasdaq End Best Session Since April Last Year On Optimism Led By Jensen Huang’s Reinstatement — NVDA, NASA, TTWO, AMZN In Focus -…",
-            "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPSmtpbVVZNkpSdjlXVVV1dDdSMi1OY1Z1RURRTEQzd3k2XzlGWmNKRWIyRklwOTBLcEVwNDM5TFp4ZkFGUGxHTlNWajBuMlZLaGlTRm5Ba19jYTZ5T0lWMUFrWDhiUEFLdXRqYnJ5V1FkUGp5RTlnRTI1aU53WUVJR3k0SG5rUmNPNDZlc2Z2WU9FMkRNSENPX1NXWnRqX19zZ2dtSWM3TkFvYU5HbWwwXzZpUEotY2M0bFpIblhXa0tJcXJMNjFleUgwbUV6LUdOZ1loWl9fLUVrVDhMRDR0VVRoN2xGdXNkRWNJaFpEM3hSaHUxX212LVZscVZ6TkRfMWF2UXBCYjZ1QkFtbEVVbHJWSDlMV1p5QWRPN0U4cXY4cHRGMDZPdGFHSThYQXdSVUZv?oc=5",
+            "title": "Pre-Markets Seeking Post-NVIDIA Equilibrium - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPXzgwUEl4bXJ6eV9sbVMya29INzlKSjU4VVRqZnJxZDlIQmxqMGFtNkk5bzhjN3BOdzJlUjFEUkxKVjVUc3VCMk9yUkJ0X3dMTm1nZVdpWXY0S213LXprb0piUFRYSzJsQk1JUGpmLVZLVUdzYXNsSmNNV2V4WVJDbXRYRzFLbFlKN3o0WUtaRTZiTkd3YTlKLUJhazdPQzA?oc=5",
             "source": "TradingView",
-            "published": "24.11., 00:33"
+            "published": "24.11., 15:26"
           },
           {
-            "title": "Small Caps: Chancen in der Realwirtschaft - e-fundresearch.com",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUFM4UVhpQ1Q1R0JpNGhyc3ZXalJTeEoxajBVSzQxT01wakJHcmNsWVRDOE9yaUZpOVJ0WG1VWDBLNHdlNkpKOE5YZzNqX1E4Y3pqaHZhV1hrY2VPTW5BUDBwZTdIaThrTEdaNHE2bDZNWUdZS1hJd3RtamdZVmpzU1YzMGxmdkd1TFhFbm5MT1RReGxHNlRNZjNRaHdCLXBWTkZlRnNKcmhMODBjcGtVNVFteDAxNjg?oc=5",
-            "source": "e-fundresearch.com",
-            "published": "23.10., 09:00"
+            "title": "ETF-Portfolio – die besten Musterportfolios und ETF-Strategien - Finanzen.net",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzbmFxUlNtQ2wyOTBPRk5raDBsUDNYZ0dqWTk0dkQxWU5KV0VfWDB5TS1ValNJTUY3OGFMcGtEVWM4NXRMZ0Y1eE9QcG1BT0dtYmZyTDFtTGFVdTY4a2tYSWlMUE5UQ1p3Uk9OcExIbmZHTW9hYWw2Wm9n?oc=5",
+            "source": "Finanzen.net",
+            "published": "12.11., 09:00"
           }
         ]
       }
@@ -1653,20 +1654,27 @@
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
+          "US-Dollar",
           "KI/Tech",
           "Regulierung"
         ],
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.68 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: KI/Tech, Regulierung.",
-          "Wichtigste gefundene Headlines: Alphabet Aktie: Cloud-Umsatz verdoppelt, Cashflow negativ – der teuerste Wachstumsschub der Google-Geschichte - AktienCheck.de | Google AI Pro zum halben Preis am Black Friday - CHIP."
+          "Gefundene Nachrichten-Themen: US-Dollar, KI/Tech, Regulierung.",
+          "Wichtigste gefundene Headlines: Cloud: EU will Cloud-Geschäft von Google künftig strenger regulieren - Handelsblatt | Alphabet Aktie: Richter winkt Zwangsverkauf nicht durch - Börse Express."
         ],
         "headlines": [
           {
-            "title": "Alphabet Aktie: Cloud-Umsatz verdoppelt, Cashflow negativ – der teuerste Wachstumsschub der Google-Geschichte - AktienCheck.de",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS0hSY0JsRkY5cFVFcWFHZmVta2RCa0VjYkFpTDBWN0xfTU1QTnQzcDF4ME9waEZWT1BTTXNiakV5V2MxLU91R1lDMU51MnU4MXlRdkd6SkNCdlFQTVFCUEVuOWFBSElDUXZQNkNDUGViR2N1MzFlLU5nYXFLcjNNYkJ2amo0WDE0RWdKTFRtRmhyZE9vMjJBRldvSUdTY1h4?oc=5",
-            "source": "AktienCheck.de",
-            "published": "28.11., 12:21"
+            "title": "Cloud: EU will Cloud-Geschäft von Google künftig strenger regulieren - Handelsblatt",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeF9GT042M3VTZ0M3VnBLU2ZNYUtOOFNfSlBXX1lDbWI0ZTJLVHJ6SmVoVk9va2dzeHlLczZ2UFJZX25NNXhHSEwzSUo3dUhfUkNxQnhHX2dpMndNR1FieUJXZ0thQmJELW5USFhHN3JiMG5SNmV1c0JVNzlKdXowNjRjLXJOZFo5UGhpUzJjTlhDaWgzcEVkZHpxQWJQUXQ1Ui01NGxXQUNJM21vTFhxdHBjTTN3c2FOeko3OXFJSURCaHVXQjZWZC0wWEZVcWVx?oc=5",
+            "source": "Handelsblatt",
+            "published": "24.11., 11:36"
+          },
+          {
+            "title": "Alphabet Aktie: Richter winkt Zwangsverkauf nicht durch - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZkpuR1hDTGtSdmczVUI1NTNGUDNUREJlaTF1aGZGeEdmb3lRVEVsUDc0XzlhemdjMUZoVUZLZG9US0xmRmJQLUJUd3U4WVN0WkxLOFZqV1FwbDVBN2xtLW5ZTHFTcnZZOEp3MGx5bkJfTENoYzNwM012UVZ5OUhjTHRDX3JFLWFON25ydVlvcTlHUHc1dEtIZllqMG93RHVDMXJTX09SX2dzUQ?oc=5",
+            "source": "Börse Express",
+            "published": "29.11., 10:49"
           },
           {
             "title": "Google AI Pro zum halben Preis am Black Friday - CHIP",
@@ -1675,16 +1683,10 @@
             "published": "26.11., 10:03"
           },
           {
-            "title": "GoodGuys: Fake-Interviews zielen auf Google-Firmenkonten - it-daily.net",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByWkdlYnFuaURjaUFIalNUNk01T2ZIek9Tb1NPQzJKdUZIWk03eWtlcWNjaEd3dVdsUDBxUEl6WUZPSno3N1llaEVrdldlLTIxRlpSOGFFR3ctN1FpYXd3bzBoTlBOQnY4TXQ0NU9tOTZJRjdPVFRsY3VB?oc=5",
-            "source": "it-daily.net",
-            "published": "28.11., 05:24"
-          },
-          {
-            "title": "Google Workspace: MCP-Server für KI-Agenten jetzt für alle verfügbar - All About SECURITY",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNERYMmdhZnphaXZpRFAzQkxSaUtmeWhjSWpFYjZXVGpjSldPdUliR1pRcmFnT3A0dEhQQ1BEckoxckw4WkV6elA4cmdkbkxNalUxeC1kcTdqU0hPX3FjaEpZcDM4bk1RcjJuQ19uVWdRcVUzREdYM2VsVWhicVE0WnV3em1WTmRNcWJMVndVd25ZQ0xwYWktRmczTjNUOWYzam1nR2NqeXI?oc=5",
-            "source": "All About SECURITY",
-            "published": "26.11., 16:17"
+            "title": "LAUSD setzte Google AI Overviews auf Schülergeräten vorübergehend aus - NeoTeo",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3VTaXhyOEU1OEJSaWtfNmFIN2xSeEp0TnFRVWFPT3VTSWlrOVdzYTN4bU5Ocmx3XzRyNFRLYVczcUlLUThZZ0NkSzZRQ2w3YkRSUmVrNWxNdjR5bEVNUlQ3ZEY2R3NUeUREU2hGbXEyZ2ZCTlhrWHdtQ1NDTTk3dUJBVXJPRXBaRklob2xra0hma2Q3R3U0Mjh6SQ?oc=5",
+            "source": "NeoTeo",
+            "published": "29.11., 08:06"
           }
         ]
       }
@@ -1697,16 +1699,16 @@
       "description": "Goldpreis, primär über Gold-Future, fallback XAU/USD",
       "price_decimals": 2,
       "last_date": "2026-11-27",
-      "last_close": 3639.60009765625,
+      "last_close": 3668.5,
       "previous_close": 3535.800048828125,
-      "change_abs": 103.8,
-      "change_pct": 2.94,
-      "change_5d_pct": -1.25,
-      "change_1m_pct": -10.17,
-      "change_3m_pct": -19.65,
+      "change_abs": 132.7,
+      "change_pct": 3.75,
+      "change_5d_pct": -0.46,
+      "change_1m_pct": -9.46,
+      "change_3m_pct": -19.02,
       "change_1y_pct": null,
-      "ytd_pct": -16.16,
-      "volatility_30d_pct": 30.85,
+      "ytd_pct": -15.49,
+      "volatility_30d_pct": 31.7,
       "sparkline": [
         {
           "date": "2026-07-23",
@@ -2066,7 +2068,7 @@
         },
         {
           "date": "2026-11-27",
-          "close": 3639.60009765625
+          "close": 3668.5
         }
       ],
       "explanation": {
@@ -2075,13 +2077,12 @@
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
           "Zinsen/Fed",
-          "US-Dollar",
-          "Gewinne/Analysten"
+          "US-Dollar"
         ],
         "bullets": [
-          "Der Kurs ist deutlich gestiegen: +2.94 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, Gewinne/Analysten.",
-          "Wichtigste gefundene Headlines: Der Dollar schlägt zurück: Gold und Silber fallen auf den niedrigsten Stand des Jahres - DiePresse.com | Gold: Widerstand bei 3.700 Dollar voraus - Börse Express."
+          "Der Kurs ist deutlich gestiegen: +3.75 % gegenüber dem vorherigen Schlusskurs.",
+          "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar.",
+          "Wichtigste gefundene Headlines: Der Dollar schlägt zurück: Gold und Silber fallen auf den niedrigsten Stand des Jahres - DiePresse.com | Goldpreis ein Drittel unter Rekordhoch: Lohnt jetzt der Einstieg? Das raten Experten. - Merkur."
         ],
         "headlines": [
           {
@@ -2091,16 +2092,16 @@
             "published": "26.11., 15:47"
           },
           {
+            "title": "Goldpreis ein Drittel unter Rekordhoch: Lohnt jetzt der Einstieg? Das raten Experten. - Merkur",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORjJtc3pfSFBjNVotbkxmSGJfTXNac1VETENxWnFzd3otaXhhUXItUHRoRFpYY0YtZkVQWWxXaFVocm5Rb1lMU3RHWU9xMXRhN21aQzZrdC01NjZEaVVJRWdhWVNGLUN0S3N1cmx0UXpTR1I2dnRsZEt3TXZmdXdOT1BERXVyS2xoaHUtRkRzdTlBcnRPdDQ3MnFqa1BseDRRSVpkSTItN1k3WmRHb0lZ?oc=5",
+            "source": "Merkur",
+            "published": "29.11., 07:15"
+          },
+          {
             "title": "Gold: Widerstand bei 3.700 Dollar voraus - Börse Express",
             "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ18wV1RTbFIxZndOYkpzS1p0cks5RXV2LUF5UndkMlFsa0NHeFhHbS1GMFkzTy1KUUY1dmJUcnBpT0k2VmNnLW9xU0JoakhCRHVPcTg5TWllSm1tUVNLSVZuWWo1WkdVZUo4RWVCWjZSanhrTVJXclUzVTdWU18tX08zQUUwOS16dlA3NVdaejlieGZI?oc=5",
             "source": "Börse Express",
             "published": "28.11., 19:52"
-          },
-          {
-            "title": "Goldpreis: Ist der Ausverkauf vorbei? Analysten zum Fed-Risiko - Around Prague",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ0pDd1NUY2c5SkljNjBtOXNWbXFPdW9ZUURFVXUyc3F5bnlSeHhsdlVvZnRMSlJLWHhQbFV1blM4QXd2Z3J5ZVZVQkdvYWp0RHdZbTNZWEtSZVFrMWhYWThkcUhhZkN6OHhfdWlaQ1E1Q2I0WW9ZMHpNNGNTcGE4bTY4aXdLRjMxZGhTakdrWlhTU3Q1djBOcEMtejNzTl9renFsX09Dd3liM0Ex?oc=5",
-            "source": "Around Prague",
-            "published": "28.11., 07:22"
           },
           {
             "title": "US-Zinsangst: Goldpreis fällt erstmals seit über einem Jahr unter 3.500 Dollar - Kurier",
