@@ -1,8 +1,8 @@
 {
   "is_sample": false,
   "source": "Yahoo Finance Kursdaten + Google News RSS Kontext",
-  "generated_at_utc": "2026-12-04T22:58:34+00:00",
-  "generated_at_vienna": "04.12.2026, 23:58 Uhr",
+  "generated_at_utc": "2026-12-05T12:55:13+00:00",
+  "generated_at_vienna": "05.12.2026, 13:55 Uhr",
   "market_mood_internal": "neutral",
   "assets": [
     {
@@ -389,38 +389,36 @@
         "direction": "gefallen",
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
-        "themes": [
-          "China/EM"
-        ],
+        "themes": [],
         "bullets": [
           "Der Kurs ist spürbar gefallen: -0.98 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: China/EM.",
-          "Wichtigste gefundene Headlines: MSCI Emerging Market aktuell | Index | Stand | Kurs - Finanzen.net | Ocugen Aktie: Nasdaq hat die Uhr bis 2027 gestellt - Börse Express."
+          "Gefundene Nachrichten-Themen: keine klaren Themen erkannt.",
+          "Wichtigste gefundene Headlines: IncomeShares Nasdaq 100 Options ETP | XS2875105608 | A4A50Q - extraETF | Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net."
         ],
         "headlines": [
           {
-            "title": "MSCI Emerging Market aktuell | Index | Stand | Kurs - Finanzen.net",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51RUpRcGhNNmE5aEY4SXF0QWhSZHFSNnpSUGROZ0pmLUFmeXIxY1pfNmFlMW43TU85OW80MHQwTGtQVG5XLXlsaG1TMlZaLUE5QThYZnpkSWdoeldpZzd2QzNB?oc=5",
+            "title": "IncomeShares Nasdaq 100 Options ETP | XS2875105608 | A4A50Q - extraETF",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pOXp6WnVQUmdKMWRkY1JPdlZxbHU3UnVkclh1OTctTGxtMmliSUV1NUFPUV9RODRsY2tQUTBUOHViZG5uS2hOTVh1MUNnMGFwTllGRGJtMHdBNExs?oc=5",
+            "source": "extraETF",
+            "published": "02.12., 09:00"
+          },
+          {
+            "title": "Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTNiaHNSVEhpR0VYXzNvNDBoeVU5VGlTWG8wQ1p0TWg3TmxROHppVlhBdHpGaWtybGk5QXlxeU9yNHVNUEx5Z0cyVTRMTjFwUWRMa1NVeW9VNmk0a0N4Q1kzNzZmVlktNDBhZXVCME5lNzNrejBfaG1HMzlCMDVoYjF6X3VrU3ZFZXAwSjlVdUwydERMZVNF?oc=5",
             "source": "Finanzen.net",
-            "published": "02.12., 23:30"
+            "published": "02.12., 00:00"
+          },
+          {
+            "title": "Nasdaq Developed Markets Financial Services Index [Index]-Chart | Index-Chart | Intraday Chart - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOUQ4NWhPUFp1cm41X2trTzE3aXR0ZnpsWFZnSm0zVnl5NGVmRUczaHVzN3NlUzNlQWJmTUM4YllwX3J5Nk9IeUJMRUlLUUlnWlNFTEZKV2VrelhGb19SVmgtTU9FYk9BWDl0RE1TZ2V3Vlc4anlCN0N6SDNETThiREhid0lQU2RPRG1pWWdLWlh1dEVnUXNUTjljbzM?oc=5",
+            "source": "boerse.de",
+            "published": "04.12., 18:24"
           },
           {
             "title": "Ocugen Aktie: Nasdaq hat die Uhr bis 2027 gestellt - Börse Express",
             "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaHdGT3cxY3hTeGxQZldOczJraTl5VmgzcHhmU0k2RjZjMnpVZ09BeVdnNG94MkQ2aUp6b1NZRzBxN2ZJTlM4ZWRPay1zQ3Rqd0Z5M09DQUlFdnVLeml0ZHRETExTY3NOUW54X200UTNJZGZIaHJHNmwtZFVWb2phaUJ0WXRsbmIwYllaSzVENTJMS1RXYlk3Sm93azBzWURnd1Fv?oc=5",
             "source": "Börse Express",
             "published": "04.12., 20:13"
-          },
-          {
-            "title": "Nasdaq Developed Markets Insurance Index [Index] - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYjhUa1hVZFp6VGNOQVE2b1NsUE1QWERaMUppYWhtZk9yWVdVcTlLdlY2STk3VU1VUjdvYXBSLXJYWWZ6VHBHSXZiazRaNVE3ZHFnS1MyNURSVzdfS3B4SktPS1lYQmVfSkl0UVlyUDRfbjhLVWcwSVpZN245VUNGU0t0cEdWVVBqU2d4NWZLbG04UFg5NE9DRU13?oc=5",
-            "source": "boerse.de",
-            "published": "03.12., 11:56"
-          },
-          {
-            "title": "Leverage Shares 3x Long Nasdaq 100 ETP Securities | XS2472197065 | A3GZVJ - extraETF",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mc1VTNlpkaWtrNFZLTF9USzNxWmV0SGJjWjFPckNDdzAxck9MZWFfb242UGtQMGpMc2xFb0hubngxYXRKYXQ2NGY5Z3I3SVR4UlhoVElKdTNjSDVJ?oc=5",
-            "source": "extraETF",
-            "published": "27.11., 09:00"
           }
         ]
       }
@@ -840,10 +838,10 @@
             "published": "09.04., 09:00"
           },
           {
-            "title": "EM-Anleihen: Diese rohstoffreichen Schwellenländer profitieren - das investment",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNGJtcEp3MGtIVGNpekNsNWQtbnNYaHhIS2JyMHhWYUlDai1mRjZuQ1VRVmZ5c3ZDRE5malN3TTBJMTMza2x4MGpWaUszZDNiZlJMWWd4TnM4RmxYQThTSDFlZF9USUNIQU1pVEpqRVhxYnU3WUNkcHdqYVBBQVFhX3FuZWpNSHpLNUp3N3ZDOTBwLXhJTk5iNDRtSnRYMXQzdE5vX2RR?oc=5",
-            "source": "das investment",
-            "published": "29.05., 09:00"
+            "title": "Klimafinanzierung: Emerging Markets brauchen mehr Kapital - Börsianer",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdmd5OE92Sl90MHNjVjNTMUxqSE5VYzdrLWNXdG9jVGZSSk9YSGZZMXcwUlNkV1poaUZfa2FRVFVTZEpGNVBuNGFGUUFaV3l5WlkyeXBFQ3MyTWIyWTVsXzFVNlR6cVYzV2pFeWZYMEVhTUswb0d2ZFNHV3Fud1hoQWk2M1M?oc=5",
+            "source": "Börsianer",
+            "published": "13.08., 07:28"
           }
         ]
       }
@@ -1676,16 +1674,16 @@
             "published": "02.12., 14:06"
           },
           {
-            "title": "Alphabet: Neuer Milliarden-Deal verankert Cloud-Wachstum und stützt die Investmentstory - 04.12.26 - News - Ariva",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZU84ZnRyaDVWQ1pveGVHR1dkTWFvNkN3RnZGai11ZGlmMlRuOWZhMWxodmhqVjhQazUtWGtIVHkwVUNuc0V0MDdOd05GMEp2VzlER29HNWxXNUo0aldrSl9CLVdSZ2lPZ3JYTEhXMVR5YzR2dUxKM0h6dWZqODBrQW5HZW5vQ3FrUmJRejlLck8tYlRFS1ZMMWl3?oc=5",
-            "source": "Ariva",
-            "published": "04.12., 15:42"
+            "title": "Cloud: EU will Cloud-Geschäft von Google künftig strenger regulieren - Handelsblatt",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeF9GT042M3VTZ0M3VnBLU2ZNYUtOOFNfSlBXX1lDbWI0ZTJLVHJ6SmVoVk9va2dzeHlLczZ2UFJZX25NNXhHSEwzSUo3dUhfUkNxQnhHX2dpMndNR1FieUJXZ0thQmJELW5USFhHN3JiMG5SNmV1c0JVNzlKdXowNjRjLXJOZFo5UGhpUzJjTlhDaWgzcEVkZHpxQWJQUXQ1Ui01NGxXQUNJM21vTFhxdHBjTTN3c2FOeko3OXFJSURCaHVXQjZWZC0wWEZVcWVx?oc=5",
+            "source": "Handelsblatt",
+            "published": "24.11., 09:00"
           },
           {
-            "title": "Google beschreibt mögliche Aggregator- und Supplier-Funktionen in AI Mode und AI Overviews - NeoTeo",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM3U1UEFwTERkdm5kdHk4X3B5V2FuV2kweVM3RTNXRFZJRnNYR1NsaEE3SjVhdHJpZzF3c3JKR29pcVQwQWdIcktNcnBqLWhjMFA4MlhRR1Jvdm4tbmpyd3hlVUxEdE5xXzR2b1FfOUVSX2piVXdTUDROd1NiOUxKTlVYV2ZwbkQyZEdrNEItN2NReHNMbnBKX1FvWGR6ekNBaHhqckNWS0RPZ1p5QXdRMDNTeU9VZw?oc=5",
-            "source": "NeoTeo",
-            "published": "04.12., 14:37"
+            "title": "AI Slop der nächsten Generation: Google will euch zu Hauptdarstellern in KI-Serien machen - Caschys Blog",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTXdJdHp0TkhBZ2hwMHBnNkdIOTVQbnNTRkVncGcwRGhLb2l0cHRQMDY5WS1aWlpPak5Hck9OYndYZDl6aEdjQ1Q5U1FJZ3VXMmxzYmJsbjBlU0Z6dE1qLXhTZHBsRjV5UF9lMERKNlFnM1hIdk96eEtiSWZFUi1rTXpMLVdfa2FsSDRPTkJlOXZMdTI5YUlKM0l2R1ExTzVONXhfcm9zX3hycWowQ1BsNUt0S0dsVU5OWFV3?oc=5",
+            "source": "Caschys Blog",
+            "published": "05.12., 13:30"
           }
         ]
       }
@@ -1698,16 +1696,16 @@
       "description": "Goldpreis, primär über Gold-Future, fallback XAU/USD",
       "price_decimals": 2,
       "last_date": "2026-12-04",
-      "last_close": 3820.10009765625,
+      "last_close": 3783.300048828125,
       "previous_close": 3770.89990234375,
-      "change_abs": 49.2,
-      "change_pct": 1.3,
-      "change_5d_pct": 4.96,
-      "change_1m_pct": -6.21,
-      "change_3m_pct": -14.67,
+      "change_abs": 12.4,
+      "change_pct": 0.33,
+      "change_5d_pct": 3.95,
+      "change_1m_pct": -7.11,
+      "change_3m_pct": -15.49,
       "change_1y_pct": null,
-      "ytd_pct": -12.0,
-      "volatility_30d_pct": 32.35,
+      "ytd_pct": -12.85,
+      "volatility_30d_pct": 32.09,
       "sparkline": [
         {
           "date": "2026-07-30",
@@ -2067,7 +2065,7 @@
         },
         {
           "date": "2026-12-04",
-          "close": 3820.10009765625
+          "close": 3783.300048828125
         }
       ],
       "explanation": {
@@ -2076,15 +2074,20 @@
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
           "Zinsen/Fed",
-          "US-Dollar",
-          "KI/Tech"
+          "US-Dollar"
         ],
         "bullets": [
-          "Der Kurs ist deutlich gestiegen: +1.30 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, KI/Tech.",
-          "Wichtigste gefundene Headlines: Aktien: Crash bei Kupfer und Gold als Einstiegschance für Minenwerte? - Handelsblatt | Dollar-Rally: Gold fällt wieder unter 3700 - BörsenNEWS.de."
+          "Der Kurs ist leicht gestiegen: +0.33 % gegenüber dem vorherigen Schlusskurs.",
+          "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar.",
+          "Wichtigste gefundene Headlines: Gold stürmt ins Wochenende!: Goldpreis-Prognose: Trendwende läuft - Treibt die Fed Gold jetzt über 4.000 USD? - FinanzNachrichten.de | Aktien: Crash bei Kupfer und Gold als Einstiegschance für Minenwerte? - Handelsblatt."
         ],
         "headlines": [
+          {
+            "title": "Gold stürmt ins Wochenende!: Goldpreis-Prognose: Trendwende läuft - Treibt die Fed Gold jetzt über 4.000 USD? - FinanzNachrichten.de",
+            "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQUzhkUFcyR0llQ1E0RW9EcHVmTFVsY1Z3bmV1dWNCMVdySmZGbExnMUVBTHJPWVVEcmViQXZITTNPZTZwODFpaG1XcGRuZDFoWV9BdTFUaTdGeUl4RDlJcWxTSzRhYzBCalUxczh0U0FSMVd0NnRwNW4zWll2cXQ3N1dCU2E3WDR2NEFMajQwRnVSWTh0QlQtUFp5UXFHUTBDeWxnWFZXZDROaEdjNnVsTUtUYVIwLWhrX1JDNThELXVjTzZUVGhtbnlMMlhkRzhGc0s3VjJRd0lYNnRYb0NSZkRZTmJFdlQ0TXJtejJ0UnlJV0pGUldGcnZkdy1kNHFieDl0OUgxUQ?oc=5",
+            "source": "FinanzNachrichten.de",
+            "published": "05.12., 13:23"
+          },
           {
             "title": "Aktien: Crash bei Kupfer und Gold als Einstiegschance für Minenwerte? - Handelsblatt",
             "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdnYwcWxhRE1jTlQ5RWxvVE9JOEtaM2ZuWlZJWHF5M1czdFVFVVdQeVN5RUVjeXFIMVZ4SFQ3NzhET19WY29KQUY0cEJTU1pOYmJlVEhJS2laSlo5NlQ0Um93djl5dWN0MEVzM2h6cXR5SnBsMFdDNGJpNHEtd2N0V0d6dzBEcVdYSnFNdHM4YXJHZ2d0ckFUYkZvakJzZHFDT29YVVBjTHFHX3JsT1RxMDlKa3pmNnNMSUZmYldPajNFdWVQbnVidjJUbkM2Mm1XN3NocDctLU9kOEFVZVpiSQ?oc=5",
@@ -2092,22 +2095,16 @@
             "published": "04.12., 16:30"
           },
           {
+            "title": "Gold: Citi kappt Dreimonatsziel auf 3.700 Dollar - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT0FDcE9kMFdYMEtxQmJHTHBNOU5WTVlBUDRmSnhIZzNLOWVhMHFtOV9GaVVGVGV2dGdMVF90Mk1hOXpFT294MTJ5Smk5TUhYbjhkek5ucXoxalIyZXJFTTJhUFhFUzQ2WGRvNElTSGxUX2NkTjI3Ulkwc09TVTZoTS1xblRxVjZfYllCYU9IMFNtcnVSaG45eVFHTnJCV0k?oc=5",
+            "source": "Börse Express",
+            "published": "05.12., 05:37"
+          },
+          {
             "title": "Dollar-Rally: Gold fällt wieder unter 3700 - BörsenNEWS.de",
             "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWjFuSFRSQTZyU2NOVXgyNDlITDdTNzAzcEg0Vms2aUxPcERiWGJtMlZIalNadUFWTjZMWW02dVBqS3BTVmpoMWdaQlA5NzFlSXlOcDVrcEY1aVlQbXZnSGJ1NUoydFJIbzAyS3lEcFIteV80LWp4cnUybm5nNzhEMEtfU082czRzNGJ3MXZWd21ydFVjc3Z2bjRzeVc2US1BNjhJbHBacVVrUHM5enVv?oc=5",
             "source": "BörsenNEWS.de",
             "published": "04.12., 12:25"
-          },
-          {
-            "title": "Gold rallies as US payrolls shrink, Fed hawkish bets unchanged - tmgm.com",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU2M1eWtMNjg5Z1BQNktEcUJ1dXk3UUVzeUhpM1dRNVlaN0dHSms4dFNtQ2lOWjZodHlxZmtqRmdOcDZXUDBJTHAxeE1HMzFmSDNTX3o4NF9KMFJLc2ZHem56ZjBBZG5xcjljRXh6UnQ4azRrVmJmRzJXUDY4X3Y5S3R4elBWQk1jZWNKMXp1S3RVendkd1JTMWM0Z1VGMWd5a25Yd3FWZW90RnJ4N09WZUQ4blZvZ2FTaUxUWlFhQm9wZVFubWc?oc=5",
-            "source": "tmgm.com",
-            "published": "04.12., 18:47"
-          },
-          {
-            "title": "Gold: Der Dollar frisst das Vortagsplus an - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZDZyWlVTMzJHb29meDFpX0VfWHhnVS1lU21FYm9XSTdXMkVpbnpJSndOM1dSVDBuR3ZHeGl1MnZLQmpGdHFNYjJkdEtiWDVhNmItTE5HYjhqdWxIcXVJT3hqbFlYdHJPRHJPTDdCdGRuRUwxMXBKSEpxT2xGVzM5UlF2dFo5RExRMTd1WWw3bmRwQXVsUk9HZw?oc=5",
-            "source": "Börse Express",
-            "published": "04.12., 11:43"
           }
         ]
       }
