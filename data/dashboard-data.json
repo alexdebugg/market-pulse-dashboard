@@ -1,8 +1,8 @@
 {
   "is_sample": false,
   "source": "Yahoo Finance Kursdaten + Google News RSS Kontext",
-  "generated_at_utc": "2026-12-06T12:52:32+00:00",
-  "generated_at_vienna": "06.12.2026, 13:52 Uhr",
+  "generated_at_utc": "2026-12-06T22:37:29+00:00",
+  "generated_at_vienna": "06.12.2026, 23:37 Uhr",
   "market_mood_internal": "neutral",
   "assets": [
     {
@@ -813,14 +813,20 @@
           "Zinsen/Fed",
           "US-Dollar",
           "China/EM",
-          "Gewinne/Analysten"
+          "Geopolitik/Sicherheit"
         ],
         "bullets": [
           "Der Kurs ist deutlich gefallen: -2.27 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, China/EM, Gewinne/Analysten.",
-          "Wichtigste gefundene Headlines: BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A1421D | LU1305479401 - Finanzen.net | Emerging Markets Free-Index zugelegt - AktienCheck.de."
+          "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, China/EM, Geopolitik/Sicherheit.",
+          "Wichtigste gefundene Headlines: Geldanlage: Warum Schwellenländeranleihen wieder attraktiv sind - Handelsblatt | BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A1421D | LU1305479401 - Finanzen.net."
         ],
         "headlines": [
+          {
+            "title": "Geldanlage: Warum Schwellenländeranleihen wieder attraktiv sind - Handelsblatt",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYTRkb2hRMGFFTzZGcU5NcU95Sy1XekwtcV9OUmgxN1VXWkkxWkVsT2FhaVV1eUNPZEo1d2tQZG5VZ0R5ejhZb2lCeEdZNWFrLWFDR0l5SXphZW8zcVhVZzBGSVAzYXBaMWVsVUdNYVpnbUdib1ladC01U3JOdUpQSDZlOU41cTBCZkktWnh2LXZaLURUc2EtQTl4ZTZFaXhhb1ZGVGU1R1RRTXU4WEc5RzRLem5nY1Z3bkFSVzBFTmpWMzVRaVZMSWN0QjEtZzZUeEU0STVn?oc=5",
+            "source": "Handelsblatt",
+            "published": "06.12., 14:45"
+          },
           {
             "title": "BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A1421D | LU1305479401 - Finanzen.net",
             "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMEdhTFJmS2ZyYkxCd2hVa1VfVjFsRWNvTkJLdWhaOEZHWlFJWlg3cjQyNTdlNEpVdTVaMk5ReTF2N0RvZVRkM19tZzRJOThYR1FKcTJYOUVPNm9fc19XNHg3VklmS2lKLXMxSHNZTWZxVTA1XzJvMlhpeTlTM0ViSW95RQ?oc=5",
@@ -832,12 +838,6 @@
             "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONmp4b1NqNVBydGJFZHRMc0Vza1RLdlVTQ3E0SzV3d0xYZVhOR2RxYVgycTNCNXBoZVI3Sk1kLWR1S3lES0dYWElMYzJid3piZGZNVEZYT1NVUGVSbmxnT2drOV9rT1NYVzE0Y1FLSTZoclUtal9LVElCNzdtSGJFRkJUczl3UQ?oc=5",
             "source": "AktienCheck.de",
             "published": "05.12., 19:57"
-          },
-          {
-            "title": "RatingDog China Manufacturing PMI edges down to 51.6 in November, slightly beating forecasts - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSjljUTUwZ2JJRHN6bnFHWjJhRVllUlEwRVczUEtyYXBEdjdOSC05TzE4eVM4Y0prRUlUNGhSZFlXQl9YaUhGOEhObG93MERjbEpVbnlXcmg4TU9fZElWZGdFMnZDZjltZWlleldqV0syYTdsb0dKNDJUNW1ZTm82TTRicHhiNzg3SUJMRC1qaUZjY3FEZ3hyanB3YmFuSUJnSkZwakhNNENWam9iSTFLaS1Za1hLeW1KV0pDT1hOQkhqUXhUN00zQzN6NDRZdTB3LXhEYW9WYktsbnRqNG1ITEZMY0kwT1Jv?oc=5",
-            "source": "TradingView",
-            "published": "01.12., 06:26"
           },
           {
             "title": "Emerging Markets: Schlechte Nachrichten, gute Einstiegschancen? - e-fundresearch.com",
@@ -1651,13 +1651,42 @@
       "explanation": {
         "direction": "gefallen",
         "confidence": "niedrig",
-        "summary": "Keine belastbare Begründung gefunden: Für diesen Wert wurden beim automatischen Abruf keine aktuellen verwertbaren Schlagzeilen gefunden. Es wird daher bewusst keine Ursache behauptet.",
-        "themes": [],
+        "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
+        "themes": [
+          "KI/Tech",
+          "Regulierung"
+        ],
         "bullets": [
           "Der Kurs ist deutlich gefallen: -2.17 % gegenüber dem vorherigen Schlusskurs.",
-          "Nächster sinnvoller Schritt: Nachrichtenlage manuell prüfen oder eine bessere News-API anbinden."
+          "Gefundene Nachrichten-Themen: KI/Tech, Regulierung.",
+          "Wichtigste gefundene Headlines: Google AI Mode: Suche überwacht Preise und meldet verfügbare Produkte - BornCity | Groq holt Sachin Gupta als CEO - Forbes Austria."
         ],
-        "headlines": []
+        "headlines": [
+          {
+            "title": "Google AI Mode: Suche überwacht Preise und meldet verfügbare Produkte - BornCity",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOS02ZjZjVVhCREpNUEhIVDJXSjRnR0Jxb0VTeWVqcEtTSHlpTWk3aWNuZWVmY1FLWW1KLUlndmlaVGhDVEhEbzAxS1JFX1JnZEdNM1JwbzRQWm91SGpDNmdoNmtvbmNoaDhSV0pxSnRQbTZ5QzRsbk81LTlueGY0dnFkdjJxeHZJTm4yR2J4RTc4Tzhpazg5WjBZS0NmZw?oc=5",
+            "source": "BornCity",
+            "published": "06.12., 06:04"
+          },
+          {
+            "title": "Groq holt Sachin Gupta als CEO - Forbes Austria",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aM2VGNjdYUmVHamJ4dVVXcEdmYzZfOGViZ0E1ZEJHZ3RFajE1d256RHJJeFN2azBFaEsta1NXckxGS2g4cXpaeHhmeFZVM2RKa3QtYkgtOHpLXzdsNnJyZGtLaGVmZzFOVlBwQg?oc=5",
+            "source": "Forbes Austria",
+            "published": "04.12., 18:25"
+          },
+          {
+            "title": "Cloud: EU will Cloud-Geschäft von Google künftig strenger regulieren - Handelsblatt",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeF9GT042M3VTZ0M3VnBLU2ZNYUtOOFNfSlBXX1lDbWI0ZTJLVHJ6SmVoVk9va2dzeHlLczZ2UFJZX25NNXhHSEwzSUo3dUhfUkNxQnhHX2dpMndNR1FieUJXZ0thQmJELW5USFhHN3JiMG5SNmV1c0JVNzlKdXowNjRjLXJOZFo5UGhpUzJjTlhDaWgzcEVkZHpxQWJQUXQ1Ui01NGxXQUNJM21vTFhxdHBjTTN3c2FOeko3OXFJSURCaHVXQjZWZC0wWEZVcWVx?oc=5",
+            "source": "Handelsblatt",
+            "published": "24.11., 09:00"
+          },
+          {
+            "title": "Alphabet Aktie: Tech-Ausverkauf nach OpenAI-Zahlen traf sie - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPenp3akJHWENTWHdpWWd1QnpqWHMtbXJkNElqRlhQenh6eUNnN3Q0ZWptTTZTbHRiNk9mY3hybVZFb2lrNm96dm9pb1U5Ymg5V2dsOUFlc0cwSWNZMUpiSk9DQ2pjUlVwUzJKYUtBOGhOVDJTWGt3dWtnSjhsazBsR3BpYkVVR2pjLTNVNi0xNXIyOEd5RFg5QmQ2dUhXTzlkVDRheU4wT1hpc3NhQ2tn?oc=5",
+            "source": "Börse Express",
+            "published": "06.12., 09:13"
+          }
+        ]
       }
     },
     {
@@ -2042,8 +2071,8 @@
       ],
       "explanation": {
         "direction": "gestiegen",
-        "confidence": "mittel",
-        "summary": "Plausibler Nachrichtenbezug: Der Kurs ist gestiegen und die gefundenen Schlagzeilen enthalten überwiegend positiv wirkende Formulierungen. Die Quellen passen damit zur Richtung, beweisen aber keine Kausalität.",
+        "confidence": "niedrig",
+        "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
           "Zinsen/Fed",
           "US-Dollar",
@@ -2052,20 +2081,14 @@
         "bullets": [
           "Der Kurs ist leicht gestiegen: +0.33 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, Gewinne/Analysten.",
-          "Wichtigste gefundene Headlines: Gold bei knapp 3.800 US-Dollar: Ist das der Beginn der goldenen Jahresendrallye? - BörsenNEWS.de | Barrick Gold: FED-Entscheidung im Fokus - Aktienanalyse - AktienCheck.de."
+          "Wichtigste gefundene Headlines: Dollar-Rally: Gold fällt wieder unter 3700 - BörsenNEWS.de | Gold: Chartanalysten sehen noch keinen Boden - Börse Express."
         ],
         "headlines": [
           {
-            "title": "Gold bei knapp 3.800 US-Dollar: Ist das der Beginn der goldenen Jahresendrallye? - BörsenNEWS.de",
-            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWHZydVpSelFPc2paZmJacHhaU21RU3BTcWhhS2NBZmh2VG85TjUxLWpQWUZVTEdhUUoyaVNfa1FfNzJUZGxfcHA3cjdMVVJ4cW5yek96cmRMU0kweEpBME1LSUlyUlZ3V1d0cjlXZlZLVDVnd3VnZ1VGenZKMk5oV28zcEVUdTVTQy1vaG1zMEFmMEVsNk1Ba24xTmFyR2ViMU5aME04RDE0bDhwX3N0TVZzdkdhMVlGUUJCQVEyVGtVT25LbmlvcW5USFpWcGRjNTFiNmtKSUF1cmgyc3Fv?oc=5",
+            "title": "Dollar-Rally: Gold fällt wieder unter 3700 - BörsenNEWS.de",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWjFuSFRSQTZyU2NOVXgyNDlITDdTNzAzcEg0Vms2aUxPcERiWGJtMlZIalNadUFWTjZMWW02dVBqS3BTVmpoMWdaQlA5NzFlSXlOcDVrcEY1aVlQbXZnSGJ1NUoydFJIbzAyS3lEcFIteV80LWp4cnUybm5nNzhEMEtfU082czRzNGJ3MXZWd21ydFVjc3Z2bjRzeVc2US1BNjhJbHBacVVrUHM5enVv?oc=5",
             "source": "BörsenNEWS.de",
-            "published": "06.12., 10:19"
-          },
-          {
-            "title": "Barrick Gold: FED-Entscheidung im Fokus - Aktienanalyse - AktienCheck.de",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSGhadzdxeV9ZUlNDdGZKck04ajJURDAxT0FtRGhMZ2Z2TmJDY2VwTFVuMl96VlBpb0tRMUlGYU5PSEtOY1RnQUtZZ0Rma0wyT1MwMzEwR2dWdzFrSUdoRUxRVmxXQTNOQnhNOVRYSFQtcGc2Q0ZtT3QtVDVVNFpnZlBLWGtaRUp1RGVFQ21NOWRqU085VmVfTk45MWRIQQ?oc=5",
-            "source": "AktienCheck.de",
-            "published": "06.12., 10:13"
+            "published": "04.12., 12:25"
           },
           {
             "title": "Gold: Chartanalysten sehen noch keinen Boden - Börse Express",
@@ -2074,20 +2097,20 @@
             "published": "06.12., 11:19"
           },
           {
-            "title": "Aktien: Crash bei Kupfer und Gold als Einstiegschance für Minenwerte? - Handelsblatt",
-            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdnYwcWxhRE1jTlQ5RWxvVE9JOEtaM2ZuWlZJWHF5M1czdFVFVVdQeVN5RUVjeXFIMVZ4SFQ3NzhET19WY29KQUY0cEJTU1pOYmJlVEhJS2laSlo5NlQ0Um93djl5dWN0MEVzM2h6cXR5SnBsMFdDNGJpNHEtd2N0V0d6dzBEcVdYSnFNdHM4YXJHZ2d0ckFUYkZvakJzZHFDT29YVVBjTHFHX3JsT1RxMDlKa3pmNnNMSUZmYldPajNFdWVQbnVidjJUbkM2Mm1XN3NocDctLU9kOEFVZVpiSQ?oc=5",
-            "source": "Handelsblatt",
-            "published": "04.12., 16:30"
+            "title": "Barrick Gold: FED-Entscheidung im Fokus - Aktienanalyse - AktienCheck.de",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSGhadzdxeV9ZUlNDdGZKck04ajJURDAxT0FtRGhMZ2Z2TmJDY2VwTFVuMl96VlBpb0tRMUlGYU5PSEtOY1RnQUtZZ0Rma0wyT1MwMzEwR2dWdzFrSUdoRUxRVmxXQTNOQnhNOVRYSFQtcGc2Q0ZtT3QtVDVVNFpnZlBLWGtaRUp1RGVFQ21NOWRqU085VmVfTk45MWRIQQ?oc=5",
+            "source": "AktienCheck.de",
+            "published": "06.12., 10:13"
+          },
+          {
+            "title": "Gold bei knapp 3.800 US-Dollar: Ist das der Beginn der goldenen Jahresendrallye? - FinanzNachrichten.de",
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZ1YxaVlrc3ljVG1nQndLSFdNS193emlmNFhheE5PUnhJUkJsdFpwMnc0TkhzT21oLWo5SzZoMU9sZUNuR2VWRTV0SHlNVWV5VWtiVVBXdHFHTHgwWnRvcGxncFE0MS1abmg5Ny1sVjl1ZjBSajZUNmhyUWNFRGpBWUNKQ2JpUWxqd3JsajhlZjNUZFhoSnJ4cmMtZi00YVFubU1tRGRUOXBMSDc5T2VpQnNFRUZoVXh2aWY0SWZDY09aX1ZpUmRWRk4yVFBRN2dSMExPTXNDSTMyRmwza20zcWh3?oc=5",
+            "source": "FinanzNachrichten.de",
+            "published": "06.12., 11:27"
           }
         ]
       }
     }
   ],
-  "errors": [
-    {
-      "symbol": "GOOGL",
-      "stage": "news",
-      "error": "Could not fetch https://news.google.com/rss/search?q=%28Alphabet+OR+Google+OR+GOOGL%29+%28stock+OR+shares+OR+earnings+OR+AI+OR+antitrust+OR+cloud+OR+advertising%29&hl=de&gl=AT&ceid=AT%3Ade: HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "errors": []
 }
