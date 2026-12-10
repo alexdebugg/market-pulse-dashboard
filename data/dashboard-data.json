@@ -1,9 +1,9 @@
 {
   "is_sample": false,
   "source": "Yahoo Finance Kursdaten + Google News RSS Kontext",
-  "generated_at_utc": "2026-12-09T17:37:30+00:00",
-  "generated_at_vienna": "09.12.2026, 18:37 Uhr",
-  "market_mood_internal": "risk-on",
+  "generated_at_utc": "2026-12-10T19:12:57+00:00",
+  "generated_at_vienna": "10.12.2026, 20:12 Uhr",
+  "market_mood_internal": "risk-off",
   "assets": [
     {
       "name": "MSCI World",
@@ -12,22 +12,18 @@
       "currency": "EUR",
       "description": "iShares Core MSCI World UCITS ETF als handelbarer Developed-Markets-Proxy",
       "price_decimals": 2,
-      "last_date": "2026-12-09",
-      "last_close": 128.3249969482422,
-      "previous_close": 127.58999633789062,
-      "change_abs": 0.74,
-      "change_pct": 0.58,
-      "change_5d_pct": -1.68,
-      "change_1m_pct": -0.25,
-      "change_3m_pct": 1.33,
-      "change_1y_pct": 14.93,
-      "ytd_pct": 14.81,
-      "volatility_30d_pct": 23.03,
+      "last_date": "2026-12-10",
+      "last_close": 126.94499969482422,
+      "previous_close": 128.3249969482422,
+      "change_abs": -1.38,
+      "change_pct": -1.08,
+      "change_5d_pct": -3.07,
+      "change_1m_pct": -3.06,
+      "change_3m_pct": 0.44,
+      "change_1y_pct": 13.96,
+      "ytd_pct": 13.57,
+      "volatility_30d_pct": 23.21,
       "sparkline": [
-        {
-          "date": "2026-08-06",
-          "close": 128.14999389648438
-        },
         {
           "date": "2026-08-07",
           "close": 128.64999389648438
@@ -383,38 +379,42 @@
         {
           "date": "2026-12-09",
           "close": 128.3249969482422
+        },
+        {
+          "date": "2026-12-10",
+          "close": 126.94499969482422
         }
       ],
       "explanation": {
-        "direction": "gestiegen",
+        "direction": "gefallen",
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
           "China/EM"
         ],
         "bullets": [
-          "Der Kurs ist spürbar gestiegen: +0.58 % gegenüber dem vorherigen Schlusskurs.",
+          "Der Kurs ist deutlich gefallen: -1.08 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: China/EM.",
-          "Wichtigste gefundene Headlines: Nasdaq Emerging Markets Banks Large Mid Cap NTR Index [Index] - boerse.de | EBITDA je Aktie von Stepstone Private Markets Class R Shares – NASDAQ:XPMRX - TradingView."
+          "Wichtigste gefundene Headlines: Nasdaq Emerging Markets Consumer Discretionary Large Mid Cap NTR Index [Index] - boerse.de | Umlaufvermögen je Aktie von Stepstone Private Markets Class R Shares – NASDAQ:XPMRX - TradingView."
         ],
         "headlines": [
           {
-            "title": "Nasdaq Emerging Markets Banks Large Mid Cap NTR Index [Index] - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSnhRZU5Sbk9teWZ1dGlpR01IWXJxTmktY0Mta2hhbGRSYy1JREQ4aEVYRVptVjZkZjlwWE42Rl9ySU51Z1NsY0s0VkpOY2JqYzJrWDNvc0JDZmhCVHlaYzRKeS15NENyamc2b3Fibk0wQXNTR3NSQkU3MGxZRjB2ZGc2ZXNKU1Z0R19QYXM1Y21vUU5Bb3RLaUFWWld4VFlybmdoenF3ZHFEVkhXMUE?oc=5",
+            "title": "Nasdaq Emerging Markets Consumer Discretionary Large Mid Cap NTR Index [Index] - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdDBzUlFSMlM2Q2NSMmwwUThfYnZoWU1uOGlQR2p3MkpVYUdFWHFMdlpmT1BwWVZNUzAzeEVWODdSbjJUQnA0dUxJRnhxRG9QcHVDTGtqczN3eW9jQkloMUhZalFyNV9YcDJyUnk5TFJjaTBOdDVYSWQwbTd5WFRtbG1hYnlvSWtPNlBNTVlscnBDTnlpWk5laTF6bmRibHVxZ3VfQ2x6dUhobnN5NFZoZXBsRXdLQXRqYzRLMTRQOA?oc=5",
             "source": "boerse.de",
-            "published": "09.12., 08:09"
+            "published": "10.12., 09:02"
           },
           {
-            "title": "EBITDA je Aktie von Stepstone Private Markets Class R Shares – NASDAQ:XPMRX - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZU00M25uV3V6RHFGN01JcnNndDdJc1J5eTQ5SWd4eThOWk5MLVZKQWMzWjVkcEFQOElHejNvM2dxamtaVmxOOElCeDZjWnJvb2s2TDZQeE04a21tQ0JmZWNLcWU1QW9sNEx2S2MtdlJqUkwtckw1VWo3NHRnT3JMNHh3RGxBUkhUOHZOejAxNlNvSlZRcHFYWUpHSDlfZTA?oc=5",
+            "title": "Umlaufvermögen je Aktie von Stepstone Private Markets Class R Shares – NASDAQ:XPMRX - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcWJ2ZVV0SkJIZXBzNTJiZWh5NE5GRFZOS3R4ZnpUeXhrTlc1YTYtUk1JS0xrVWhUNWQ4Wnc0NUdWT0VLQy1leEVpYUlHTldQckUzT3p0UEF1T0hWSHNhUXItb0lJbGdaVGd2ZjVoQ1hheGc2YlQ3TS1nc0dWWExndGo2WFRDSVRfY1h0NDJ3d1lZTzM2M0g1djJqeEoxM01TZi1LZ1U1U3YyTTg?oc=5",
             "source": "TradingView",
-            "published": "09.12., 10:03"
+            "published": "10.12., 04:44"
           },
           {
-            "title": "MSCI Emerging Market aktuell | Index | Stand | Kurs - Finanzen.net",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51RUpRcGhNNmE5aEY4SXF0QWhSZHFSNnpSUGROZ0pmLUFmeXIxY1pfNmFlMW43TU85OW80MHQwTGtQVG5XLXlsaG1TMlZaLUE5QThYZnpkSWdoeldpZzd2QzNB?oc=5",
+            "title": "INVESCO MARKETS PLC - INVESCO MSCI WORLD ETF Kurs | | IE000K8VMPE9 - Finanzen.net",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQkdhQkRsUV9nenpUNEl6UTl6VUd0cHB1ekdzb3dLS2Z0RnJrWnYzQnZ6d2VMamd0c1c4SmZIRmJ6TmVvQTY5QVdiczdtYWszQU5INU5Yb3liUGxjRFlxZEduQ0lCdjJ0TTBIVkw5bUdwb1pXYm92eVJ3XzA2SHlGV0tuVF92VFZwZ2hQNA?oc=5",
             "source": "Finanzen.net",
-            "published": "06.12., 14:49"
+            "published": "07.12., 00:00"
           },
           {
             "title": "IncomeShares Nasdaq 100 Options ETP | XS2875105608 | A4A50Q - extraETF",
@@ -432,22 +432,18 @@
       "currency": "EUR",
       "description": "iShares Core MSCI EM IMI UCITS ETF als Emerging-Markets-Proxy",
       "price_decimals": 2,
-      "last_date": "2026-12-09",
-      "last_close": 44.45199966430664,
-      "previous_close": 43.89799880981445,
-      "change_abs": 0.55,
-      "change_pct": 1.26,
-      "change_5d_pct": -1.7,
-      "change_1m_pct": -0.22,
-      "change_3m_pct": -7.39,
-      "change_1y_pct": 16.98,
-      "ytd_pct": 15.92,
-      "volatility_30d_pct": 41.6,
+      "last_date": "2026-12-10",
+      "last_close": 43.89799880981445,
+      "previous_close": 44.45199966430664,
+      "change_abs": -0.55,
+      "change_pct": -1.25,
+      "change_5d_pct": -4.42,
+      "change_1m_pct": -4.72,
+      "change_3m_pct": -6.63,
+      "change_1y_pct": 15.39,
+      "ytd_pct": 14.47,
+      "volatility_30d_pct": 41.61,
       "sparkline": [
-        {
-          "date": "2026-08-06",
-          "close": 46.597999572753906
-        },
         {
           "date": "2026-08-07",
           "close": 46.55400085449219
@@ -803,10 +799,14 @@
         {
           "date": "2026-12-09",
           "close": 44.45199966430664
+        },
+        {
+          "date": "2026-12-10",
+          "close": 43.89799880981445
         }
       ],
       "explanation": {
-        "direction": "gestiegen",
+        "direction": "gefallen",
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
@@ -816,7 +816,7 @@
           "Geopolitik/Sicherheit"
         ],
         "bullets": [
-          "Der Kurs ist deutlich gestiegen: +1.26 % gegenüber dem vorherigen Schlusskurs.",
+          "Der Kurs ist deutlich gefallen: -1.25 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, China/EM, Geopolitik/Sicherheit.",
           "Wichtigste gefundene Headlines: BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A1421D | LU1305479401 - Finanzen.net | Geldanlage: Warum Schwellenländeranleihen wieder attraktiv sind - Handelsblatt."
         ],
@@ -825,7 +825,7 @@
             "title": "BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A1421D | LU1305479401 - Finanzen.net",
             "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMEdhTFJmS2ZyYkxCd2hVa1VfVjFsRWNvTkJLdWhaOEZHWlFJWlg3cjQyNTdlNEpVdTVaMk5ReTF2N0RvZVRkM19tZzRJOThYR1FKcTJYOUVPNm9fc19XNHg3VklmS2lKLXMxSHNZTWZxVTA1XzJvMlhpeTlTM0ViSW95RQ?oc=5",
             "source": "Finanzen.net",
-            "published": "01.12., 00:00"
+            "published": "04.12., 00:00"
           },
           {
             "title": "Geldanlage: Warum Schwellenländeranleihen wieder attraktiv sind - Handelsblatt",
@@ -855,22 +855,18 @@
       "currency": "EUR",
       "description": "iShares MSCI World Small Cap UCITS ETF als Small-Cap-Proxy",
       "price_decimals": 3,
-      "last_date": "2026-12-09",
-      "last_close": 9.23799991607666,
-      "previous_close": 9.151000022888184,
-      "change_abs": 0.087,
-      "change_pct": 0.95,
-      "change_5d_pct": -0.78,
-      "change_1m_pct": 0.74,
-      "change_3m_pct": 2.67,
-      "change_1y_pct": 19.17,
-      "ytd_pct": 18.74,
-      "volatility_30d_pct": 19.62,
+      "last_date": "2026-12-10",
+      "last_close": 9.128999710083008,
+      "previous_close": 9.23799991607666,
+      "change_abs": -0.109,
+      "change_pct": -1.18,
+      "change_5d_pct": -2.29,
+      "change_1m_pct": -1.81,
+      "change_3m_pct": 1.58,
+      "change_1y_pct": 17.88,
+      "ytd_pct": 17.34,
+      "volatility_30d_pct": 19.77,
       "sparkline": [
-        {
-          "date": "2026-08-06",
-          "close": 9.206000328063965
-        },
         {
           "date": "2026-08-07",
           "close": 9.22700023651123
@@ -1226,21 +1222,25 @@
         {
           "date": "2026-12-09",
           "close": 9.23799991607666
+        },
+        {
+          "date": "2026-12-10",
+          "close": 9.128999710083008
         }
       ],
       "explanation": {
-        "direction": "gestiegen",
-        "confidence": "mittel",
-        "summary": "Plausibler Nachrichtenbezug: Der Kurs ist gestiegen und die gefundenen Schlagzeilen enthalten überwiegend positiv wirkende Formulierungen. Die Quellen passen damit zur Richtung, beweisen aber keine Kausalität.",
+        "direction": "gefallen",
+        "confidence": "niedrig",
+        "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
-          "Zinsen/Fed",
+          "KI/Tech",
           "China/EM",
           "Gewinne/Analysten"
         ],
         "bullets": [
-          "Der Kurs ist spürbar gestiegen: +0.95 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: Zinsen/Fed, China/EM, Gewinne/Analysten.",
-          "Wichtigste gefundene Headlines: Small-cap stocks with strong earnings: 13 deliver over 50% returns in CY26 - TradingView | Banks Cut Rates For New Borrowers, Putting AFG's Mortgage Business Under Pressure - TradingView."
+          "Der Kurs ist deutlich gefallen: -1.18 % gegenüber dem vorherigen Schlusskurs.",
+          "Gefundene Nachrichten-Themen: KI/Tech, China/EM, Gewinne/Analysten.",
+          "Wichtigste gefundene Headlines: Small-cap stocks with strong earnings: 13 deliver over 50% returns in CY26 - TradingView | Small Caps: Chancen in der Realwirtschaft - e-fundresearch.com."
         ],
         "headlines": [
           {
@@ -1250,10 +1250,10 @@
             "published": "07.12., 03:48"
           },
           {
-            "title": "Banks Cut Rates For New Borrowers, Putting AFG's Mortgage Business Under Pressure - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTGY2WmRkWDctRmt5Zlc0cGdsWEFmQzgxLTJ5NFJQQ2FMRC1BQklidHFUMnR1Q1FyZHN2aEY2UE1jN3hudWdIQy1FdWkwd3lPOTRQSy14Y0theUdRX3BPSkhNU0R1MkdULS1JNEpldUNfSmhhbGNPNURIck1CMW5vRkl1Q3IzakVxM1RDcGJHY1Q5eFljaTVVMjRhbHhvZkVWLUNyWFY3V3hlWXREb25UWlFUZHdmaDEzdzUyTG9fMlVTSE51ZmdHSFo0cnU1V1ZFc0JsN2pB?oc=5",
-            "source": "TradingView",
-            "published": "09.12., 01:42"
+            "title": "Small Caps: Chancen in der Realwirtschaft - e-fundresearch.com",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUFM4UVhpQ1Q1R0JpNGhyc3ZXalJTeEoxajBVSzQxT01wakJHcmNsWVRDOE9yaUZpOVJ0WG1VWDBLNHdlNkpKOE5YZzNqX1E4Y3pqaHZhV1hrY2VPTW5BUDBwZTdIaThrTEdaNHE2bDZNWUdZS1hJd3RtamdZVmpzU1YzMGxmdkd1TFhFbm5MT1RReGxHNlRNZjNRaHdCLXBWTkZlRnNKcmhMODBjcGtVNVFteDAxNjg?oc=5",
+            "source": "e-fundresearch.com",
+            "published": "23.10., 09:00"
           },
           {
             "title": "Emerging Mrkts. u. Small Caps stark - AktienCheck.de",
@@ -1262,10 +1262,10 @@
             "published": "07.12., 01:14"
           },
           {
-            "title": "Small Caps: Chancen in der Realwirtschaft - e-fundresearch.com",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUFM4UVhpQ1Q1R0JpNGhyc3ZXalJTeEoxajBVSzQxT01wakJHcmNsWVRDOE9yaUZpOVJ0WG1VWDBLNHdlNkpKOE5YZzNqX1E4Y3pqaHZhV1hrY2VPTW5BUDBwZTdIaThrTEdaNHE2bDZNWUdZS1hJd3RtamdZVmpzU1YzMGxmdkd1TFhFbm5MT1RReGxHNlRNZjNRaHdCLXBWTkZlRnNKcmhMODBjcGtVNVFteDAxNjg?oc=5",
-            "source": "e-fundresearch.com",
-            "published": "23.10., 09:00"
+            "title": "Russell 2000: KI allein ist nicht das Problem - LYNX Online Broker",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWFFPdWRGcmdpR2RFSXlkZV9jdWRPRUZpQkh4SGU0MmhrMlVMWWNDR3VWdk1NY3g4emN6M2d1bzFya3Vpd1JISE9WdE9PT1ZFZFoyOFRYRXRZUGI3M0xnTWhKMkZ1NTdOQS1HOFhFXzVRMENEMUI3U2RDZ2s0Z3FEZElBZFBSYUxuc3VWSGtvRkExUFVaci1hUi1R?oc=5",
+            "source": "LYNX Online Broker",
+            "published": "23.11., 09:00"
           }
         ]
       }
@@ -1277,22 +1277,18 @@
       "currency": "USD",
       "description": "Alphabet Inc. Class A",
       "price_decimals": 2,
-      "last_date": "2026-12-09",
-      "last_close": 281.090087890625,
-      "previous_close": 284.54998779296875,
-      "change_abs": -3.46,
-      "change_pct": -1.22,
-      "change_5d_pct": -3.61,
-      "change_1m_pct": -2.45,
-      "change_3m_pct": -15.49,
+      "last_date": "2026-12-10",
+      "last_close": 271.99420166015625,
+      "previous_close": 282.5400085449219,
+      "change_abs": -10.55,
+      "change_pct": -3.73,
+      "change_5d_pct": -6.76,
+      "change_1m_pct": -5.35,
+      "change_3m_pct": -19.65,
       "change_1y_pct": null,
-      "ytd_pct": -10.19,
-      "volatility_30d_pct": 54.52,
+      "ytd_pct": -13.1,
+      "volatility_30d_pct": 55.07,
       "sparkline": [
-        {
-          "date": "2026-08-04",
-          "close": 377.6499938964844
-        },
         {
           "date": "2026-08-05",
           "close": 362.42999267578125
@@ -1647,7 +1643,11 @@
         },
         {
           "date": "2026-12-09",
-          "close": 281.090087890625
+          "close": 282.5400085449219
+        },
+        {
+          "date": "2026-12-10",
+          "close": 271.99420166015625
         }
       ],
       "explanation": {
@@ -1656,37 +1656,38 @@
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
           "KI/Tech",
-          "Regulierung"
+          "Regulierung",
+          "Geopolitik/Sicherheit"
         ],
         "bullets": [
-          "Der Kurs ist deutlich gefallen: -1.22 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: KI/Tech, Regulierung.",
-          "Wichtigste gefundene Headlines: ZoomInfo Technologies bringt Plugin für den Gemini-Agenten von Google Cloud auf den Markt - MarketScreener Schweiz | AWS und Azure werden Cloud-Gatekeeper, Startup-Verband fordert Google-Prüfung - Trending Topics."
+          "Der Kurs ist deutlich gefallen: -3.73 % gegenüber dem vorherigen Schlusskurs.",
+          "Gefundene Nachrichten-Themen: KI/Tech, Regulierung, Geopolitik/Sicherheit.",
+          "Wichtigste gefundene Headlines: Digitale Souveränität in der Google Cloud: Interview - Security-Insider | Quantum Aktie: eShield-Q ist auf AWS und Google Cloud verfügbar - Goldesel."
         ],
         "headlines": [
           {
-            "title": "ZoomInfo Technologies bringt Plugin für den Gemini-Agenten von Google Cloud auf den Markt - MarketScreener Schweiz",
-            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSURaWXpDQlJzTG1jZGFxenpFS0l4TVZuQXFudmZ6eU90ZC1zTW9ISGZUdHBVZVAtb053UUx1b1kzUGVEQVhHYWNvYkV0REd0X3h2SjE4RW9BamdnTzQ2Q0FVX0dPaE9FX2UzUURjZ1BuZHNqS2FnUVdEcFptcHRpOFo0TzV0STRZY0J1QWVHZjQxNXYweXVNckU3Z1pmTWN6aWRYdS1NSFlLRVZ6YmppMV9UVEFCTkxzS1Q5M1FIMmp1SUwxU3Z2cThiT2tLcE1ybGRTMW4ydkxfT0ExVlJ3V2ZJME9Vbm5HUU5rNg?oc=5",
-            "source": "MarketScreener Schweiz",
-            "published": "09.12., 16:28"
+            "title": "Digitale Souveränität in der Google Cloud: Interview - Security-Insider",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdlZSM3Z5RmtQNnFuSm4yVnRPajhUMUZQQUpyWlN4MlRiVWlRODRtS045cnd6a3EyTVlNaWdwemdHNXJtSldmbGMwQThtS3lYNFR2VjR0dkNaYVZvNmJNLXZYLUZFZWVCaVI1cU5qbmFXcWxUemlRQm5TODBoRkVDVTNyMnltMGNWbHlUWmNSSF9DOFpoWWh0VmJveTBPdk9MSU1jeVBtNzNaOXBCNG5tOWE0ZUk?oc=5",
+            "source": "Security-Insider",
+            "published": "10.12., 15:00"
           },
           {
-            "title": "AWS und Azure werden Cloud-Gatekeeper, Startup-Verband fordert Google-Prüfung - Trending Topics",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU0lTdHF0bTFZN2piZ3hRNFFfeVlFeUFBNEJ0TURuLV9tX28yRU55RGJ1QU8tU2pVMDhtSm5UMkVWUjduQVdETTd5bHZEOGo0NzRJQUlpQ1RnVjBXVnpGOW1rck5yUVVzWjF6WTJGODMwSDhwVjlZSzVPVU10cUlHUlotVQ?oc=5",
-            "source": "Trending Topics",
-            "published": "08.12., 19:36"
+            "title": "Quantum Aktie: eShield-Q ist auf AWS und Google Cloud verfügbar - Goldesel",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNlRVYTJhSHowamNnTHAtWV9QRHFlVzktZTYtQXNiR2N0MGlITVRFbGlSbVg3WGl0RWhKczRGcFZiTGdrV093WVo2WWVXU2IyWFpIaHB4Zms5ejVwVjhVSGZESjVKSkR3ZVB0c0tYRlJQQWg1T29zMWpvVUlQZEQzQ2w0SGdmVjFrcU80WjBQWmRwd2tQQjkxWXNB?oc=5",
+            "source": "Goldesel",
+            "published": "10.12., 15:18"
           },
           {
-            "title": "Alphabet Aktie: Google gibt Gemini ein neues Bildmodell - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYUhJZWl2QXhnb3ZKQzV2UXJwNTdzVFJqU1ltMnlDa1htaFJfSlMtd3dHSUhzMnp4Y2dhYjR5dWxKNTFnNkplQTROc3dzMmRmbHAyalFjTHNyLWNzYzdrb2hxeFVDM0MyNmJGMU0xLTVvVG9JaVJVUXJxczF5UXI3dFlqRmZFa1AzSTBtdHZLWW5NSThCT2hhTlV4WC12dFJIb1M3VDVoejF5dw?oc=5",
-            "source": "Börse Express",
-            "published": "09.12., 16:35"
+            "title": "Google-Software durchleuchtet Post-Cloud – Versprechen des Bundesrats entlarvt - Watson",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMndHRHptYzdGSldtVEtCMHc4dW15RllVMW5yVlk5U2dVRVVBS2RfLXBTdjJmQlpPMURRcnVFbXgxM3d1OEdTQ1p2dzlrcEpkMGExSDRtMDFBd25ZZG5HUnd3QmlrbDYzZmJaVE9QMkhzU3A1bGNtTXNNWmpBTTdQOXU2YXoxVmF2Vy1sUGpKUWtGZUY0bUNQUmZBaVFuUHVVTE1vdm1sOVVHaXdpSHpEOG5BSEo?oc=5",
+            "source": "Watson",
+            "published": "10.12., 11:02"
           },
           {
-            "title": "Google AI Studio: Textanweisungen erzeugen produktionsreife Android-Apps - BornCity",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQWVGYmtvenZBY2d1WlQ0VHJXeXZCRFpMVzIzV0t5N2xOWEZZRE00bVZad2RMdDlzbkE1NUpsWVRXSWVUd2VqMFZsRDA3dkZ3SVl3SEx4RWN1MEJ1QV9fOTc2RnhheUphYjgtZHJ0XzhIdmNvVzRBRkdYb2VSdG8weDFKTGlWWF9tMjVVMkRyaWdiMW90SVhCdFRoYk1QTWc?oc=5",
-            "source": "BornCity",
-            "published": "08.12., 23:20"
+            "title": "Ai2 gibt Einblick in sein nächstes Olmo-Modell, trainiert auf Google Cloud TPUs - Unite.AI",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbEh0OFVSYUE4ZmpadEcyb1FoYnFPVEZ1eXktRU1TMk9MXzhxXzJhTzR2cnJic0dwdGlLSkQ5bUhJN0NQRkc2eEV4dzRkQ0I4Skk1M0JWc2xpTnNaZll3bUl5bVU4blBSY2pUYU5CVmk4NlEzWWw1emRLeUM4al8yQ3FuVWVWMHo1cVE?oc=5",
+            "source": "Unite.AI",
+            "published": "10.12., 16:52"
           }
         ]
       }
@@ -1698,22 +1699,18 @@
       "currency": "USD/oz",
       "description": "Goldpreis, primär über Gold-Future, fallback XAU/USD",
       "price_decimals": 2,
-      "last_date": "2026-12-09",
-      "last_close": 3807.800048828125,
-      "previous_close": 3797.10009765625,
-      "change_abs": 10.7,
-      "change_pct": 0.28,
-      "change_5d_pct": 3.49,
-      "change_1m_pct": -7.45,
-      "change_3m_pct": -13.6,
+      "last_date": "2026-12-10",
+      "last_close": 3728.800048828125,
+      "previous_close": 3801.800048828125,
+      "change_abs": -73.0,
+      "change_pct": -1.92,
+      "change_5d_pct": -1.12,
+      "change_1m_pct": -7.48,
+      "change_3m_pct": -15.43,
       "change_1y_pct": null,
-      "ytd_pct": -12.28,
-      "volatility_30d_pct": 31.71,
+      "ytd_pct": -14.1,
+      "volatility_30d_pct": 32.07,
       "sparkline": [
-        {
-          "date": "2026-08-04",
-          "close": 4152.60009765625
-        },
         {
           "date": "2026-08-05",
           "close": 4305.2001953125
@@ -2068,48 +2065,50 @@
         },
         {
           "date": "2026-12-09",
-          "close": 3807.800048828125
+          "close": 3801.800048828125
+        },
+        {
+          "date": "2026-12-10",
+          "close": 3728.800048828125
         }
       ],
       "explanation": {
-        "direction": "gestiegen",
+        "direction": "gefallen",
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
           "Zinsen/Fed",
-          "Inflation",
-          "Regulierung",
-          "Geopolitik/Sicherheit"
+          "Inflation"
         ],
         "bullets": [
-          "Der Kurs ist leicht gestiegen: +0.28 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: Zinsen/Fed, Inflation, Regulierung, Geopolitik/Sicherheit.",
-          "Wichtigste gefundene Headlines: Goldpreis wartet auf neue Impulse von der Fed am Abend - Finanzen.net | Gold: Fed communication shapes CTA risk – TD Securities - tmgm.com."
+          "Der Kurs ist deutlich gefallen: -1.92 % gegenüber dem vorherigen Schlusskurs.",
+          "Gefundene Nachrichten-Themen: Zinsen/Fed, Inflation.",
+          "Wichtigste gefundene Headlines: Gold nach Fed-Zinserhöhung unter Druck: Gewinnmitnahmen beenden Rally auf Dreiwochenhoch - Finanzen.net | Gold nach Fed-Entscheid unter Druck: Was nun? - Der Aktionär."
         ],
         "headlines": [
           {
-            "title": "Goldpreis wartet auf neue Impulse von der Fed am Abend - Finanzen.net",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdDRYeE9BZXM5Y1djMHRBekZwQ0doN3VxVDREamVtQmJGTm9NblJnX2twN0p0b18zR3l4Vy1ld1NnWk1kVFlUeFdNVkVKSXdhX3FhQVJjZlVzdGp0UlhhSE4yUDJMYm9XdVY2ZU9XZFZLdXl6OFNwekQtemVOeHFPS19qWHVfUmVjS2txN2k5YWNUZGM4cUMtS1luV3E1eFdiTU1OQzVjWndoWHhMRjU2M1NKRlpSVGl5MU1zNA?oc=5",
+            "title": "Gold nach Fed-Zinserhöhung unter Druck: Gewinnmitnahmen beenden Rally auf Dreiwochenhoch - Finanzen.net",
+            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVkdBTmJLV21ma3BiRDdabEluYlhicXluR0Y1X2hrNWExd1JvdTVrN3UxYXZfWjFfYWFaUl9ITjZ3d3FDTkliejZ6Qk5TdklGMkVpNzlYeDVaYVVwaU1HZHl1Y19BdmNUdHRvUEFVejIxNEFFbC1NUFJnZTU5X1ctekd0UkF0SWZoR05mbzF1dGljRHhVZnZ1d0VQcURlWU5IdDBGWkRxLW9TQ2FhRGFCdGRtdmlDbjluaGVfTTBFMEZxQ3ZzcDRwQkVtQlAwTjZIeVhnSEM0VXpRXzlLNEJmU1hYRmM1ZmdvU3JpaEJROVltQQ?oc=5",
             "source": "Finanzen.net",
-            "published": "09.12., 07:26"
+            "published": "10.12., 09:24"
           },
           {
-            "title": "Gold: Fed communication shapes CTA risk – TD Securities - tmgm.com",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdUlSSU05VzVGMUhEUzgzTTdxdlppamFLR2xFQ2Q1dmE2RjdEcDNGYVNkOW5QRmptRkN3eDREaVc5clU1UFl0Z0hseE5fOTBtWFp6SDRhU240TDZfb090ZjJmV3U4UV9hcjkySnhUTE1hcGk2bjdzM1FTeU9kc01UU0d1R283a1o2MVlDcjNHNngtaHJmeldOR1IwM3lxTmNjM1E0dFNDWVJSVm5HekwyTzd3OEJQTy1SbVE?oc=5",
-            "source": "tmgm.com",
-            "published": "09.12., 15:20"
+            "title": "Gold nach Fed-Entscheid unter Druck: Was nun? - Der Aktionär",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMU5IV0k2LXRrbS1BS0tldmZlMXI4LTRpYnJyYmt0NEZ5d0U2NXAwNWJxMDdpODRWdDNBRWMxY1ZjTzIwOU9udzYzLUF2SG9uczFZRWVncHZmckNnNFd3ckMyWEdlNGpaWndQSi1BZjM2b2IxakVIN1NmN1hKUmpUX0xyeWU1VHR6WDhIZjA4RHU3dzJOU25pd1pGN2FzZXpXY2c?oc=5",
+            "source": "Der Aktionär",
+            "published": "10.12., 08:30"
           },
           {
-            "title": "Ölpreis und Inflation: Goldpreis stürzt ab - weekend.at",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GSEFHczN5MHNLV09HNkxob2pPYlNBOFkyckFodmptMFhIM2NYWEt4b0tIT1NMS0xpa2FXV1JQOTFBbmVtM2U0WFhZLUloQnhpaEo5OVBUZnJSc0JNVE5ONnJxcUhGajFCU0lv?oc=5",
-            "source": "weekend.at",
-            "published": "09.12., 16:33"
+            "title": "Goldpreis nervös nach Fed und vor US-Inflationsdaten: Welche Chancen hat Barrick Mining auf eine Weihnachtsrallye? - BörsenNEWS.de",
+            "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOemdHYldhV1BaaEE1TDRMMDhpbHVWdEQ0bXNnbzdoN3VqMS0tTE1NOFlTREo4SUNwcml2NUNId1FqNThvaTFHQVdpeDZLQjN6bVdmMmtOeDROXzlqZHM5R0g4LWlvejYxTDVUZUdNeWpka0FkWkdMczNFSy1DYkFGRU5hRTJmejRGVnJhVnNjdWZXc19tZ2ZTVEtFQ3FXNWhObklfZGQ2UU1wLWRuZXpyVk42T0tZSzJXaHFDUVktTnN1RU9BZEVtdnc0bGNwVVdzSXF2MzZhdGg5WWJ1UEI5SXk3dGp1ZkN1c0ZjazR5a0xDNzZOenZic3JiWHpLZWJBdkc0WloyM0xZTkNzZGc?oc=5",
+            "source": "BörsenNEWS.de",
+            "published": "10.12., 11:28"
           },
           {
-            "title": "Goldpreis: Hochspannung vor Fed-Entscheidung - finanzen.at",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUWZEd29qbGlDcmJsVGxTMElJbVpEYVVyQ2hvQ2E3UWg0NjFUMHlFT2hvRHpucHBQemlFV1lpaWJ0X2xsOEpnTzdTRmFrdFhGU0tuT0VRRGhhSTI1OW1SOHZRa2NGalNCVE1ZNTB4R19ka2hhX3lYQjV4S3FSMDlXejVVb3Q5RklCRmd2Nm03VDJGWUkwVmxKZUs2NkRDbGVqLVE?oc=5",
-            "source": "finanzen.at",
-            "published": "09.12., 07:26"
+            "title": "Nach dem FED-Entscheid: Durchbricht Gold jetzt diese entscheidende Marke? - Börse Online",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZGgxRXZzbUUwcXdLZjNZRncyT1BORmh3M2o3QVNRcTFYVVk2M2pXYW51RGVUOHhneExBNjRHREF2UVVQMl8xVjU3VFVLMzZMcGhkeUdZYzFKU1k2aV9CUVlNeWk1R1N3bncxX2lyRWc2ZUFLQUtxVGR2V1ROaGxKM2NZTFBXbGwxNlhfMEZVX2hwM3BtWWZuV05sSV9Ob2NzTXZKSV9qTGEwY3hKVHBzaUlxaEQyUkN2QW9uRmdwazh2RWczMnkzZTZKU01yeU1iQXc?oc=5",
+            "source": "Börse Online",
+            "published": "10.12., 17:18"
           }
         ]
       }
