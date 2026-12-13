@@ -1,8 +1,8 @@
 {
   "is_sample": false,
   "source": "Yahoo Finance Kursdaten + Google News RSS Kontext",
-  "generated_at_utc": "2026-12-12T19:16:22+00:00",
-  "generated_at_vienna": "12.12.2026, 20:16 Uhr",
+  "generated_at_utc": "2026-12-13T18:49:39+00:00",
+  "generated_at_vienna": "13.12.2026, 19:49 Uhr",
   "market_mood_internal": "neutral",
   "assets": [
     {
@@ -390,13 +390,13 @@
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
-          "KI/Tech",
+          "Zinsen/Fed",
           "China/EM"
         ],
         "bullets": [
           "Der Kurs ist leicht gefallen: -0.24 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: KI/Tech, China/EM.",
-          "Wichtigste gefundene Headlines: Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net | Nasdaq Emerging Markets Consumer Staples Index [Index] - boerse.de."
+          "Gefundene Nachrichten-Themen: Zinsen/Fed, China/EM.",
+          "Wichtigste gefundene Headlines: Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net | Nasdaq Emerging Markets Real Estate Large Mid Cap Index [Index] - boerse.de."
         ],
         "headlines": [
           {
@@ -406,10 +406,10 @@
             "published": "10.12., 00:00"
           },
           {
-            "title": "Nasdaq Emerging Markets Consumer Staples Index [Index] - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZjFUTkVqekZWT1FDTW1DRFpmYUpGaUlNdGFNVG1rckZpOFRWajFmd1VVN1hhXzBEZW1NdzQycUp5TXZWUDk0cGNHSnBScEZtS2E4SktSRF9wMG5pb2l1eFdfdHlHcjlmTDA5QWpzSFh4Nm1obk5oeG9GX1ZZbUFleElGWXVlcG5KdlpWejZpVHJwRGg1ZFFYRXNKR1dEZ1ZfbHBLdA?oc=5",
+            "title": "Nasdaq Emerging Markets Real Estate Large Mid Cap Index [Index] - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVE0ydmF5N3BwNVdOWUQ2LXhCZGZxRkt1QVY5NFlEZHc4aUkxekFla2pNQmpNNUFNbVZzWWlKUFJVMFA1cFA1WW1RRkpPbU1lMVhnLWN1UXloejBaRWV6QUpoV0JXc09TOWVXdm5pMTFEUE5PcEFWdGFGcHVLTGlObHBnV0RjOVRGa2xtU00zUFdVYTZ2aWRKZUcyU214d0pvQ1RyOTdGNWRTN1FuVVE?oc=5",
             "source": "boerse.de",
-            "published": "12.12., 03:02"
+            "published": "11.12., 09:00"
           },
           {
             "title": "IncomeShares Nasdaq 100 Options ETP | XS2875105608 | A4A50Q - extraETF",
@@ -418,10 +418,10 @@
             "published": "27.11., 09:00"
           },
           {
-            "title": "Wall Street opens mixed as Nasdaq edges up with AI stocks aiming to rebound - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMHQyekFkWTVHbkhFSVZkalNIQXVqTUdteGh3ZDVCbV85QURKUkxuSXpPOU9YeHJ1YnF5X19SQkpOLWhSZGpfVUJCUkJGRk1GTEtZZTNFVFhMM1lCLWI0WU1UWGJtOUkyeTh5RUlpRUw2N3BOc21EblVQVHFaZWxRa05WVlNkN1ZqSVEtNzBucXVWMVVrZmFTaktBNllteVNHNlhHNHJXYVk1ZERPbWc1UU50WFVVLXZXS2NLWmNscWJHbEtEbGJ5Z1BDbw?oc=5",
+            "title": "Anzahl der Aktionäre von BlackRock Credit Strategies Fund Class U Shares – NASDAQ:CRDUX - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUENJT2RyYVB5Y0V3MjlJWnJoZTlYYW1GYTlKdG8tejRndmJiYmxudTFDc1AxTkE5Ym5RQjhIM1FYUEhPSmpxTHFOSUYtV0FRZExfbFRCa3ZQZ2pCTWVNUnFSc2tUY09yWW9Dc3dBazdicDlUamk3S2w1aFpLNDN1MV8xektyMzV1Nno2Ymh4aHYzOFFOWXNHcmFHdWtVTnlIQ3RPcVlSOA?oc=5",
             "source": "TradingView",
-            "published": "11.12., 15:46"
+            "published": "12.12., 05:48"
           }
         ]
       }
@@ -841,10 +841,10 @@
             "published": "07.12., 00:00"
           },
           {
-            "title": "Emerging Markets: Schlechte Nachrichten, gute Einstiegschancen? - e-fundresearch.com",
-            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQY3Nnb01ZWm1lX3dTNW5aS1Y0M0VVME4tSzc4M3FaaHJjRzBmZDJzSDQ1LTBVeWZTcG1wZjBYZWpadlJBa3Nnaks1WFdDSWNPaXJfWUlfWkcwbklfdnctdWRMcnk3LU1GRzU0WUZ6UDhUZXp5MmNia1VLTllCSXoyYlhKMEI2amZQeXptVjFPb21nU3R5Y0ZXeURZZml5VVRCWkpjWTY4Z2ZlbmpLR3g5eUNQT0JuVzVrOHdnQ1V1bTgza0pNWFpEMGJCODhzZGs?oc=5",
-            "source": "e-fundresearch.com",
-            "published": "09.04., 09:00"
+            "title": "Emerging Markets Free-Index zugelegt - AktienCheck.de",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONmp4b1NqNVBydGJFZHRMc0Vza1RLdlVTQ3E0SzV3d0xYZVhOR2RxYVgycTNCNXBoZVI3Sk1kLWR1S3lES0dYWElMYzJid3piZGZNVEZYT1NVUGVSbmxnT2drOV9rT1NYVzE0Y1FLSTZoclUtal9LVElCNzdtSGJFRkJUczl3UQ?oc=5",
+            "source": "AktienCheck.de",
+            "published": "05.12., 19:57"
           }
         ]
       }
@@ -1231,14 +1231,45 @@
       ],
       "explanation": {
         "direction": "gestiegen",
-        "confidence": "niedrig",
-        "summary": "Keine belastbare Begründung gefunden: Für diesen Wert wurden beim automatischen Abruf keine aktuellen verwertbaren Schlagzeilen gefunden. Es wird daher bewusst keine Ursache behauptet.",
-        "themes": [],
+        "confidence": "mittel",
+        "summary": "Plausibler Nachrichtenbezug: Der Kurs ist gestiegen und die gefundenen Schlagzeilen enthalten überwiegend positiv wirkende Formulierungen. Die Quellen passen damit zur Richtung, beweisen aber keine Kausalität.",
+        "themes": [
+          "Zinsen/Fed",
+          "KI/Tech",
+          "Geopolitik/Sicherheit",
+          "Gewinne/Analysten"
+        ],
         "bullets": [
           "Der Kurs ist leicht gestiegen: +0.07 % gegenüber dem vorherigen Schlusskurs.",
-          "Nächster sinnvoller Schritt: Nachrichtenlage manuell prüfen oder eine bessere News-API anbinden."
+          "Gefundene Nachrichten-Themen: Zinsen/Fed, KI/Tech, Geopolitik/Sicherheit, Gewinne/Analysten.",
+          "Wichtigste gefundene Headlines: Small-cap stocks with strong earnings: 13 deliver over 50% returns in CY26 - TradingView | Diese US-Small-Cap-Aktien sind jetzt attraktiv - Morningstar."
         ],
-        "headlines": []
+        "headlines": [
+          {
+            "title": "Small-cap stocks with strong earnings: 13 deliver over 50% returns in CY26 - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZEZlZ0hYcWVkWXNMSkhsWkdaWGE4Wl9oN2l2Nk5vVHpPZzhweUJfUm4tdUxhMWxSSnlhTGU3enhQZVFIcl9STmVHdVZVanFoV05LRTRNSHRGNWQxamVGRThTRi1KWlpHUGd2Tk9tZTdtZW94ek1yaTZySzBPMDgweTBuUlpwX2VxOXVFSnMzLXBrNFBoalc5RDFvQnBYeHVHcnVJNlg1bzZzUWw2cGJqbkdOVUpzd1BwMXFSWW9vN3Z5aDBLN25TaEZTdVd6Y0U?oc=5",
+            "source": "TradingView",
+            "published": "07.12., 03:48"
+          },
+          {
+            "title": "Diese US-Small-Cap-Aktien sind jetzt attraktiv - Morningstar",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNXF1VURGVVhhSUhQWnc3NDlSUTVfU3BWb2hXd3pPN1Z5VWFGa2p4WV84cFd1WTlVaEFheEZ4eVhUVjBlVnBwdlBHTURVR2ptUGMzME5DeFNfR3lHVUhGTHRMVmIwU2ZXNFJUdlBlYW1XZ2M4aXJMTTlCWnNLbmxZc3FndTVMV1NXdmQ5cm9sdVQ?oc=5",
+            "source": "Morningstar",
+            "published": "06.07., 09:00"
+          },
+          {
+            "title": "Russell 2000: KI allein ist nicht das Problem - LYNX Online Broker",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWFFPdWRGcmdpR2RFSXlkZV9jdWRPRUZpQkh4SGU0MmhrMlVMWWNDR3VWdk1NY3g4emN6M2d1bzFya3Vpd1JISE9WdE9PT1ZFZFoyOFRYRXRZUGI3M0xnTWhKMkZ1NTdOQS1HOFhFXzVRMENEMUI3U2RDZ2s0Z3FEZElBZFBSYUxuc3VWSGtvRkExUFVaci1hUi1R?oc=5",
+            "source": "LYNX Online Broker",
+            "published": "23.11., 09:00"
+          },
+          {
+            "title": "Cash Burners Like Lucid, Joby Beware: A Fed Hike Could Put Speculative Small Caps on Notice - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxON3JoT1JvRFExWlpyUHhmbFV2QXZOU2ZLZkV3eGZwNDhzQ3QzT01jMVNNd29xalNKTEJZMTJ0cWNCVGEtR0NqS1BjYkZSY1RVUnhoR3MxVVl2Zm0wcFhKQ1dFaDB2dThCd0tIRWV5ekJQajV4MjNGTEVoYW5kQ0tvQTgyQVJZOTZUNTlSSjExM2hRVmc5dG9Yb20xbWgwODhyLVdqN2xCSS11XzNvb0VTQno2UTlQaWtfRmZEOFg4NkI3bG9Rb2YzUHpyX2tldTYxdWxKNXZuSEZMVmYyQkhINQ?oc=5",
+            "source": "TradingView",
+            "published": "08.12., 17:38"
+          }
+        ]
       }
     },
     {
@@ -1626,12 +1657,11 @@
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
-          "KI/Tech",
-          "Gewinne/Analysten"
+          "KI/Tech"
         ],
         "bullets": [
           "Der Kurs ist deutlich gefallen: -1.15 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: KI/Tech, Gewinne/Analysten.",
+          "Gefundene Nachrichten-Themen: KI/Tech.",
           "Wichtigste gefundene Headlines: Google Cloud und Salesforce präsentieren Geminiforce: Informieren, verkaufen, nachbereiten ohne App-Wechsel - Report Verlag | IT gegen soziale Krisen: Atos zum Google Cloud Global Social Impact Partner of the Year 2020” gekürt - Atos."
         ],
         "headlines": [
@@ -1648,16 +1678,16 @@
             "published": "10.12., 20:05"
           },
           {
-            "title": "Opinion: 21x Earnings Would Put Alphabet Stock Back at $399. Its 5-Year Average Is 22x - TIKR.com",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZEY2Y0xmal9JUVlHR05jLVFjd3NubERjdmt0dmFtbTl6VnpFd3lpdFpHc0FhS0pDYWd2M1lFMUJGRXJiaVdDVVR1b09icVRZd0V6TEtRcXUwUC1jOVhCbTVKdWg0dmhHTU9jdFE3OVZiMlVjbzN1S0h0RnRuTF90aXNndTJHUzJ0NnpENy1mUFlTU1lCeUl1X2NyazkyRTJnQWYwTkVka3FrMGJjZVY2Y0d3?oc=5",
-            "source": "TIKR.com",
-            "published": "12.12., 11:10"
+            "title": "Alphabet Aktie: JPMorgan setzt auf Cloud - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdDFlM2RMMlctX19qWUpwQWM5WE51Sl9qTHY4SVYwdUYyMWVUNWlKRS1hWEFhRmNEdTZ6TkZGZ3VtSkdGQ0pxazRqMWJVMnZ2OTlRUTlhM2dKajgzMERIWldtU01DQWhrNGIwSFpDSkhCQkRKTnJVNXRWU3k4VW82UUpBRDR5eXN3TlRGS3Fzbkk3Z1ZtekE?oc=5",
+            "source": "Börse Express",
+            "published": "13.12., 10:42"
           },
           {
-            "title": "CAMP Digital case study - Google Cloud",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91U3A5NXJaUUFQeTlEbzlxLWdKQzViYzdYNG5vWEFJYnZ5eVczalJIUC1SZUJEaEVUTG1UWi1Ya3B0d0Y2MVN0ZUZQLVVwaVNxb2lSLXdCZFNpQV9hem9Na2d3?oc=5",
-            "source": "Google Cloud",
-            "published": "10.12., 12:42"
+            "title": "Amazon, Microsoft, Alphabet: Google Cloud wächst um 103 Prozent – und ausgerechnet die Alphabet-Aktie fällt am stärksten - AktienCheck.de",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWGw1bXN6VkFzaEhQVG04QWpyeUtjVGJPLUdCWENjUlI5Z1dReEpONmM2ajlxaW1tV2ZfYkFaLXN0SXZXMEl2R1VNVTdUMXljQnpmd0FHQjZkbjFpZU9GOUJXTGJxcE5kcnRhS2NzNjRhTFFIcW9OSEVOUGpoNU85aU90UHhEakRrMW5PQVNYOUtWXzdfaTdoOTMySGNCS2Z5UDAwRkVkTHlOTDVEdkE?oc=5",
+            "source": "AktienCheck.de",
+            "published": "13.12., 14:02"
           }
         ]
       }
@@ -2044,8 +2074,8 @@
       ],
       "explanation": {
         "direction": "gefallen",
-        "confidence": "niedrig",
-        "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
+        "confidence": "mittel",
+        "summary": "Plausibler Nachrichtenbezug: Der Kurs ist gefallen und die gefundenen Schlagzeilen enthalten überwiegend belastend wirkende Formulierungen. Die Quellen passen damit zur Richtung, beweisen aber keine Kausalität.",
         "themes": [
           "Zinsen/Fed",
           "US-Dollar"
@@ -2053,14 +2083,20 @@
         "bullets": [
           "Der Kurs ist leicht gefallen: -0.06 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar.",
-          "Wichtigste gefundene Headlines: Outlook 2027, Teil 8: Franken, Dollar, Gold – der sichere Hafen hat Konkurrenz | Investments | Aktuell - investrends.ch | Nach Fed-Zinsentscheid: Goldpreis fällt von Drei-Wochen-Hoch - Der Standard."
+          "Wichtigste gefundene Headlines: Gold: UBS kappt den Schnitt auf 4.600 Dollar - Börse Express | Goldpreis-Prognose: Texas kauft Gold für 500 Millionen Dollar – folgt die Rallye? - BTC-ECHO."
         ],
         "headlines": [
           {
-            "title": "Outlook 2027, Teil 8: Franken, Dollar, Gold – der sichere Hafen hat Konkurrenz | Investments | Aktuell - investrends.ch",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObUpkM19BTnJLcERnZnJGRUFnOEF4ZDlVVk1xX0F3cTg3ZjRFYU1Za0ZLZEdiZW5fUVNZamJfV241YzJzczJhQ25oT2xuWVhHLWhSMjVteEFfVEg3NFFCR2pFd2R1QkItUzNGdldIU0x1LXYydU94ekY5c2FsWHZOZUMxQldzY0NsdkhV?oc=5",
-            "source": "investrends.ch",
-            "published": "12.12., 15:16"
+            "title": "Gold: UBS kappt den Schnitt auf 4.600 Dollar - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2dEaTFoa1ZKYm9jREwxTHR3T1VweldlNDRLendnQnRKcWRkQXpmVEltMlB2SzFSWkNtN3ozWU5pRjJieE1Ld1VzOGx2d3FFUjBsUk12clBvdlhhUzZzQVFCVFNFTlpMWTVJSDNzcEdBXzhJYWdKVkt0aVVNYXAxRk1OVTZXT1VMajZSMHRfdFNoRy02MHpFVzZn?oc=5",
+            "source": "Börse Express",
+            "published": "13.12., 19:04"
+          },
+          {
+            "title": "Goldpreis-Prognose: Texas kauft Gold für 500 Millionen Dollar – folgt die Rallye? - BTC-ECHO",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSF85NHRPWVBFTU53RDZGZzRTd2ZRa3cteFduZnQyOXlmS3FUOUVpdjViWWpUUVp4VnhuMVM1c0FKZ1ZOU1BsY2swelh1VEQtMWNkUWtvUG9pRHZxQWJqR0t0bHdNZ2ZTRTBBT1dDN19sTW1wNmFvVFVzaUZwSnFUZFF3X21wYnNWbjlsUg?oc=5",
+            "source": "BTC-ECHO",
+            "published": "13.12., 12:51"
           },
           {
             "title": "Nach Fed-Zinsentscheid: Goldpreis fällt von Drei-Wochen-Hoch - Der Standard",
@@ -2073,22 +2109,10 @@
             "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMU5IV0k2LXRrbS1BS0tldmZlMXI4LTRpYnJyYmt0NEZ5d0U2NXAwNWJxMDdpODRWdDNBRWMxY1ZjTzIwOU9udzYzLUF2SG9uczFZRWVncHZmckNnNFd3ckMyWEdlNGpaWndQSi1BZjM2b2IxakVIN1NmN1hKUmpUX0xyeWU1VHR6WDhIZjA4RHU3dzJOU25pd1pGN2FzZXpXY2c?oc=5",
             "source": "Der Aktionär",
             "published": "10.12., 08:28"
-          },
-          {
-            "title": "Gold nach Fed-Zinserhöhung unter Druck: Gewinnmitnahmen beenden Rally auf Dreiwochenhoch - Finanzen.net",
-            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVkdBTmJLV21ma3BiRDdabEluYlhicXluR0Y1X2hrNWExd1JvdTVrN3UxYXZfWjFfYWFaUl9ITjZ3d3FDTkliejZ6Qk5TdklGMkVpNzlYeDVaYVVwaU1HZHl1Y19BdmNUdHRvUEFVejIxNEFFbC1NUFJnZTU5X1ctekd0UkF0SWZoR05mbzF1dGljRHhVZnZ1d0VQcURlWU5IdDBGWkRxLW9TQ2FhRGFCdGRtdmlDbjluaGVfTTBFMEZxQ3ZzcDRwQkVtQlAwTjZIeVhnSEM0VXpRXzlLNEJmU1hYRmM1ZmdvU3JpaEJROVltQQ?oc=5",
-            "source": "Finanzen.net",
-            "published": "10.12., 09:24"
           }
         ]
       }
     }
   ],
-  "errors": [
-    {
-      "symbol": "IUSN.DE",
-      "stage": "news",
-      "error": "Could not fetch https://news.google.com/rss/search?q=%28%22small+caps%22+OR+%22small-cap+stocks%22+OR+%22Russell+2000%22%29+%28stocks+OR+markets+OR+rates+OR+economy%29&hl=de&gl=AT&ceid=AT%3Ade: HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "errors": []
 }
