@@ -1,9 +1,9 @@
 {
   "is_sample": false,
   "source": "Yahoo Finance Kursdaten + Google News RSS Kontext",
-  "generated_at_utc": "2026-12-16T15:03:26+00:00",
-  "generated_at_vienna": "16.12.2026, 16:03 Uhr",
-  "market_mood_internal": "risk-off",
+  "generated_at_utc": "2026-12-16T22:53:04+00:00",
+  "generated_at_vienna": "16.12.2026, 23:53 Uhr",
+  "market_mood_internal": "neutral",
   "assets": [
     {
       "name": "MSCI World",
@@ -13,15 +13,15 @@
       "description": "iShares Core MSCI World UCITS ETF als handelbarer Developed-Markets-Proxy",
       "price_decimals": 2,
       "last_date": "2026-12-16",
-      "last_close": 124.0,
+      "last_close": 124.04499816894531,
       "previous_close": 124.33000183105469,
-      "change_abs": -0.33,
-      "change_pct": -0.27,
-      "change_5d_pct": -3.37,
-      "change_1m_pct": -2.42,
-      "change_3m_pct": -2.39,
-      "change_1y_pct": 13.0,
-      "ytd_pct": 10.94,
+      "change_abs": -0.29,
+      "change_pct": -0.23,
+      "change_5d_pct": -3.34,
+      "change_1m_pct": -2.39,
+      "change_3m_pct": -2.36,
+      "change_1y_pct": 13.04,
+      "ytd_pct": 10.98,
       "volatility_30d_pct": 22.9,
       "sparkline": [
         {
@@ -382,7 +382,7 @@
         },
         {
           "date": "2026-12-16",
-          "close": 124.0
+          "close": 124.04499816894531
         }
       ],
       "explanation": {
@@ -394,17 +394,11 @@
           "China/EM"
         ],
         "bullets": [
-          "Der Kurs ist leicht gefallen: -0.27 % gegenüber dem vorherigen Schlusskurs.",
+          "Der Kurs ist leicht gefallen: -0.23 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: US-Dollar, China/EM.",
-          "Wichtigste gefundene Headlines: Nasdaq Emerging Markets Real Estate Large Mid Cap Index [Index] - boerse.de | IncomeShares Nasdaq 100 Options ETP | XS2875105608 | A4A50Q - extraETF."
+          "Wichtigste gefundene Headlines: IncomeShares Nasdaq 100 Options ETP | XS2875105608 | A4A50Q - extraETF | Nasdaq Emerging Markets Real Estate Large Mid Cap Index [Index] - boerse.de."
         ],
         "headlines": [
-          {
-            "title": "Nasdaq Emerging Markets Real Estate Large Mid Cap Index [Index] - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVE0ydmF5N3BwNVdOWUQ2LXhCZGZxRkt1QVY5NFlEZHc4aUkxekFla2pNQmpNNUFNbVZzWWlKUFJVMFA1cFA1WW1RRkpPbU1lMVhnLWN1UXloejBaRWV6QUpoV0JXc09TOWVXdm5pMTFEUE5PcEFWdGFGcHVLTGlObHBnV0RjOVRGa2xtU00zUFdVYTZ2aWRKZUcyU214d0pvQ1RyOTdGNWRTN1FuVVE?oc=5",
-            "source": "boerse.de",
-            "published": "16.12., 09:25"
-          },
           {
             "title": "IncomeShares Nasdaq 100 Options ETP | XS2875105608 | A4A50Q - extraETF",
             "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51WEdMRzdWVzBNN041aFFyZ042cHI2RlpDc21YVTBKSkhUdE9uZ2piRXpSdkpWRGZ5eU1nZ2x0THFMNkZsd2RLSXUwbW1NZW40ajFDdl80elE1UzhI?oc=5",
@@ -412,16 +406,22 @@
             "published": "11.12., 09:00"
           },
           {
-            "title": "Ocugen Aktie: Nasdaq rügt den Kurs unter einem Dollar - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYkdXQzFaa0FPcGNSYURFTEpodThCSWV2SlRDc0FkVVpIdnZEMExJQ21YZGFXRlpBdklPMWM0djRmcWVuWVptVWowem10RWVSNXFZS184V1dOX2lLdDZocWswbEFCMHh1VVIzaXpib1ZITi1IUUNpWUItU2ZJS3dueURqZW8yUzNyVFNjcDEzeTJzNWxvWkdTWFRYcEJkYTNHX1RjMVdrdHA?oc=5",
-            "source": "Börse Express",
-            "published": "16.12., 14:43"
+            "title": "Nasdaq Emerging Markets Real Estate Large Mid Cap Index [Index] - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVE0ydmF5N3BwNVdOWUQ2LXhCZGZxRkt1QVY5NFlEZHc4aUkxekFla2pNQmpNNUFNbVZzWWlKUFJVMFA1cFA1WW1RRkpPbU1lMVhnLWN1UXloejBaRWV6QUpoV0JXc09TOWVXdm5pMTFEUE5PcEFWdGFGcHVLTGlObHBnV0RjOVRGa2xtU00zUFdVYTZ2aWRKZUcyU214d0pvQ1RyOTdGNWRTN1FuVVE?oc=5",
+            "source": "boerse.de",
+            "published": "16.12., 09:25"
           },
           {
             "title": "Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net",
             "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYXF1d3d4Z1NkcjFtSUo5cmNqNldPcENHYmtwb1BUR1VqX2EtVDdvZmctMm4yY0xUSUZZazNRMWR4NHk3MGIyQ1FjaGwtd2Q3QkxjS3gxeDY2M2hFYWtBcVFXdG9fNF9pdHVsd2FKUkwzUHZ1STAwcFNVbHB4VGNZYkRoa2hXa0NJVW0xTnRFVVlxT3d0TVE0?oc=5",
             "source": "Finanzen.net",
-            "published": "10.12., 00:00"
+            "published": "11.12., 00:00"
+          },
+          {
+            "title": "Ocugen Aktie: Nasdaq rügt den Kurs unter einem Dollar - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYkdXQzFaa0FPcGNSYURFTEpodThCSWV2SlRDc0FkVVpIdnZEMExJQ21YZGFXRlpBdklPMWM0djRmcWVuWVptVWowem10RWVSNXFZS184V1dOX2lLdDZocWswbEFCMHh1VVIzaXpib1ZITi1IUUNpWUItU2ZJS3dueURqZW8yUzNyVFNjcDEzeTJzNWxvWkdTWFRYcEJkYTNHX1RjMVdrdHA?oc=5",
+            "source": "Börse Express",
+            "published": "16.12., 14:43"
           }
         ]
       }
@@ -434,16 +434,16 @@
       "description": "iShares Core MSCI EM IMI UCITS ETF als Emerging-Markets-Proxy",
       "price_decimals": 2,
       "last_date": "2026-12-16",
-      "last_close": 43.31999969482422,
+      "last_close": 43.12799835205078,
       "previous_close": 42.875999450683594,
-      "change_abs": 0.44,
-      "change_pct": 1.04,
-      "change_5d_pct": -2.55,
-      "change_1m_pct": 0.26,
-      "change_3m_pct": -9.19,
-      "change_1y_pct": 17.11,
-      "ytd_pct": 12.97,
-      "volatility_30d_pct": 41.31,
+      "change_abs": 0.25,
+      "change_pct": 0.59,
+      "change_5d_pct": -2.98,
+      "change_1m_pct": -0.18,
+      "change_3m_pct": -9.59,
+      "change_1y_pct": 16.59,
+      "ytd_pct": 12.46,
+      "volatility_30d_pct": 41.23,
       "sparkline": [
         {
           "date": "2026-08-13",
@@ -803,7 +803,7 @@
         },
         {
           "date": "2026-12-16",
-          "close": 43.31999969482422
+          "close": 43.12799835205078
         }
       ],
       "explanation": {
@@ -817,16 +817,16 @@
           "Geopolitik/Sicherheit"
         ],
         "bullets": [
-          "Der Kurs ist deutlich gestiegen: +1.04 % gegenüber dem vorherigen Schlusskurs.",
+          "Der Kurs ist spürbar gestiegen: +0.59 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, China/EM, Geopolitik/Sicherheit.",
-          "Wichtigste gefundene Headlines: Man Funds plc - Man Global Emerging Markets Local Currency Rates I C Fonds - Finanzen.net | Geldanlage: Warum Schwellenländeranleihen wieder attraktiv sind - Handelsblatt."
+          "Wichtigste gefundene Headlines: BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A1421D | LU1305479401 - Finanzen.net | Geldanlage: Warum Schwellenländeranleihen wieder attraktiv sind - Handelsblatt."
         ],
         "headlines": [
           {
-            "title": "Man Funds plc - Man Global Emerging Markets Local Currency Rates I C Fonds - Finanzen.net",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUIwbnJ4eUVHcGJpc2ZTdmZGVmtGaERwRkFuRkhhSWktT2dVZFh2Snp5WHJrVm5NRmNTel9pSDVrY3BDOHhlVVVsc0lVRDlJWXE4UFBSMXp3YjBBYXRrMmZOQ1llMkVZbEF6ekJNbkh5OFpETEJLN2RJREJud3dWaGFhd1JSbTVsd21lVENjbHA3NlM3QnN1SEhqU29vaUZKRnMxYzNVMjRxMkZWcGs4?oc=5",
+            "title": "BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A1421D | LU1305479401 - Finanzen.net",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMEdhTFJmS2ZyYkxCd2hVa1VfVjFsRWNvTkJLdWhaOEZHWlFJWlg3cjQyNTdlNEpVdTVaMk5ReTF2N0RvZVRkM19tZzRJOThYR1FKcTJYOUVPNm9fc19XNHg3VklmS2lKLXMxSHNZTWZxVTA1XzJvMlhpeTlTM0ViSW95RQ?oc=5",
             "source": "Finanzen.net",
-            "published": "10.12., 00:00"
+            "published": "11.12., 00:00"
           },
           {
             "title": "Geldanlage: Warum Schwellenländeranleihen wieder attraktiv sind - Handelsblatt",
@@ -857,16 +857,16 @@
       "description": "iShares MSCI World Small Cap UCITS ETF als Small-Cap-Proxy",
       "price_decimals": 3,
       "last_date": "2026-12-16",
-      "last_close": 8.951000213623047,
+      "last_close": 8.960000038146973,
       "previous_close": 8.98799991607666,
-      "change_abs": -0.037,
-      "change_pct": -0.41,
-      "change_5d_pct": -3.11,
-      "change_1m_pct": -0.73,
-      "change_3m_pct": -0.15,
-      "change_1y_pct": 16.63,
-      "ytd_pct": 15.05,
-      "volatility_30d_pct": 19.4,
+      "change_abs": -0.028,
+      "change_pct": -0.31,
+      "change_5d_pct": -3.01,
+      "change_1m_pct": -0.63,
+      "change_3m_pct": -0.04,
+      "change_1y_pct": 16.74,
+      "ytd_pct": 15.17,
+      "volatility_30d_pct": 19.38,
       "sparkline": [
         {
           "date": "2026-08-13",
@@ -1226,7 +1226,7 @@
         },
         {
           "date": "2026-12-16",
-          "close": 8.951000213623047
+          "close": 8.960000038146973
         }
       ],
       "explanation": {
@@ -1237,7 +1237,7 @@
           "Gewinne/Analysten"
         ],
         "bullets": [
-          "Der Kurs ist spürbar gefallen: -0.41 % gegenüber dem vorherigen Schlusskurs.",
+          "Der Kurs ist leicht gefallen: -0.31 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: Gewinne/Analysten.",
           "Wichtigste gefundene Headlines: Corvex joins the Russell 2000 and Russell 3000 Indexes - TradingView | Small Caps: Chancen in der Realwirtschaft - e-fundresearch.com."
         ],
@@ -1277,16 +1277,16 @@
       "description": "Alphabet Inc. Class A",
       "price_decimals": 2,
       "last_date": "2026-12-16",
-      "last_close": 260.7850036621094,
+      "last_close": 266.0,
       "previous_close": 262.57000732421875,
-      "change_abs": -1.79,
-      "change_pct": -0.68,
-      "change_5d_pct": -7.7,
-      "change_1m_pct": -8.08,
-      "change_3m_pct": -24.92,
+      "change_abs": 3.43,
+      "change_pct": 1.31,
+      "change_5d_pct": -5.85,
+      "change_1m_pct": -6.25,
+      "change_3m_pct": -23.42,
       "change_1y_pct": null,
-      "ytd_pct": -16.68,
-      "volatility_30d_pct": 41.59,
+      "ytd_pct": -15.02,
+      "volatility_30d_pct": 41.79,
       "sparkline": [
         {
           "date": "2026-08-11",
@@ -1646,11 +1646,11 @@
         },
         {
           "date": "2026-12-16",
-          "close": 260.7850036621094
+          "close": 266.0
         }
       ],
       "explanation": {
-        "direction": "gefallen",
+        "direction": "gestiegen",
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
@@ -1658,9 +1658,9 @@
           "Regulierung"
         ],
         "bullets": [
-          "Der Kurs ist spürbar gefallen: -0.68 % gegenüber dem vorherigen Schlusskurs.",
+          "Der Kurs ist deutlich gestiegen: +1.31 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: KI/Tech, Regulierung.",
-          "Wichtigste gefundene Headlines: S3NS: So will Thales die souveräne Google-Cloud gegen US-Zugriffe absichern - heise online | Google Cloud und Salesforce präsentieren Geminiforce: Informieren, verkaufen, nachbereiten ohne App-Wechsel - Report Verlag."
+          "Wichtigste gefundene Headlines: S3NS: So will Thales die souveräne Google-Cloud gegen US-Zugriffe absichern - heise online | Thales-Cloud in Deutschland - Google soll keinen Zugriff auf Daten haben - Onvista."
         ],
         "headlines": [
           {
@@ -1670,22 +1670,22 @@
             "published": "16.12., 12:06"
           },
           {
+            "title": "Thales-Cloud in Deutschland - Google soll keinen Zugriff auf Daten haben - Onvista",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOanBlVS00ckJQd0lhaGM0NThQcW9RbGVKeVR3SEpQR1BTdnlQb3BwVmwwSS1oZ0tpTlJ6aFA3aG9xV3B2N2JZSnEwMXBHWVJVcUp2dVNTQkZCZ29iSlFnSXVDd1FaRmVCZklXRHRWYTRkMzVxT0pwbzJHY0ppUnVSSWJnTVc3N1Y3aDJWMnpaenM2TktnMGtlcTVJMkhONkRjVDdQWDhab2dBbVVMRU1Cb1Z5M2NBZlpCZUtPWk5xWnA?oc=5",
+            "source": "Onvista",
+            "published": "16.12., 12:10"
+          },
+          {
+            "title": "Cognizant Technology Solutions A Aktie: Neue KI-Lösung mit Google Cloud - Goldesel.de",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOTJSbm8wSjI4UFVwSkoyZThqem1wZDFJb1JoOG9obEg1cV81TTdGMFJVOEQ5ekNQd05OeFhJbGtIeFN1dHJiWTlRcEpkYzlxb0FEOEpTczNOd1NiVWhOOGhBeWdzYWtIWHRwaEVMdTFZVHh4REtCUUc3V2FXUGFwN0sxUTB5VWZsOEd6VXJLTGNKekJzRE9tMVJ6MGhCYTJ6RFZ5WQ?oc=5",
+            "source": "Goldesel.de",
+            "published": "16.12., 18:03"
+          },
+          {
             "title": "Google Cloud und Salesforce präsentieren Geminiforce: Informieren, verkaufen, nachbereiten ohne App-Wechsel - Report Verlag",
             "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOFIzNURNa0F2ZlNwMVFSWGlidXVrSVNtNmZvYnJBd1U4T1BYdzMxUW5WaWQtcmFXWkFQc201T29Pd3Jmc2VKNUJNSjVCZnlzOFJybzVlRnJ1eUt2MXV1Y1dCV3ZzdHBtZ3hrMGJ4VTdsZlJYZUoxMGVpVi1pM01nZG5qaFhYQWFVTTU4V0NwdDV2Y1VidjI2RU9BVFRIb1o5VGFVQUY2ZEJvaGIwZnJlNHFEWWV3TWFxX0J6eHVweVZ1c0h4LVpMcC1SV2_SAdsBQVVfeXFMT2d4NVhZTWRjUk1WQ3E0OWdXdi1sTHFrRW02eU1WSDZndi1JR3JXMENoaU5LTnB5b0x3dWJUckRKbnR6aHVUdU1aTzEwSHh1X0xKZjFGZ3AwR1ZMaFAzaGRYRmlyUjlTcVNNV0Y4R3ZWVXFpZlRqZTRoZTZFSHJlMlQ1NGJRNE…",
             "source": "Report Verlag",
             "published": "10.12., 16:54"
-          },
-          {
-            "title": "IT gegen soziale Krisen: Atos zum Google Cloud Global Social Impact Partner of the Year 2020” gekürt - Atos",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXY3bmZTaTdPMWNnMmloeXpkXzVxeF9JTm1McmlDUV9FTzgyNnhudnlGd3ItN0JxYWRDbXVBUXVGNEQxWkdlWXBkVlQ2X2Z4WTMwUmlRaHo4eGstYkVkLVVMbTdZZ1gySXF3WDNjZzlqakIyZGJyVGQ4bXZaVDdtSGNTUV8zN2cxNE93VVB0c0tGSF9NRXFRa1FqcFF6di1wVkhsMFZQZnBKTTB5MFg1ZWw2S1BLRG9KUy1MeG54OEs?oc=5",
-            "source": "Atos",
-            "published": "10.12., 20:05"
-          },
-          {
-            "title": "Thales-Cloud in Deutschland - Google soll keinen Zugriff auf Daten haben - MarketScreener Deutschland",
-            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLW1NX1lLaVJNLWdLM3dfWHQ3U1MydDFxZFJ3UkpJUnZuTW9BWHp0Z1FvSURLSnFNMnAwU3lnR0lydWdDWjYwdFVGX2puUzRkVXBzakI2bkZkZ0YwMDBKOFUtLTFDMldhX3E0UU1GWThYYWxjekY5MDc4VE1LcHpNbUFjRmNnMWw4ek1CV1U2OWkzVVJTbFNUY2lZaFFqWVlYUC12T1RNdDRfdWdhRnBGLTQ4MDBxazBPcXRmY05JOXdoZUFUTWNJRlNMVV9PclpiWHc?oc=5",
-            "source": "MarketScreener Deutschland",
-            "published": "16.12., 12:11"
           }
         ]
       }
@@ -1698,16 +1698,16 @@
       "description": "Goldpreis, primär über Gold-Future, fallback XAU/USD",
       "price_decimals": 2,
       "last_date": "2026-12-16",
-      "last_close": 3665.10009765625,
+      "last_close": 3676.5,
       "previous_close": 3738.10009765625,
-      "change_abs": -73.0,
-      "change_pct": -1.95,
-      "change_5d_pct": -3.6,
-      "change_1m_pct": -4.88,
-      "change_3m_pct": -16.7,
+      "change_abs": -61.6,
+      "change_pct": -1.65,
+      "change_5d_pct": -3.3,
+      "change_1m_pct": -4.58,
+      "change_3m_pct": -16.44,
       "change_1y_pct": null,
-      "ytd_pct": -15.57,
-      "volatility_30d_pct": 30.93,
+      "ytd_pct": -15.31,
+      "volatility_30d_pct": 30.79,
       "sparkline": [
         {
           "date": "2026-08-11",
@@ -2067,7 +2067,7 @@
         },
         {
           "date": "2026-12-16",
-          "close": 3665.10009765625
+          "close": 3676.5
         }
       ],
       "explanation": {
@@ -2081,7 +2081,7 @@
           "Geopolitik/Sicherheit"
         ],
         "bullets": [
-          "Der Kurs ist deutlich gefallen: -1.95 % gegenüber dem vorherigen Schlusskurs.",
+          "Der Kurs ist deutlich gefallen: -1.65 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: Inflation, US-Dollar, KI/Tech, Geopolitik/Sicherheit.",
           "Wichtigste gefundene Headlines: Gold nach dem Rücksetzer: 2027 wieder bei 5.000 Dollar? - Der Aktionär | Gold: Dollar-Stärke hält Preis unten - Börse Express."
         ],
@@ -2099,16 +2099,16 @@
             "published": "16.12., 09:14"
           },
           {
-            "title": "Texas kauft massiv Gold! (Dollar-Warnung!) - wallstreetONLINE",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLVdzbEJMejNpUklTRVJyN1dkMUhOc0RIbjJidEY3QmczZVBNZVBoaUJjaEFyU0s1TVBOM3V4bndZTFI3bVVTSUpTOFJ1aTNpeTRqZVFCOThQVk81cWtSUG1FX3ZlYllqZ3o3NG9qamp6bTZYaUxEZW95NFBoN2NVV1lhSWYyVXdocUZVT0ltbGlXTDVYa01pY1Z4TDNqUVFiOE95aDJxWHJnTm1N?oc=5",
-            "source": "wallstreetONLINE",
-            "published": "16.12., 11:39"
-          },
-          {
             "title": "Gegenwind für das Edelmetall: Goldpreis gerät durch hartnäckige US-Inflation unter Druck - Finanzen.net",
             "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRklPaFJWczdla1N2VVIzSVItb0x4SVFOQ2FONGVVMGlwbVBpRDVQeVpHZjQ2YmwwV0UwUzlsOWtqRHBlNXYySFljRVVGRlU4ak5RUHFabk5xblh5ZDRLUXhlczR2SlRaOHJnN0haYTRsakc0QnJWQWdta1dQMHIwMjBNVjlTcDNmWkRDUWc4aWdOaERGaWxCV3RISGRsVWFobWZyRm9MUGF4MTRUbVlQYmc0TlcwYmhWdURfRDdqdDhQLWpuRmxaUzRiaDgtUW52Sm1nSEt0MGEtWlE?oc=5",
             "source": "Finanzen.net",
             "published": "16.12., 07:40"
+          },
+          {
+            "title": "Warnsignale für Aktienmärkte: Gold, Bitcoin fallen - Dollar steigt! - wallstreetONLINE",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLWRRZ1MyWk9JaFhSQ3RuV09QMmhHaHhZdWs2d0FhM1R3T0ZJUDFjSF9jMEE2RW9DRmJiMXNNWGYtS0RUZU9FME5kR3pLa0llZ2puVkVEVWN6cHMwVXBDcTVKbWw1dmRPZjZDOHZoTDNXcnlsUGFhWXcwOFhXYkQxb2hJRXNEbkQzU3BqdGlmbmRBNWJsQXZicHBRYWZpSk9ic0FXOUpKWTFmc1BDaDhQd3FiNGN0LXgzUkdHbTJCSXh4aW52Z2c?oc=5",
+            "source": "wallstreetONLINE",
+            "published": "16.12., 19:52"
           }
         ]
       }
