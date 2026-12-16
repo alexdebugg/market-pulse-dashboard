@@ -1,8 +1,8 @@
 {
   "is_sample": false,
   "source": "Yahoo Finance Kursdaten + Google News RSS Kontext",
-  "generated_at_utc": "2026-12-14T20:24:41+00:00",
-  "generated_at_vienna": "14.12.2026, 21:24 Uhr",
+  "generated_at_utc": "2026-12-16T00:00:09+00:00",
+  "generated_at_vienna": "16.12.2026, 01:00 Uhr",
   "market_mood_internal": "risk-off",
   "assets": [
     {
@@ -395,7 +395,7 @@
         "bullets": [
           "Der Kurs ist leicht gefallen: -0.28 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: China/EM.",
-          "Wichtigste gefundene Headlines: IncomeShares Nasdaq 100 Options ETP | XS2875105608 | A4A50Q - extraETF | Gesamtkapitalrentabilität in % von MA Specialty Credit Income Fund Class S Shares – NASDAQ:SCISX - TradingView."
+          "Wichtigste gefundene Headlines: IncomeShares Nasdaq 100 Options ETP | XS2875105608 | A4A50Q - extraETF | Shares of beneficial interest of Eagle Point Enhanced Income Trust Finanzberichte – NASDAQ:EPEAX - TradingView."
         ],
         "headlines": [
           {
@@ -405,10 +405,10 @@
             "published": "11.12., 09:00"
           },
           {
-            "title": "Gesamtkapitalrentabilität in % von MA Specialty Credit Income Fund Class S Shares – NASDAQ:SCISX - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR0twVjQtTFU1LTN2NlA3VE1hODg0a3VnUGNWUUVWZUJXVU9KZE5UYThWU0x0NExNMkdQMEN5VzlWN3gxdkNxSnpyamU3VHUtUktJdnJuUmhzTVIwZzRXaC1SdWpoN2VhYXJ1T1I0Q0tmMWNGSG9ScGxwTWdMUnJxTWlpQUhiVm9UdDgxTlZDUTAyQWhUODJ3SkxpT1UzTDg?oc=5",
+            "title": "Shares of beneficial interest of Eagle Point Enhanced Income Trust Finanzberichte – NASDAQ:EPEAX - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMWhZQ2QtMEdrY2hDQU1SS00tM3hqcEtXNVkxUkNmMFJCTnExVjNUQzRWc3M0bzlkUGZCaGFZdEdqT1dDa0ZuT0JHMlV2ZnhKbWJDcjFYRU16Y2xDOHRfMi13U1BkNkJvR0hycXhJMVYzVko4NkVLdVJfdEpwaWUwbXhXUXNfeDF6VVcwdlRvaHM3bjg?oc=5",
             "source": "TradingView",
-            "published": "14.12., 12:14"
+            "published": "15.12., 08:11"
           },
           {
             "title": "Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net",
@@ -417,10 +417,10 @@
             "published": "10.12., 00:00"
           },
           {
-            "title": "Nasdaq Emerging Markets Real Estate Large Mid Cap Index [Index] - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVE0ydmF5N3BwNVdOWUQ2LXhCZGZxRkt1QVY5NFlEZHc4aUkxekFla2pNQmpNNUFNbVZzWWlKUFJVMFA1cFA1WW1RRkpPbU1lMVhnLWN1UXloejBaRWV6QUpoV0JXc09TOWVXdm5pMTFEUE5PcEFWdGFGcHVLTGlObHBnV0RjOVRGa2xtU00zUFdVYTZ2aWRKZUcyU214d0pvQ1RyOTdGNWRTN1FuVVE?oc=5",
+            "title": "Nasdaq Emerging Markets Consumer Staples Index [Index] - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZjFUTkVqekZWT1FDTW1DRFpmYUpGaUlNdGFNVG1rckZpOFRWajFmd1VVN1hhXzBEZW1NdzQycUp5TXZWUDk0cGNHSnBScEZtS2E4SktSRF9wMG5pb2l1eFdfdHlHcjlmTDA5QWpzSFh4Nm1obk5oeG9GX1ZZbUFleElGWXVlcG5KdlpWejZpVHJwRGg1ZFFYRXNKR1dEZ1ZfbHBLdA?oc=5",
             "source": "boerse.de",
-            "published": "11.12., 09:00"
+            "published": "14.12., 09:00"
           }
         ]
       }
@@ -818,7 +818,7 @@
         "bullets": [
           "Der Kurs ist spürbar gefallen: -0.45 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, China/EM, Geopolitik/Sicherheit.",
-          "Wichtigste gefundene Headlines: Man Funds plc - Man Global Emerging Markets Local Currency Rates I C Fonds - Finanzen.net | BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A1421D | LU1305479401 - Finanzen.net."
+          "Wichtigste gefundene Headlines: Man Funds plc - Man Global Emerging Markets Local Currency Rates I C Fonds - Finanzen.net | Geldanlage: Warum Schwellenländeranleihen wieder attraktiv sind - Handelsblatt."
         ],
         "headlines": [
           {
@@ -828,22 +828,22 @@
             "published": "10.12., 00:00"
           },
           {
-            "title": "BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A1421D | LU1305479401 - Finanzen.net",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMEdhTFJmS2ZyYkxCd2hVa1VfVjFsRWNvTkJLdWhaOEZHWlFJWlg3cjQyNTdlNEpVdTVaMk5ReTF2N0RvZVRkM19tZzRJOThYR1FKcTJYOUVPNm9fc19XNHg3VklmS2lKLXMxSHNZTWZxVTA1XzJvMlhpeTlTM0ViSW95RQ?oc=5",
-            "source": "Finanzen.net",
-            "published": "09.12., 00:00"
-          },
-          {
             "title": "Geldanlage: Warum Schwellenländeranleihen wieder attraktiv sind - Handelsblatt",
             "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYTRkb2hRMGFFTzZGcU5NcU95Sy1XekwtcV9OUmgxN1VXWkkxWkVsT2FhaVV1eUNPZEo1d2tQZG5VZ0R5ejhZb2lCeEdZNWFrLWFDR0l5SXphZW8zcVhVZzBGSVAzYXBaMWVsVUdNYVpnbUdib1ladC01U3JOdUpQSDZlOU41cTBCZkktWnh2LXZaLURUc2EtQTl4ZTZFaXhhb1ZGVGU1R1RRTXU4WEc5RzRLem5nY1Z3bkFSVzBFTmpWMzVRaVZMSWN0QjEtZzZUeEU0STVn?oc=5",
             "source": "Handelsblatt",
-            "published": "06.12., 14:45"
+            "published": "06.12., 09:00"
           },
           {
-            "title": "Emerging Markets: Schlechte Nachrichten, gute Einstiegschancen? - e-fundresearch.com",
-            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQY3Nnb01ZWm1lX3dTNW5aS1Y0M0VVME4tSzc4M3FaaHJjRzBmZDJzSDQ1LTBVeWZTcG1wZjBYZWpadlJBa3Nnaks1WFdDSWNPaXJfWUlfWkcwbklfdnctdWRMcnk3LU1GRzU0WUZ6UDhUZXp5MmNia1VLTllCSXoyYlhKMEI2amZQeXptVjFPb21nU3R5Y0ZXeURZZml5VVRCWkpjWTY4Z2ZlbmpLR3g5eUNQT0JuVzVrOHdnQ1V1bTgza0pNWFpEMGJCODhzZGs?oc=5",
-            "source": "e-fundresearch.com",
-            "published": "09.04., 09:00"
+            "title": "BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A3EE6Q | LU2469037274 - Finanzen.net",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORHBKRHpBRG1TaGFYNVZhNHpEUHZqTzYweTRoSUpncVZYbVd4Zy1uMF9VWjU2TFpCelVPQlpxaGdfc0hVMGV0UzJiOUt5R3BndjRoQzl1aWpDQW9HNExZa2lfaERjY3VoMlhhbWZrRUFWNENLYjM3bE16eVJRcGg0WXNpQQ?oc=5",
+            "source": "Finanzen.net",
+            "published": "10.12., 00:00"
+          },
+          {
+            "title": "Klimafinanzierung: Emerging Markets brauchen mehr Kapital - Börsianer",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdmd5OE92Sl90MHNjVjNTMUxqSE5VYzdrLWNXdG9jVGZSSk9YSGZZMXcwUlNkV1poaUZfa2FRVFVTZEpGNVBuNGFGUUFaV3l5WlkyeXBFQ3MyTWIyWTVsXzFVNlR6cVYzV2pFeWZYMEVhTUswb0d2ZFNHV3Fud1hoQWk2M1M?oc=5",
+            "source": "Börsianer",
+            "published": "13.08., 07:28"
           }
         ]
       }
@@ -1233,12 +1233,11 @@
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
-          "KI/Tech",
           "Gewinne/Analysten"
         ],
         "bullets": [
           "Der Kurs ist spürbar gefallen: -0.50 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: KI/Tech, Gewinne/Analysten.",
+          "Gefundene Nachrichten-Themen: Gewinne/Analysten.",
           "Wichtigste gefundene Headlines: Small-cap stocks with strong earnings: 13 deliver over 50% returns in CY26 - TradingView | Small Caps: Chancen in der Realwirtschaft - e-fundresearch.com."
         ],
         "headlines": [
@@ -1261,10 +1260,10 @@
             "published": "07.07., 09:00"
           },
           {
-            "title": "Russell 2000: KI allein ist nicht das Problem - LYNX Online Broker",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWFFPdWRGcmdpR2RFSXlkZV9jdWRPRUZpQkh4SGU0MmhrMlVMWWNDR3VWdk1NY3g4emN6M2d1bzFya3Vpd1JISE9WdE9PT1ZFZFoyOFRYRXRZUGI3M0xnTWhKMkZ1NTdOQS1HOFhFXzVRMENEMUI3U2RDZ2s0Z3FEZElBZFBSYUxuc3VWSGtvRkExUFVaci1hUi1R?oc=5",
-            "source": "LYNX Online Broker",
-            "published": "23.11., 09:00"
+            "title": "Corvex joins the Russell 2000 and Russell 3000 Indexes - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcmg4QmpwNHNTZjJGZm41NjBYdkpPbjFpeEl0N1d4TlZ5YkVEU3JkS2NMcmtPVHJiRHVjUUhWbDRWU2RYZjBOTTFyeEpjU3JlTnZMZV9taVRLRGJDcEhudVp1NzViNllQcUhTOGFTaWluSDc0ZzBROTlYQWNnTTBVLTZtdXM0SGZGQWROZEhYcWNKMmEzT1QwQjAxQkl3RFQ5Z19pRWptS3F1V2t5bXUtZWs5M1ZQbHVnSWEzS0pJcmxJUkZMV2NnOWY3T01QTTBZ?oc=5",
+            "source": "TradingView",
+            "published": "14.12., 13:39"
           }
         ]
       }
@@ -1276,22 +1275,18 @@
       "currency": "USD",
       "description": "Alphabet Inc. Class A",
       "price_decimals": 2,
-      "last_date": "2026-12-14",
-      "last_close": 267.8999938964844,
-      "previous_close": 268.8500061035156,
-      "change_abs": -0.95,
-      "change_pct": -0.35,
-      "change_5d_pct": -6.9,
-      "change_1m_pct": -10.31,
-      "change_3m_pct": -22.34,
+      "last_date": "2026-12-15",
+      "last_close": 262.57000732421875,
+      "previous_close": 266.5899963378906,
+      "change_abs": -4.02,
+      "change_pct": -1.51,
+      "change_5d_pct": -7.72,
+      "change_1m_pct": -11.22,
+      "change_3m_pct": -23.42,
       "change_1y_pct": null,
-      "ytd_pct": -14.41,
-      "volatility_30d_pct": 41.36,
+      "ytd_pct": -16.11,
+      "volatility_30d_pct": 41.6,
       "sparkline": [
-        {
-          "date": "2026-08-07",
-          "close": 354.29998779296875
-        },
         {
           "date": "2026-08-10",
           "close": 357.5199890136719
@@ -1646,7 +1641,11 @@
         },
         {
           "date": "2026-12-14",
-          "close": 267.8999938964844
+          "close": 266.5899963378906
+        },
+        {
+          "date": "2026-12-15",
+          "close": 262.57000732421875
         }
       ],
       "explanation": {
@@ -1657,11 +1656,23 @@
           "KI/Tech"
         ],
         "bullets": [
-          "Der Kurs ist spürbar gefallen: -0.35 % gegenüber dem vorherigen Schlusskurs.",
+          "Der Kurs ist deutlich gefallen: -1.51 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: KI/Tech.",
-          "Wichtigste gefundene Headlines: Google Cloud und Salesforce präsentieren Geminiforce: Informieren, verkaufen, nachbereiten ohne App-Wechsel - Report Verlag | Alphabet Aktie: Cloud-Erlös schießt um 103 % nach oben - Börse Express."
+          "Wichtigste gefundene Headlines: Google kassiert ab 2027 bei KI-Agenten für Gmail und Drive ab - Trending Topics | Google Cloud stellt Blockchain Node Engine ein und verweist Nutzer an Quicknode - CoinMarketCap."
         ],
         "headlines": [
+          {
+            "title": "Google kassiert ab 2027 bei KI-Agenten für Gmail und Drive ab - Trending Topics",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52dmxkOGRoTTI1VGlDYmM0elJoVFcwUHFEcEM0RjVsM0ZqMWZ2WTVjazNRa0swSENIU2M2aTBPejNDZjlORktkR3drdjQ3WXd3Ulc0YUY4ZmdkeWY4S2xsQjJfNkhKckZZVUFFR3hQMkx1WkNGQnBF?oc=5",
+            "source": "Trending Topics",
+            "published": "15.12., 21:06"
+          },
+          {
+            "title": "Google Cloud stellt Blockchain Node Engine ein und verweist Nutzer an Quicknode - CoinMarketCap",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1FocUJJbUR4S2hSQjF0bWlxOGtJbnZJVFNKRXNuN2xUUUpFeWpBMGJyXzk4R2xKQmRyWERZVm5rdVdWQnF5cFdlMUZCemVGY2ZRRENzUzhIR05MVllQM1pKSXpOV3FPVkFjMW5rYWlEUk5KLVNjVEtCSDVWV3VaalQ2TUJkeGFmWGRrS05sT2RlWGh3bGpjWk03UmtwSmFP?oc=5",
+            "source": "CoinMarketCap",
+            "published": "15.12., 23:15"
+          },
           {
             "title": "Google Cloud und Salesforce präsentieren Geminiforce: Informieren, verkaufen, nachbereiten ohne App-Wechsel - Report Verlag",
             "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOFIzNURNa0F2ZlNwMVFSWGlidXVrSVNtNmZvYnJBd1U4T1BYdzMxUW5WaWQtcmFXWkFQc201T29Pd3Jmc2VKNUJNSjVCZnlzOFJybzVlRnJ1eUt2MXV1Y1dCV3ZzdHBtZ3hrMGJ4VTdsZlJYZUoxMGVpVi1pM01nZG5qaFhYQWFVTTU4V0NwdDV2Y1VidjI2RU9BVFRIb1o5VGFVQUY2ZEJvaGIwZnJlNHFEWWV3TWFxX0J6eHVweVZ1c0h4LVpMcC1SV2_SAdsBQVVfeXFMT2d4NVhZTWRjUk1WQ3E0OWdXdi1sTHFrRW02eU1WSDZndi1JR3JXMENoaU5LTnB5b0x3dWJUckRKbnR6aHVUdU1aTzEwSHh1X0xKZjFGZ3AwR1ZMaFAzaGRYRmlyUjlTcVNNV0Y4R3ZWVXFpZlRqZTRoZTZFSHJlMlQ1NGJRNE…",
@@ -1669,22 +1680,10 @@
             "published": "10.12., 16:54"
           },
           {
-            "title": "Alphabet Aktie: Cloud-Erlös schießt um 103 % nach oben - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc09CZllnanlfbGNza1VKWHhYMjB2NTA1VzM4blNFUC1Uc3ZlcnhTb1hUcDBubXItMWdpdWx4TVdPNl9WdmFLLWdGcmJzVXlwNUVBb0lFVXM1amZ5TlplWTh1X1hDd1V3Y1lzVGFzVG9PZXYycUdYWVhTNTFOb1pmQnBfUFRGZVotRGtuek5uYXdmMHZCWk0yYWNDSWFKaGxTQVJ0WXRYOW0?oc=5",
-            "source": "Börse Express",
-            "published": "14.12., 20:49"
-          },
-          {
             "title": "IT gegen soziale Krisen: Atos zum Google Cloud Global Social Impact Partner of the Year 2020” gekürt - Atos",
             "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXY3bmZTaTdPMWNnMmloeXpkXzVxeF9JTm1McmlDUV9FTzgyNnhudnlGd3ItN0JxYWRDbXVBUXVGNEQxWkdlWXBkVlQ2X2Z4WTMwUmlRaHo4eGstYkVkLVVMbTdZZ1gySXF3WDNjZzlqakIyZGJyVGQ4bXZaVDdtSGNTUV8zN2cxNE93VVB0c0tGSF9NRXFRa1FqcFF6di1wVkhsMFZQZnBKTTB5MFg1ZWw2S1BLRG9KUy1MeG54OEs?oc=5",
             "source": "Atos",
             "published": "10.12., 20:05"
-          },
-          {
-            "title": "Google Cloud rollt Gemini-Agenten weltweit aus - CloudComputing-Insider",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdllyX3dWeVVObVlBenpNQ1dpU1ExektVT21SR3hRQUZLWFBJUVlxdl9FenFHcE1wdGljQWdKVzU4RVVrTDd1RklyVW1RMlhBQlJFNlotZnI1VVFHUHViQXRBR0lRUWYzeHlOQjJfRkI4YnBzRXpYUDk2cWxKbU1ZZEh3WHhCMU42S1drX2NYYU9oVHN6eGtNZkl1Zy1NUGU0NkhVcTF5NWdLOUp6ZW54d1VwcFdYejNmUlpBZg?oc=5",
-            "source": "CloudComputing-Insider",
-            "published": "14.12., 08:00"
           }
         ]
       }
@@ -1696,22 +1695,18 @@
       "currency": "USD/oz",
       "description": "Goldpreis, primär über Gold-Future, fallback XAU/USD",
       "price_decimals": 2,
-      "last_date": "2026-12-14",
-      "last_close": 3684.0,
-      "previous_close": 3743.699951171875,
-      "change_abs": -59.7,
-      "change_pct": -1.59,
-      "change_5d_pct": -2.66,
-      "change_1m_pct": -5.18,
-      "change_3m_pct": -14.97,
+      "last_date": "2026-12-15",
+      "last_close": 3716.60009765625,
+      "previous_close": 3689.60009765625,
+      "change_abs": 27.0,
+      "change_pct": 0.73,
+      "change_5d_pct": -2.12,
+      "change_1m_pct": -4.37,
+      "change_3m_pct": -15.29,
       "change_1y_pct": null,
-      "ytd_pct": -15.14,
-      "volatility_30d_pct": 30.84,
+      "ytd_pct": -14.39,
+      "volatility_30d_pct": 30.33,
       "sparkline": [
-        {
-          "date": "2026-08-07",
-          "close": 4399.7001953125
-        },
         {
           "date": "2026-08-10",
           "close": 4419.7001953125
@@ -2066,47 +2061,52 @@
         },
         {
           "date": "2026-12-14",
-          "close": 3684.0
+          "close": 3689.60009765625
+        },
+        {
+          "date": "2026-12-15",
+          "close": 3716.60009765625
         }
       ],
       "explanation": {
-        "direction": "gefallen",
+        "direction": "gestiegen",
         "confidence": "mittel",
-        "summary": "Plausibler Nachrichtenbezug: Der Kurs ist gefallen und die gefundenen Schlagzeilen enthalten überwiegend belastend wirkende Formulierungen. Die Quellen passen damit zur Richtung, beweisen aber keine Kausalität.",
+        "summary": "Plausibler Nachrichtenbezug: Der Kurs ist gestiegen und die gefundenen Schlagzeilen enthalten überwiegend positiv wirkende Formulierungen. Die Quellen passen damit zur Richtung, beweisen aber keine Kausalität.",
         "themes": [
           "Zinsen/Fed",
+          "Inflation",
           "US-Dollar",
           "Regulierung"
         ],
         "bullets": [
-          "Der Kurs ist deutlich gefallen: -1.59 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, Regulierung.",
-          "Wichtigste gefundene Headlines: Newmont Aktie: Förderkosten 1.454 Dollar, Gold bei 3.705 – wie viel Puffer hat der Goldriese? - AktienCheck.de | Gold: Die 3.700 Dollar sind durch - Börse Express."
+          "Der Kurs ist spürbar gestiegen: +0.73 % gegenüber dem vorherigen Schlusskurs.",
+          "Gefundene Nachrichten-Themen: Zinsen/Fed, Inflation, US-Dollar, Regulierung.",
+          "Wichtigste gefundene Headlines: Gold: Australische Zentralbank verkauft Hälfte der Reserven wegen Dollarschwäche - Manager Magazin | Gold: Fed-Ausblick deckelt Erholung - Börse Express."
         ],
         "headlines": [
           {
-            "title": "Newmont Aktie: Förderkosten 1.454 Dollar, Gold bei 3.705 – wie viel Puffer hat der Goldriese? - AktienCheck.de",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOXdUaHB0SWUwVjlKVGpncWpKRjg1UWl2cGJRb3cyR2Z5UUFhMWJJSnNiN090WnpHeklpa1lkbkpyVHdBeWxpaTN4UVQycktpeW16dmROTkJnd3ktN2M4SVEzc2c4TVJqdF94Y1UzX0VhY1d5cVlNM0JQVFR4TkFpYTRzcE5icF9XQWhMR1NmWXNFaDNUa2dWVGU4UGVvMkpRRXZ2bm9TYnhGVWpZ?oc=5",
-            "source": "AktienCheck.de",
-            "published": "14.12., 10:17"
+            "title": "Gold: Australische Zentralbank verkauft Hälfte der Reserven wegen Dollarschwäche - Manager Magazin",
+            "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQTjhyNmJYakVIZGY2Rlg3OW5wQ3N2UEJPN2UySGF0YVd4MVkzWjNDdWZVRVV4LUZ2d3V4VlJlTTJkNnZBVHlkaUE4bnFJZGg5REtiNHV2SWV0Q1Z3M1FPQ0hFcEFNaDlDN1RBQzM5VUJjbFJSMldGZEloUjRJZDZ2ZzRxTUU3NzFPRGRieDAyb2xYRl9HbUFkdFV5aXYtYkZDNkpGU1otWGxsb2xOM19US3pNTHRlTlhFcVVBMnZ6a1lpYXZhN25oYVNBSHFiSzUwM0RmQmxTQlJsMnBGdHdrY21GcWxsYmRZUlV6Q08wdTYtZDdCdEtpa0ZXMjJuLXh1?oc=5",
+            "source": "Manager Magazin",
+            "published": "15.12., 16:40"
           },
           {
-            "title": "Gold: Die 3.700 Dollar sind durch - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSlF6TmUtaGRTNi1ZbEY2cktocGwyY3MzQXFJUHdkazFGaWNVOEw1Y2ZoRGJ5VGR5cTlOY0NJSEhMTEVwc2lCWFJORmpaVVhvX1B0RUtLTXJpSERCeUJOQUprMURENDlLUUZBdGRkaXctSkk2dWxESmNGR1lCYjgxMXVBcmFDbFJVZldr?oc=5",
+            "title": "Gold: Fed-Ausblick deckelt Erholung - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRFRJaERDVDh4cFFPalVKaWNDR1dKVGNDTm9sVUJOTHNzU20tb0syVDV1WlAxUTJpZmVlbkRSR0g5VjFWRUpMRzZfSFdpYXZ1djZQRmVZaG9VWjd6WmlTell5NFM4d3MzalRSWnl2UUU0c0VsVEQ4a1N3UFVFbHFkZFMtM19zY3hIMkcwdjhEcw?oc=5",
             "source": "Börse Express",
-            "published": "14.12., 11:25"
+            "published": "15.12., 16:31"
           },
           {
-            "title": "Gold nach Fed-Entscheid unter Druck: Was nun? - Der Aktionär",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMU5IV0k2LXRrbS1BS0tldmZlMXI4LTRpYnJyYmt0NEZ5d0U2NXAwNWJxMDdpODRWdDNBRWMxY1ZjTzIwOU9udzYzLUF2SG9uczFZRWVncHZmckNnNFd3ckMyWEdlNGpaWndQSi1BZjM2b2IxakVIN1NmN1hKUmpUX0xyeWU1VHR6WDhIZjA4RHU3dzJOU25pd1pGN2FzZXpXY2c?oc=5",
-            "source": "Der Aktionär",
-            "published": "10.12., 08:28"
+            "title": "BofA-Umfrage – US-Dollar überlaufen, Gold unterbewertet - IG",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaXZDdkRPQ0NrYkdtQVJSTGVfUzE3MFdUTkRWc2xkQ3lIejR4alZ5NHZWazBUUXE1UGliSVpXVk9jdm1BVFNCR3I1VnlZakRhbXF4YmcwQ25UNzZrenh3WXk1d01hWmc3X2JXMTdSMXJ2VHcwS0MxTmx0UFk5Zm1ldDRvdFZrM3J3c0JfOV8tN3hkSFdQeFE?oc=5",
+            "source": "IG",
+            "published": "15.12., 16:07"
           },
           {
-            "title": "Goldpreis unter Druck: Fester US-Dollar und falkenhafte Fed belasten - Investing.com Deutsch",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZWtQQ1YzdGRCNE1VYzVXR21pcDUxbHJIY0p6aExFdEJjSHhRcFFsVGZ0M2FPU0dFeGFZdWNYSUpaWVpEZUNSRXlIYk5QTmdZUkVfVzNod19HWURMTHFzcmU2ZVBaZlhQZjkyY0JHRmlJdnBrb29vZWJKemNKVkVtYnhDYUJZZk81Tl9uOWR5a1pjUnJwYVBXR1FEWEMxbzZFUl9YYXduY2lDLUc0MG1Md05NeHVvWDdlM0ZpTXZ3T1ZSdw?oc=5",
-            "source": "Investing.com Deutsch",
-            "published": "14.12., 05:00"
+            "title": "Gold steigt dank Schnäppchenkäufen; Inflationssorgen halten Wetten auf Fed-Zinserhöhungen am Leben - MarketScreener Deutschland",
+            "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQndMSXVFbXFUcnBHbkxjSHQ3eGxKS3daUlZFYV9EY0Y3U0pKYU1kSVY1WHpKX21MVU5JQVNiajk2Z085Y3ZLN0k1cHhHRVZuMVliQ0ktRHNCcVFqSkFTcGR3YWVJZll6cVZtelRmaTl2OVlKclAwXy1TTGlpVW9hTDRvSENWajY3VUJHOU9Odl96dnlHZ1RYNmtVMWdLVHlFaVd1WXo4cVNkb05MWUpLRUtVVXhlcEJkeEtoMzYzYi0xWG9ldFBRQm1hSDVJU24wUXdDbTJ0TWFwa0N3NVZnU3N1UkJybmVNbU45QnpFcFM3VGZCM2RHeHBB?oc=5",
+            "source": "MarketScreener Deutschland",
+            "published": "15.12., 20:19"
           }
         ]
       }
