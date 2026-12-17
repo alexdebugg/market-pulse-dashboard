@@ -1,8 +1,8 @@
 {
   "is_sample": false,
   "source": "Yahoo Finance Kursdaten + Google News RSS Kontext",
-  "generated_at_utc": "2026-12-17T10:45:32+00:00",
-  "generated_at_vienna": "17.12.2026, 11:45 Uhr",
+  "generated_at_utc": "2026-12-17T20:16:43+00:00",
+  "generated_at_vienna": "17.12.2026, 21:16 Uhr",
   "market_mood_internal": "risk-on",
   "assets": [
     {
@@ -13,16 +13,16 @@
       "description": "iShares Core MSCI World UCITS ETF als handelbarer Developed-Markets-Proxy",
       "price_decimals": 2,
       "last_date": "2026-12-17",
-      "last_close": 126.29000091552734,
+      "last_close": 127.70500183105469,
       "previous_close": 124.04499816894531,
-      "change_abs": 2.25,
-      "change_pct": 1.81,
-      "change_5d_pct": -0.52,
-      "change_1m_pct": -0.64,
-      "change_3m_pct": -1.78,
-      "change_1y_pct": 15.58,
-      "ytd_pct": 12.99,
-      "volatility_30d_pct": 22.86,
+      "change_abs": 3.66,
+      "change_pct": 2.95,
+      "change_5d_pct": 0.6,
+      "change_1m_pct": 0.47,
+      "change_3m_pct": -0.68,
+      "change_1y_pct": 16.88,
+      "ytd_pct": 14.25,
+      "volatility_30d_pct": 23.87,
       "sparkline": [
         {
           "date": "2026-08-14",
@@ -382,7 +382,7 @@
         },
         {
           "date": "2026-12-17",
-          "close": 126.29000091552734
+          "close": 127.70500183105469
         }
       ],
       "explanation": {
@@ -394,9 +394,9 @@
           "China/EM"
         ],
         "bullets": [
-          "Der Kurs ist deutlich gestiegen: +1.81 % gegenüber dem vorherigen Schlusskurs.",
+          "Der Kurs ist deutlich gestiegen: +2.95 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: KI/Tech, China/EM.",
-          "Wichtigste gefundene Headlines: IncomeShares Nasdaq 100 Options ETP | XS2875105608 | A4A50Q - extraETF | Nasdaq rises +1.5% as U.S. stocks rebounds on renewed tech trade - TradingView."
+          "Wichtigste gefundene Headlines: IncomeShares Nasdaq 100 Options ETP | XS2875105608 | A4A50Q - extraETF | Nasdaq Emerging Markets Real Estate Large Mid Cap Index [Index] - boerse.de."
         ],
         "headlines": [
           {
@@ -404,12 +404,6 @@
             "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51WEdMRzdWVzBNN041aFFyZ042cHI2RlpDc21YVTBKSkhUdE9uZ2piRXpSdkpWRGZ5eU1nZ2x0THFMNkZsd2RLSXUwbW1NZW40ajFDdl80elE1UzhI?oc=5",
             "source": "extraETF",
             "published": "11.12., 09:00"
-          },
-          {
-            "title": "Nasdaq rises +1.5% as U.S. stocks rebounds on renewed tech trade - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWDJVNUo1SUZ1aU9GaW5IQjY2U2tSLUUwdy1aUnBFMVdrSHZONnp3NU1zWWNFZWFXS29WaDdzT2Z2TUhYS3RObVp0bzVDT0kzTk1mc081TE1CdWExekotREJPV0NoMVJMb21wZ0JVYnFSX3JjUVR2MlpzRkw5THVLS3FHY0pySFpOY2V0V2lrd2M1YkZ0eXBPUURpbjlGTGlwLVZmTDhIaXBKUWsxS09VQ3MzTnU5X3BsYU9nbGhOaDE?oc=5",
-            "source": "TradingView",
-            "published": "16.12., 22:02"
           },
           {
             "title": "Nasdaq Emerging Markets Real Estate Large Mid Cap Index [Index] - boerse.de",
@@ -422,6 +416,12 @@
             "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYXF1d3d4Z1NkcjFtSUo5cmNqNldPcENHYmtwb1BUR1VqX2EtVDdvZmctMm4yY0xUSUZZazNRMWR4NHk3MGIyQ1FjaGwtd2Q3QkxjS3gxeDY2M2hFYWtBcVFXdG9fNF9pdHVsd2FKUkwzUHZ1STAwcFNVbHB4VGNZYkRoa2hXa0NJVW0xTnRFVVlxT3d0TVE0?oc=5",
             "source": "Finanzen.net",
             "published": "11.12., 00:00"
+          },
+          {
+            "title": "Nasdaq rises +1.5% as U.S. stocks rebounds on renewed tech trade - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWDJVNUo1SUZ1aU9GaW5IQjY2U2tSLUUwdy1aUnBFMVdrSHZONnp3NU1zWWNFZWFXS29WaDdzT2Z2TUhYS3RObVp0bzVDT0kzTk1mc081TE1CdWExekotREJPV0NoMVJMb21wZ0JVYnFSX3JjUVR2MlpzRkw5THVLS3FHY0pySFpOY2V0V2lrd2M1YkZ0eXBPUURpbjlGTGlwLVZmTDhIaXBKUWsxS09VQ3MzTnU5X3BsYU9nbGhOaDE?oc=5",
+            "source": "TradingView",
+            "published": "16.12., 22:02"
           }
         ]
       }
@@ -434,16 +434,16 @@
       "description": "iShares Core MSCI EM IMI UCITS ETF als Emerging-Markets-Proxy",
       "price_decimals": 2,
       "last_date": "2026-12-17",
-      "last_close": 44.250999450683594,
+      "last_close": 44.67900085449219,
       "previous_close": 43.12799835205078,
-      "change_abs": 1.12,
-      "change_pct": 2.6,
-      "change_5d_pct": 0.8,
-      "change_1m_pct": 2.35,
-      "change_3m_pct": -9.57,
-      "change_1y_pct": 19.87,
-      "ytd_pct": 15.39,
-      "volatility_30d_pct": 40.42,
+      "change_abs": 1.55,
+      "change_pct": 3.6,
+      "change_5d_pct": 1.78,
+      "change_1m_pct": 3.34,
+      "change_3m_pct": -8.7,
+      "change_1y_pct": 21.03,
+      "ytd_pct": 16.51,
+      "volatility_30d_pct": 41.05,
       "sparkline": [
         {
           "date": "2026-08-14",
@@ -803,7 +803,7 @@
         },
         {
           "date": "2026-12-17",
-          "close": 44.250999450683594
+          "close": 44.67900085449219
         }
       ],
       "explanation": {
@@ -817,22 +817,22 @@
           "Geopolitik/Sicherheit"
         ],
         "bullets": [
-          "Der Kurs ist deutlich gestiegen: +2.60 % gegenüber dem vorherigen Schlusskurs.",
+          "Der Kurs ist deutlich gestiegen: +3.60 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, China/EM, Geopolitik/Sicherheit.",
-          "Wichtigste gefundene Headlines: BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A1421D | LU1305479401 - Finanzen.net | Geldanlage: Warum Schwellenländeranleihen wieder attraktiv sind - Handelsblatt."
+          "Wichtigste gefundene Headlines: Geldanlage: Warum Schwellenländeranleihen wieder attraktiv sind - Handelsblatt | BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A1421D | LU1305479401 - Finanzen.net."
         ],
         "headlines": [
-          {
-            "title": "BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A1421D | LU1305479401 - Finanzen.net",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMEdhTFJmS2ZyYkxCd2hVa1VfVjFsRWNvTkJLdWhaOEZHWlFJWlg3cjQyNTdlNEpVdTVaMk5ReTF2N0RvZVRkM19tZzRJOThYR1FKcTJYOUVPNm9fc19XNHg3VklmS2lKLXMxSHNZTWZxVTA1XzJvMlhpeTlTM0ViSW95RQ?oc=5",
-            "source": "Finanzen.net",
-            "published": "11.12., 00:00"
-          },
           {
             "title": "Geldanlage: Warum Schwellenländeranleihen wieder attraktiv sind - Handelsblatt",
             "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYTRkb2hRMGFFTzZGcU5NcU95Sy1XekwtcV9OUmgxN1VXWkkxWkVsT2FhaVV1eUNPZEo1d2tQZG5VZ0R5ejhZb2lCeEdZNWFrLWFDR0l5SXphZW8zcVhVZzBGSVAzYXBaMWVsVUdNYVpnbUdib1ladC01U3JOdUpQSDZlOU41cTBCZkktWnh2LXZaLURUc2EtQTl4ZTZFaXhhb1ZGVGU1R1RRTXU4WEc5RzRLem5nY1Z3bkFSVzBFTmpWMzVRaVZMSWN0QjEtZzZUeEU0STVn?oc=5",
             "source": "Handelsblatt",
             "published": "06.12., 09:00"
+          },
+          {
+            "title": "BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A1421D | LU1305479401 - Finanzen.net",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMEdhTFJmS2ZyYkxCd2hVa1VfVjFsRWNvTkJLdWhaOEZHWlFJWlg3cjQyNTdlNEpVdTVaMk5ReTF2N0RvZVRkM19tZzRJOThYR1FKcTJYOUVPNm9fc19XNHg3VklmS2lKLXMxSHNZTWZxVTA1XzJvMlhpeTlTM0ViSW95RQ?oc=5",
+            "source": "Finanzen.net",
+            "published": "11.12., 00:00"
           },
           {
             "title": "Bitcoin Falls Below $44,000 as Dollar Rally and China Data Trigger Sell-Off - TradingView",
@@ -857,16 +857,16 @@
       "description": "iShares MSCI World Small Cap UCITS ETF als Small-Cap-Proxy",
       "price_decimals": 3,
       "last_date": "2026-12-17",
-      "last_close": 9.069999694824219,
+      "last_close": 9.140000343322754,
       "previous_close": 8.960000038146973,
-      "change_abs": 0.11,
-      "change_pct": 1.23,
-      "change_5d_pct": -0.65,
-      "change_1m_pct": 0.49,
-      "change_3m_pct": 0.42,
-      "change_1y_pct": 18.56,
-      "ytd_pct": 16.58,
-      "volatility_30d_pct": 19.29,
+      "change_abs": 0.18,
+      "change_pct": 2.01,
+      "change_5d_pct": 0.12,
+      "change_1m_pct": 1.26,
+      "change_3m_pct": 1.2,
+      "change_1y_pct": 19.48,
+      "ytd_pct": 17.48,
+      "volatility_30d_pct": 19.84,
       "sparkline": [
         {
           "date": "2026-08-14",
@@ -1226,7 +1226,7 @@
         },
         {
           "date": "2026-12-17",
-          "close": 9.069999694824219
+          "close": 9.140000343322754
         }
       ],
       "explanation": {
@@ -1237,11 +1237,17 @@
           "Gewinne/Analysten"
         ],
         "bullets": [
-          "Der Kurs ist deutlich gestiegen: +1.23 % gegenüber dem vorherigen Schlusskurs.",
+          "Der Kurs ist deutlich gestiegen: +2.01 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: Gewinne/Analysten.",
-          "Wichtigste gefundene Headlines: Small-cap stocks with strong earnings: 13 deliver over 50% returns in CY26 - TradingView | Small Caps: Chancen in der Realwirtschaft - e-fundresearch.com."
+          "Wichtigste gefundene Headlines: Handeln Sie den $Nano.RUSSELL.MAR27Index - eToro | Small-cap stocks with strong earnings: 13 deliver over 50% returns in CY26 - TradingView."
         ],
         "headlines": [
+          {
+            "title": "Handeln Sie den $Nano.RUSSELL.MAR27Index - eToro",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrUGM0QmJCaGgzNml0YjVWaVk0SDBFUXpabW5QWjFGcGxoclJzellnRmNTYVpEaEZwaGVjTi1nUDRZWmlYWmo1ZDVLd0VLQVpIRjFCUGtISklud3l6ME9SWA?oc=5",
+            "source": "eToro",
+            "published": "17.12., 16:32"
+          },
           {
             "title": "Small-cap stocks with strong earnings: 13 deliver over 50% returns in CY26 - TradingView",
             "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZEZlZ0hYcWVkWXNMSkhsWkdaWGE4Wl9oN2l2Nk5vVHpPZzhweUJfUm4tdUxhMWxSSnlhTGU3enhQZVFIcl9STmVHdVZVanFoV05LRTRNSHRGNWQxamVGRThTRi1KWlpHUGd2Tk9tZTdtZW94ek1yaTZySzBPMDgweTBuUlpwX2VxOXVFSnMzLXBrNFBoalc5RDFvQnBYeHVHcnVJNlg1bzZzUWw2cGJqbkdOVUpzd1BwMXFSWW9vN3Z5aDBLN25TaEZTdVd6Y0U?oc=5",
@@ -1249,22 +1255,16 @@
             "published": "07.12., 03:48"
           },
           {
-            "title": "Small Caps: Chancen in der Realwirtschaft - e-fundresearch.com",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUFM4UVhpQ1Q1R0JpNGhyc3ZXalJTeEoxajBVSzQxT01wakJHcmNsWVRDOE9yaUZpOVJ0WG1VWDBLNHdlNkpKOE5YZzNqX1E4Y3pqaHZhV1hrY2VPTW5BUDBwZTdIaThrTEdaNHE2bDZNWUdZS1hJd3RtamdZVmpzU1YzMGxmdkd1TFhFbm5MT1RReGxHNlRNZjNRaHdCLXBWTkZlRnNKcmhMODBjcGtVNVFteDAxNjg?oc=5",
-            "source": "e-fundresearch.com",
-            "published": "23.10., 09:00"
-          },
-          {
-            "title": "Ausblick auf den US-amerikanischen Aktienmarkt: Gewinner und Verlierer im 3. Quartal - Morningstar",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYjhoZGk0NTU1MEk2WUdGZlU1cWs3U2FldVhHUVBoYVdacFZrcjhzQnZ2bkFibTJWSkhXSUN2T0VoWUhKcnB1LU9SUzBjYWxjdzlrSURfdDNqcU1jbk5DQXYwVC16Vm9iQXdBZHhMV29VVUw2aU1jcWlyR1Z0Vk1Ya09URmxwdktMc1hQOEZEY0NSR2JNSXhTWnpBMGJwZDBRNGZtSFlib1FWU0xBUy02azBoRzFrQmJlRkFZY1hn?oc=5",
-            "source": "Morningstar",
-            "published": "07.07., 09:00"
-          },
-          {
             "title": "Corvex joins the Russell 2000 and Russell 3000 Indexes - TradingView",
             "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcmg4QmpwNHNTZjJGZm41NjBYdkpPbjFpeEl0N1d4TlZ5YkVEU3JkS2NMcmtPVHJiRHVjUUhWbDRWU2RYZjBOTTFyeEpjU3JlTnZMZV9taVRLRGJDcEhudVp1NzViNllQcUhTOGFTaWluSDc0ZzBROTlYQWNnTTBVLTZtdXM0SGZGQWROZEhYcWNKMmEzT1QwQjAxQkl3RFQ5Z19pRWptS3F1V2t5bXUtZWs5M1ZQbHVnSWEzS0pJcmxJUkZMV2NnOWY3T01QTTBZ?oc=5",
             "source": "TradingView",
             "published": "14.12., 13:39"
+          },
+          {
+            "title": "Small Caps: Chancen in der Realwirtschaft - e-fundresearch.com",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUFM4UVhpQ1Q1R0JpNGhyc3ZXalJTeEoxajBVSzQxT01wakJHcmNsWVRDOE9yaUZpOVJ0WG1VWDBLNHdlNkpKOE5YZzNqX1E4Y3pqaHZhV1hrY2VPTW5BUDBwZTdIaThrTEdaNHE2bDZNWUdZS1hJd3RtamdZVmpzU1YzMGxmdkd1TFhFbm5MT1RReGxHNlRNZjNRaHdCLXBWTkZlRnNKcmhMODBjcGtVNVFteDAxNjg?oc=5",
+            "source": "e-fundresearch.com",
+            "published": "23.10., 09:00"
           }
         ]
       }
@@ -1276,22 +1276,18 @@
       "currency": "USD",
       "description": "Alphabet Inc. Class A",
       "price_decimals": 2,
-      "last_date": "2026-12-16",
-      "last_close": 266.0,
-      "previous_close": 262.57000732421875,
-      "change_abs": 3.43,
-      "change_pct": 1.31,
-      "change_5d_pct": -5.85,
-      "change_1m_pct": -6.25,
-      "change_3m_pct": -23.42,
+      "last_date": "2026-12-17",
+      "last_close": 280.1000061035156,
+      "previous_close": 266.0,
+      "change_abs": 14.1,
+      "change_pct": 5.3,
+      "change_5d_pct": 2.99,
+      "change_1m_pct": -0.04,
+      "change_3m_pct": -19.87,
       "change_1y_pct": null,
-      "ytd_pct": -15.02,
-      "volatility_30d_pct": 41.79,
+      "ytd_pct": -10.51,
+      "volatility_30d_pct": 43.66,
       "sparkline": [
-        {
-          "date": "2026-08-11",
-          "close": 343.79998779296875
-        },
         {
           "date": "2026-08-12",
           "close": 343.5400085449219
@@ -1647,6 +1643,10 @@
         {
           "date": "2026-12-16",
           "close": 266.0
+        },
+        {
+          "date": "2026-12-17",
+          "close": 280.1000061035156
         }
       ],
       "explanation": {
@@ -1654,14 +1654,13 @@
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
-          "KI/Tech",
-          "Regulierung",
-          "Geopolitik/Sicherheit"
+          "Zinsen/Fed",
+          "KI/Tech"
         ],
         "bullets": [
-          "Der Kurs ist deutlich gestiegen: +1.31 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: KI/Tech, Regulierung, Geopolitik/Sicherheit.",
-          "Wichtigste gefundene Headlines: UKSH und Google Cloud: KI-Assistent für Ärzte im Test - kma Online | Otterly.AI: KI-Startup macht den Exit an Software-Riesen team.blue - Trending Topics."
+          "Der Kurs ist deutlich gestiegen: +5.30 % gegenüber dem vorherigen Schlusskurs.",
+          "Gefundene Nachrichten-Themen: Zinsen/Fed, KI/Tech.",
+          "Wichtigste gefundene Headlines: UKSH und Google Cloud: KI-Assistent für Ärzte im Test - kma Online | Alphabet A Aktie: Google Cloud bringt FedFlex mit Anitian an den Start - Goldesel.de."
         ],
         "headlines": [
           {
@@ -1671,22 +1670,22 @@
             "published": "17.12., 09:53"
           },
           {
-            "title": "Otterly.AI: KI-Startup macht den Exit an Software-Riesen team.blue - Trending Topics",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DZVlGT0paaFRXUXlFMkJIUDJBcXBBZEdodDdxaEhTYlVWVGhjRHJjdE8wOTBYZlp4SktWSHloSmMtMXllRFJsUkw4b2JtUGZmdnJZVzFKS0tZbVhwTWZLUElpbTByNVpUbXpiU1RKcUwyOXBr?oc=5",
-            "source": "Trending Topics",
-            "published": "17.12., 09:00"
+            "title": "Alphabet A Aktie: Google Cloud bringt FedFlex mit Anitian an den Start - Goldesel.de",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPemUxYzEwTVE2Ti04MzVpTjlLcHl5UFdRaDJja1ZyMFRtdzNuLXF4aWdVS1g4a2k5V1ZMUXFzaF9TeW1yaUlhR01Yc21pdVlMQzE4SG8wNUFtbDBSSUs1QjMyakpyYWJmU3Rabm9zVzViRkl4cXFBRVRPT1BrT1ZIeTJMc2hENXNHay15Nk9KOWpvSG9fcjBsS2VYWFhFQ3lOaHlN?oc=5",
+            "source": "Goldesel.de",
+            "published": "17.12., 16:08"
           },
           {
-            "title": "9 von 10 KI-Gesprächen in Googles Daten finden außerhalb der Arbeit statt - jeu.video",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaTdZWUpRYU9CaFRiVEw5MkYyUHdITUpKLUQ5aWhBT1c2X1JZMlhxbWNSMWZZaVdaOWlNNUQ5cmktRlZoRE92M05FOVlFYUtvNW1RNE1PWDJvQ19GUU1qUDItNjducTlKUWIyWkNuRTZXSWpwZ2F3aXk4S0lwcE9nSWNadUZydEJoT25Kb0xoQnJGVUU?oc=5",
-            "source": "jeu.video",
-            "published": "17.12., 10:03"
+            "title": "Sind die Google AI Overviews Chance, Traffic-Killer oder sogar ein Rechtsrisiko für Ihr Business? - eRecht24",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fVGJNZEstd1VSQ1lrc3pPZ3d5UkVrTnpIMTI1aUgzdk1wQXI2d2x3c1Vnd0NYV2tnVkh2N0FZcm1tTV95SWtzQ1R6N1lEaWlSSll2eHNqTFU3VEU1LUtXYVZrOXpZT1BxTHc?oc=5",
+            "source": "eRecht24",
+            "published": "17.12., 07:00"
           },
           {
-            "title": "Ingram Micro: Google-Cloud-Reseller erhalten \"massive\" finanzielle und technische Vorteile - CRN DE",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOURWQ0QyWFRYUnh5R25BT01oeWw3ZkxCS2h6M2lLcUI4M0tSQ2ZhZXY2MTVsZ1JSeWNFMS00VnZvay1zNzBhRDQzWnpzeTFsNXU0Z2FNX1RXLTFhSmdCU3FfbEZ1Z3lsTFFmVmRzVnlQSGFUX3VMSzFfdnFOWmRqWlBLcDMtUF9LMWJxTzVlZWlVdzhDWlZFVUJ3NVZIWno5ZFBVRHYtWTRpMl91MzEzcGI1T1d4UmpnajVxSlhNVDVxUi1vMmc?oc=5",
-            "source": "CRN DE",
-            "published": "17.12., 07:58"
+            "title": "Antler-Gründer erhalten abgestuften Zugang zu Google-KI-Tools und Cloud-Support - Unite.AI",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXJSYVk0NXZBN3N3VlFFS0FpZ0tKTjFsNlNXZnZpRG9Ba3hVMUIwZFA3WXdwWFM1YmJvaVVtS2dCMTFMaV93NXN3aFk0Y1dOQjRvWGVYWHR4ejZHY2VMSUZRLTgwVnRKUXhiM2lCLWFwQ0g2V1pVQ25kNmh1ektMTVBkaFJlamZnWmhBYXVBYm55cWpTYzZNbDhwZDE?oc=5",
+            "source": "Unite.AI",
+            "published": "17.12., 17:33"
           }
         ]
       }
@@ -1699,16 +1698,16 @@
       "description": "Goldpreis, primär über Gold-Future, fallback XAU/USD",
       "price_decimals": 2,
       "last_date": "2026-12-17",
-      "last_close": 3696.60009765625,
+      "last_close": 3730.60009765625,
       "previous_close": 3638.800048828125,
-      "change_abs": 57.8,
-      "change_pct": 1.59,
-      "change_5d_pct": -1.31,
-      "change_1m_pct": -4.34,
-      "change_3m_pct": -16.46,
+      "change_abs": 91.8,
+      "change_pct": 2.52,
+      "change_5d_pct": -0.41,
+      "change_1m_pct": -3.46,
+      "change_3m_pct": -15.69,
       "change_1y_pct": null,
-      "ytd_pct": -14.85,
-      "volatility_30d_pct": 29.95,
+      "ytd_pct": -14.06,
+      "volatility_30d_pct": 30.57,
       "sparkline": [
         {
           "date": "2026-08-12",
@@ -2068,24 +2067,30 @@
         },
         {
           "date": "2026-12-17",
-          "close": 3696.60009765625
+          "close": 3730.60009765625
         }
       ],
       "explanation": {
         "direction": "gestiegen",
-        "confidence": "niedrig",
-        "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
+        "confidence": "mittel",
+        "summary": "Plausibler Nachrichtenbezug: Der Kurs ist gestiegen und die gefundenen Schlagzeilen enthalten überwiegend positiv wirkende Formulierungen. Die Quellen passen damit zur Richtung, beweisen aber keine Kausalität.",
         "themes": [
           "Zinsen/Fed",
           "US-Dollar",
           "Regulierung"
         ],
         "bullets": [
-          "Der Kurs ist deutlich gestiegen: +1.59 % gegenüber dem vorherigen Schlusskurs.",
+          "Der Kurs ist deutlich gestiegen: +2.52 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, Regulierung.",
-          "Wichtigste gefundene Headlines: Gold nach dem Rücksetzer: 2027 wieder bei 5.000 Dollar? - Der Aktionär | Weltgoldpreis fällt um 1,8%, US-Dollar und Renditen steigen weiter - IDNFinancials."
+          "Wichtigste gefundene Headlines: Gold: Dollar-Pause stützt den Preis - Börse Express | Gold nach dem Rücksetzer: 2027 wieder bei 5.000 Dollar? - Der Aktionär."
         ],
         "headlines": [
+          {
+            "title": "Gold: Dollar-Pause stützt den Preis - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZHJhaUZCWXlVZlZoSC1WdUxwYk9oM2Z6MzFnVXRmU0VueFlGRWpJeGxlSm9mNlgtdFVqWWIwWEc4OVUxX3Q5cDl1em9XMDNnUmVxUVJXdFJIb202eFZCUjRfUTQtNTBiZVlENG9YVnFJMW5KMHAzbWVCanEzbC1hSlJPMmxocTVIM0F3UmlsUmE?oc=5",
+            "source": "Börse Express",
+            "published": "17.12., 14:32"
+          },
           {
             "title": "Gold nach dem Rücksetzer: 2027 wieder bei 5.000 Dollar? - Der Aktionär",
             "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGdiblQ3d3lGUW8xZWgtX25Zakh1ZEJ3N3ZOMFhyclRCallmMjR1UTBPMWdLS3NLZEJfa2ZDRl9Sc0gwZDVaVGpzVm40MTRGZTRsYlRxeUxtY0p3Y28xQ1FYOTBQQmRheHV6V0lpRDBvRzJEU1JtUV94Z1V6T1VSc1VUNlNTTGJmdWNjd09lUWcyUm91WGJ1QmFteWc5QnFXREY5bC0wN0NOTGZ0ZWlXNGZrZjVNSVcwVVE?oc=5",
@@ -2093,22 +2098,16 @@
             "published": "16.12., 07:20"
           },
           {
-            "title": "Weltgoldpreis fällt um 1,8%, US-Dollar und Renditen steigen weiter - IDNFinancials",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVUNEV0d6VERhaDNZY0U1Y3RIOWhWVVRScmExLU5SNTkxRXJ6ZklhMy1XdUlEYkNWNnNlUjM0blJsLUJIS0hZQ1hHODYyZG1TeHg2dnFyMTJfUGpnMHlJbVNjVHk3YnQwdHRwbFpRTklFWU1ZQlhFMzMxT25TakZTT3JncmoyQ3UyYjgyRnhVMUY3eUVtOVp3N2FpQTNrdVhKZFhvRmtuazhNNk1wUXplOWdFSQ?oc=5",
-            "source": "IDNFinancials",
-            "published": "17.12., 05:00"
+            "title": "Goldpreis in Euro: Nur minus 6 Prozent – wie stark puffert der Dollar? - AktienCheck.de",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTTl6RHVyOU1KUmhSQU5Tc1UwRnA1dmJwRFJ0Y05QWmFvakN2anFKRGUtRGVoUUUyZEJvcG1RVUxGRVFaOFNWYmdpNkRKV1ZHZEFha2UxWnNEZC1BNWNoMVBQdGZkN2U3MVJCQkNaZHdwQzlfUlNLcUxkd1hndmp2X2huWXRLbkoxSllCOW1POU8wRkFwYUVkc2h6Y1hacjBl?oc=5",
+            "source": "AktienCheck.de",
+            "published": "17.12., 18:13"
           },
           {
-            "title": "Gold legt bei schwächerem Dollar zu - Sorgen über Fed-Zinsen bleiben - MarketScreener Deutschland",
-            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUW9CYnZSYVRyRHlrek1IZHdzcjA1SGxQaEFQSFY0d2J5cDJyUW5vUFJRbFhIUUg0NTF2QzJlMWxtXzF4WTJuTFI0NkVyM1h6LWZwUUtmblR0ekJYTzdUQzNhVzJrbktEVzcxVG03R3dFRWRKSGhMWFhycjJPcGdNMk9UU3duRW9TYVVtQ1RjS2dVTEdVbjVYZ1NVMFRYT3RaVlZVN21wQm8yTERFQ0NYV1E3aHlrNUVNczJ3MjdtQjdpZ3JQMHVkQ2FhdGpNOVU?oc=5",
-            "source": "MarketScreener Deutschland",
-            "published": "17.12., 10:20"
-          },
-          {
-            "title": "Comeback für Gold und Silber? So schätzen Experten die Lage ein - Börse Online",
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeEFLb1cwN2tNLXQ2UHo0R2gtUHRmRmdGZmJjeGdWeHZOMnN3LU92Y3RqaU95cHBZZ2dKQ2JidnhrcHpFSzN6Ujc3eDZqeFg5X3djZXFtVERsaS1xMHpUSENkUFQxU0lveDNoMUJaUUhPVGVNaU9fd2t4OVlndTZCdmY5NWlsSUJPOXIxU1pOQUM1VmRFdG80Ny1OU2pLM1FUTHZlNE1McV9YcmxyeTdpLUZlVnJDNkZ2aUVuNEI2cmdUVE9yOTVDZQ?oc=5",
-            "source": "Börse Online",
-            "published": "17.12., 09:00"
+            "title": "Goldpreis über 3.700 Dollar: Erholung vor dem EZB-Zinsentscheid - Investor-Verlag",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV2I1akVpSXVjSmVNMFA4RUwwdkVYb1VjLWg0VmhBd292azdyMmQ5VHByZTR2b1pzSzZoTWVhN3Blb01XemRTRl9KQklpbkVheTd2aHJNMWFlS21rU0lVSnFfckY1OFVOYk9zLVU2VGlEVmhobjJ1WmpBdEJhYXhSRFJfdG1OMk1rOVBMREg1dmhIYkkwdlprdmUwRm1YTkh1T1RmRVVvZzhwNWROVmN2c3BQSXU4LW1aTkxmaWxSUQ?oc=5",
+            "source": "Investor-Verlag",
+            "published": "17.12., 14:20"
           }
         ]
       }
