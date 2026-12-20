@@ -1,8 +1,8 @@
 {
   "is_sample": false,
   "source": "Yahoo Finance Kursdaten + Google News RSS Kontext",
-  "generated_at_utc": "2026-12-19T19:29:41+00:00",
-  "generated_at_vienna": "19.12.2026, 20:29 Uhr",
+  "generated_at_utc": "2026-12-20T09:54:37+00:00",
+  "generated_at_vienna": "20.12.2026, 10:54 Uhr",
   "market_mood_internal": "risk-on",
   "assets": [
     {
@@ -387,23 +387,17 @@
       ],
       "explanation": {
         "direction": "gestiegen",
-        "confidence": "niedrig",
-        "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
+        "confidence": "mittel",
+        "summary": "Plausibler Nachrichtenbezug: Der Kurs ist gestiegen und die gefundenen Schlagzeilen enthalten überwiegend positiv wirkende Formulierungen. Die Quellen passen damit zur Richtung, beweisen aber keine Kausalität.",
         "themes": [
           "China/EM"
         ],
         "bullets": [
           "Der Kurs ist deutlich gestiegen: +2.95 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: China/EM.",
-          "Wichtigste gefundene Headlines: Nasdaq Emerging Markets Real Estate NTR Index [Index] - boerse.de | Leverage Shares 5x Long Nasdaq 100 ETP Securities - Finanzen.net."
+          "Wichtigste gefundene Headlines: Leverage Shares 5x Long Nasdaq 100 ETP Securities - Finanzen.net | IncomeShares Nasdaq 100 Options ETP | XS2875105608 | A4A50Q - extraETF."
         ],
         "headlines": [
-          {
-            "title": "Nasdaq Emerging Markets Real Estate NTR Index [Index] - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmlPVlRtMWJneUZpYzdkdzk0d3hZMUJ0Y0hEREI1eFRZX0VJM0J1c0ZFTU12TDVabXlleDl3VmJpb1Q3TkQ4bjFlY1ltcXlNYTR1cjgtQ0JKQkt6QnpINEgwaWRDallTVUFESVFlUkJOeWhscVp3MzdQZkpJN3p2M05nVldCTlNQTGdwM2VRR2pNM1RqTnIwYXQ2dV9yUEt1LUxV?oc=5",
-            "source": "boerse.de",
-            "published": "19.12., 06:44"
-          },
           {
             "title": "Leverage Shares 5x Long Nasdaq 100 ETP Securities - Finanzen.net",
             "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT0NJZ2tKZUZzWXNWMGc5ZEppZDdQN2ZGUXJ5ejN0SkdaVU5tcXJLZ1NYSnlWWWcxd1ZhU1FRWUEtYnhKSWZoZENoRkNmbE56NmFkYUJNLXpVSHZibmFQbGI1X1Vwb3ZRTjdoeHYyVnhFSVBqVUdaUVBQaElPRlFyYjdMbEROZS12eExkQjhMZ0IzeG9qZFE?oc=5",
@@ -417,10 +411,16 @@
             "published": "11.12., 09:00"
           },
           {
-            "title": "Gesamtverschuldung je Aktie von Virtus Stone Harbor Emerging Markets Income Fund – NASDAQ:XEDFX - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTjZONEpwTGhlY2w0THNWWDJGNF8wWk5UNWlkR0lIR0hnV0tTZUtyeXpzZ3VxMlhKUWVzQTU1cF9nUmZrTWFacks4YkR6NXRNMjdPVXRpM2FNdHgxbGJsVFUyRVZzWXloOHRuRXRfaDBnUHhqbmc2dWdMOWVmeVdOcVNsMHliMlh1SzZKbEo0bXIxaFFGNWc0SmRuTUtSb2pJdFctbg?oc=5",
+            "title": "Nasdaq Emerging Markets Real Estate NTR Index [Index] - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmlPVlRtMWJneUZpYzdkdzk0d3hZMUJ0Y0hEREI1eFRZX0VJM0J1c0ZFTU12TDVabXlleDl3VmJpb1Q3TkQ4bjFlY1ltcXlNYTR1cjgtQ0JKQkt6QnpINEgwaWRDallTVUFESVFlUkJOeWhscVp3MzdQZkpJN3p2M05nVldCTlNQTGdwM2VRR2pNM1RqTnIwYXQ2dV9yUEt1LUxV?oc=5",
+            "source": "boerse.de",
+            "published": "19.12., 06:44"
+          },
+          {
+            "title": "US stocks extend the rally as the S&P 500 climbs another 1.3% - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPak1TQ05pZjluaWlIVm9lOXE5RHZFbmJxRnUtY3F3MUhvcjQ4ckNhUTRIdnpkRDM1dXROS1MxOEQwTTRVRVFBRU5XN29ON2wtemUxR0dNMEluUVNhQWlCY3U1eVVjRlhrOV9LbF91SFpsb3VLemJNSnQtQm5aQUN6R0FudG91Z2o0aUM5aDlrUFlDRjVkbnBQVzNmc1VGRUpzTjFaTnFVRjNPT0NoVWRIVm9wRXdwSWNidHU4?oc=5",
             "source": "TradingView",
-            "published": "18.12., 09:56"
+            "published": "18.12., 19:40"
           }
         ]
       }
@@ -818,14 +818,14 @@
         "bullets": [
           "Der Kurs ist deutlich gestiegen: +3.60 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, China/EM, Geopolitik/Sicherheit.",
-          "Wichtigste gefundene Headlines: PISE ICAV - JOHCM Global Emerging Markets Opportunities Fund US Dollar IP Fonds - Finanzen.net | Geldanlage: Warum Schwellenländeranleihen wieder attraktiv sind - Handelsblatt."
+          "Wichtigste gefundene Headlines: Man Funds plc - Man Global Emerging Markets Local Currency Rates I C Fonds - Finanzen.net | Geldanlage: Warum Schwellenländeranleihen wieder attraktiv sind - Handelsblatt."
         ],
         "headlines": [
           {
-            "title": "PISE ICAV - JOHCM Global Emerging Markets Opportunities Fund US Dollar IP Fonds - Finanzen.net",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUFRPejJSNXF6OVRCZ0ZlUEFpSmxzUEJpVDUxZ2l1akh1cVR1NGp3eWg3SExDV3UyelgtbE9yanhvZ0JZWDBUdFhsNm95YnVmTm0wUUFKS0JUZ3k1eTdJNU83SXhXTWUzYXpWU0Y4Ym9LYUU5Uk1uVm9nZzBjcURZWFoyLXR2VFMyMmcyblNMN2tsZGhIR0hJcWhSblVzYTM4VHJFZk9oODIwdDVuVFBrZmRtZ1lMbUJTbW9zOGlEUnNMT1BoNzB5N3RZdw?oc=5",
+            "title": "Man Funds plc - Man Global Emerging Markets Local Currency Rates I C Fonds - Finanzen.net",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUIwbnJ4eUVHcGJpc2ZTdmZGVmtGaERwRkFuRkhhSWktT2dVZFh2Snp5WHJrVm5NRmNTel9pSDVrY3BDOHhlVVVsc0lVRDlJWXE4UFBSMXp3YjBBYXRrMmZOQ1llMkVZbEF6ekJNbkh5OFpETEJLN2RJREJud3dWaGFhd1JSbTVsd21lVENjbHA3NlM3QnN1SEhqU29vaUZKRnMxYzNVMjRxMkZWcGs4?oc=5",
             "source": "Finanzen.net",
-            "published": "19.12., 01:31"
+            "published": "16.12., 00:00"
           },
           {
             "title": "Geldanlage: Warum Schwellenländeranleihen wieder attraktiv sind - Handelsblatt",
@@ -1230,15 +1230,15 @@
       ],
       "explanation": {
         "direction": "gestiegen",
-        "confidence": "mittel",
-        "summary": "Plausibler Nachrichtenbezug: Der Kurs ist gestiegen und die gefundenen Schlagzeilen enthalten überwiegend positiv wirkende Formulierungen. Die Quellen passen damit zur Richtung, beweisen aber keine Kausalität.",
+        "confidence": "niedrig",
+        "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
-          "Gewinne/Analysten"
+          "KI/Tech"
         ],
         "bullets": [
           "Der Kurs ist deutlich gestiegen: +2.01 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: Gewinne/Analysten.",
-          "Wichtigste gefundene Headlines: Congressman Makes 75+ Stock Trades: Here Are 8 Small-Cap Stocks that Stand Out - TradingView | Handeln Sie den $Nano.RUSSELL.MAR27Index - eToro."
+          "Gefundene Nachrichten-Themen: KI/Tech.",
+          "Wichtigste gefundene Headlines: Congressman Makes 75+ Stock Trades: Here Are 8 Small-Cap Stocks that Stand Out - TradingView | Diese US-Small-Cap-Aktien sind jetzt attraktiv - Morningstar."
         ],
         "headlines": [
           {
@@ -1248,22 +1248,22 @@
             "published": "18.12., 20:00"
           },
           {
-            "title": "Handeln Sie den $Nano.RUSSELL.MAR27Index - eToro",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrUGM0QmJCaGgzNml0YjVWaVk0SDBFUXpabW5QWjFGcGxoclJzellnRmNTYVpEaEZwaGVjTi1nUDRZWmlYWmo1ZDVLd0VLQVpIRjFCUGtISklud3l6ME9SWA?oc=5",
-            "source": "eToro",
-            "published": "17.12., 16:32"
-          },
-          {
             "title": "Diese US-Small-Cap-Aktien sind jetzt attraktiv - Morningstar",
             "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNXF1VURGVVhhSUhQWnc3NDlSUTVfU3BWb2hXd3pPN1Z5VWFGa2p4WV84cFd1WTlVaEFheEZ4eVhUVjBlVnBwdlBHTURVR2ptUGMzME5DeFNfR3lHVUhGTHRMVmIwU2ZXNFJUdlBlYW1XZ2M4aXJMTTlCWnNLbmxZc3FndTVMV1NXdmQ5cm9sdVQ?oc=5",
             "source": "Morningstar",
             "published": "06.07., 09:00"
           },
           {
-            "title": "Small-cap stocks with strong earnings: 13 deliver over 50% returns in CY26 - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZEZlZ0hYcWVkWXNMSkhsWkdaWGE4Wl9oN2l2Nk5vVHpPZzhweUJfUm4tdUxhMWxSSnlhTGU3enhQZVFIcl9STmVHdVZVanFoV05LRTRNSHRGNWQxamVGRThTRi1KWlpHUGd2Tk9tZTdtZW94ek1yaTZySzBPMDgweTBuUlpwX2VxOXVFSnMzLXBrNFBoalc5RDFvQnBYeHVHcnVJNlg1bzZzUWw2cGJqbkdOVUpzd1BwMXFSWW9vN3Z5aDBLN25TaEZTdVd6Y0U?oc=5",
+            "title": "Markets Await Consumer Sentiment Reading - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZV9LTzhWWmFRelhORVBudGwtV3dGNmtxaDR6ZXFMRkRDY1JTOEZNLW00THE5eUx4UWU3a05EUkVNRmpxaDl2eGI3T1VxZjNxYWJ6QjlHTWQ3UkN1aUtCRTRTaGhWSTBUN242STcwbTlGZlRMdExpLXlsV1N1Y2NtUVdFRnFFT3EtVlB0U1IyYWk4eWdoM1JCZXJJcw?oc=5",
             "source": "TradingView",
-            "published": "07.12., 03:48"
+            "published": "18.12., 15:53"
+          },
+          {
+            "title": "Russell 2000: KI allein ist nicht das Problem - LYNX Online Broker",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWFFPdWRGcmdpR2RFSXlkZV9jdWRPRUZpQkh4SGU0MmhrMlVMWWNDR3VWdk1NY3g4emN6M2d1bzFya3Vpd1JISE9WdE9PT1ZFZFoyOFRYRXRZUGI3M0xnTWhKMkZ1NTdOQS1HOFhFXzVRMENEMUI3U2RDZ2s0Z3FEZElBZFBSYUxuc3VWSGtvRkExUFVaci1hUi1R?oc=5",
+            "source": "LYNX Online Broker",
+            "published": "23.11., 09:00"
           }
         ]
       }
@@ -1658,20 +1658,20 @@
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.92 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: KI/Tech.",
-          "Wichtigste gefundene Headlines: Alphabet Aktie: Fitzsimmons hält am Kauf fest - Börse Express | UKSH und Google Cloud: KI-Assistent für Ärzte im Test - kma Online."
+          "Wichtigste gefundene Headlines: Google AI Overviews: Erwachsene können die KI-Zusammenfassungen nicht abschalten - BornCity | Google One & YouTube Premium: Kostenloser Vorteil für Abonnenten – Premium Family jetzt in Google AI Ultra - GoogleWatchBlog."
         ],
         "headlines": [
           {
-            "title": "Alphabet Aktie: Fitzsimmons hält am Kauf fest - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLWtDa1VxQ19PdGp3MnF2QWdBU0dpcEZVOVg5cWp1UHlVTEZBYml3X0lnNVE2QzJuMXdLbEZpR3J5UmhCRmtDWm40ZUFnZ0k3aXVTMnRtMEVBUHN4TGJINE1QTV85dWItZ0w1UkZiMXVCUmNJZkQ0SWRKN3RSMFBKUkdpVkM4VXRhazhLcVpsNmxSZC13TG9ORHRCcnpodw?oc=5",
-            "source": "Börse Express",
-            "published": "19.12., 14:56"
+            "title": "Google AI Overviews: Erwachsene können die KI-Zusammenfassungen nicht abschalten - BornCity",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbmFRa0k0eklMMmtUMVVvUGJ3dmJnWmdITjAyUTFqQllQaTYxQkNaTDYwMzlwbmtaSHhLeEtWeG1aV19ITWtkVWFEUHo5bTE2bHM5b1JNQ1hZZGdKRFZQTzAxOGNJb3Z2WHExendOUWxGY3BHVXd6bzNKV1FuMHVZNC1UXzAtT084dzMySlRHM0FvWjNUMFFyRzRWZVhLV2NSNmdDY1F0TDFKaXM?oc=5",
+            "source": "BornCity",
+            "published": "20.12., 04:05"
           },
           {
-            "title": "UKSH und Google Cloud: KI-Assistent für Ärzte im Test - kma Online",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM0JmOGZDVTUtUUdLR2FFbXByT1dfQk1UdXhZNVJ0cU00dmxuMWVENkhZVTNVb1JYM2I1WFlrekVjdzR2R2s0clBrc3dKQ3AxZV9uMzhOVC11cU10U05HRnB4cHE5eXhGM3pTOTZENU03Y0tmMU1yUWJBRFk0NUE5M0hTd0hERnp6aXNZckZzMTJXbVF2Q3pOMy1hTVMzeEZhaHZhMlJqWU9aeTBUNnRvVUNkcmVNdXFXUHd1Qndn?oc=5",
-            "source": "kma Online",
-            "published": "17.12., 09:53"
+            "title": "Google One & YouTube Premium: Kostenloser Vorteil für Abonnenten – Premium Family jetzt in Google AI Ultra - GoogleWatchBlog",
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN0duSVdFSkdtUVRoeXVoaGpNSi1rcWE5RllVallucW00YUZnbWplZ0VJQlhSTEhKNHFJZFM5YWRMYXBoWkcxaXpVY2lvVzFXREN3RklwNXBaczV5Z0prZTJYOUh1akhDOUxOSjJaTXo4OVlVcHB2NWRXUEhEc0otcHhVQVRxTEZqcDJKN01OTUttUWozWHdkam8wWGJEZENrRHRabUV6T3h1WWc4aDR4SWFuVHRFS0Q3T1JwemEyZHMyMVR1WDktSTg5VncydEp1ZXZLOEotb1FHd9IB3wFBVV95cUxQVlZMWWNYTENGOUJKOEpsbllXRTVpWngwXzFKQTE0MUZPVGs2bjE4bGNBcXZPTGtuaFB5LVpGN0NNVWpHRjJkM08tSlNXenBwaW15UXIyWV9OeEs0bXFqVXJWMksxa1ZZNjRWVjJBT19LcWtPS1BreE…",
+            "source": "GoogleWatchBlog",
+            "published": "20.12., 10:30"
           },
           {
             "title": "UKSH und Google Cloud setzen digitalen Meilenstein: KI-Assistent entlastet Ärztinnen und Ärzte - idw - Informationsdienst Wissenschaft",
@@ -2073,12 +2073,13 @@
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
-          "US-Dollar"
+          "US-Dollar",
+          "China/EM"
         ],
         "bullets": [
           "Der Kurs ist deutlich gefallen: -1.52 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: US-Dollar.",
-          "Wichtigste gefundene Headlines: Gold nach dem Rücksetzer: 2027 wieder bei 5.000 Dollar? - Der Aktionär | Gold: Dollar-Pause stützt den Preis - Börse Express."
+          "Gefundene Nachrichten-Themen: US-Dollar, China/EM.",
+          "Wichtigste gefundene Headlines: Gold nach dem Rücksetzer: 2027 wieder bei 5.000 Dollar? - Der Aktionär | BofA-Umfrage – US-Dollar überlaufen, Gold unterbewertet - IG."
         ],
         "headlines": [
           {
@@ -2088,22 +2089,22 @@
             "published": "16.12., 07:20"
           },
           {
-            "title": "Gold: Dollar-Pause stützt den Preis - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZHJhaUZCWXlVZlZoSC1WdUxwYk9oM2Z6MzFnVXRmU0VueFlGRWpJeGxlSm9mNlgtdFVqWWIwWEc4OVUxX3Q5cDl1em9XMDNnUmVxUVJXdFJIb202eFZCUjRfUTQtNTBiZVlENG9YVnFJMW5KMHAzbWVCanEzbC1hSlJPMmxocTVIM0F3UmlsUmE?oc=5",
+            "title": "BofA-Umfrage – US-Dollar überlaufen, Gold unterbewertet - IG",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQclVNcW5kb3RQLVFKOXRUMHByZlMyZ05BckVnOFctVnhybnNZY1cxMkYxZ3dNWWFYWUlwYTF1a3dvbkJVVW5NNXpCYVRqeFh3WFdIcVNDVkJOb3pJN2hXQkxEdlRlZ2hGT01HdGF0Z05JRzZfbWdyVW5Qa2hoRVpBdVlGNUpNYmF5TTJ0ODJPWFRwZzA1UkE?oc=5",
+            "source": "IG",
+            "published": "15.12., 16:07"
+          },
+          {
+            "title": "Gold: Dollar-Anstieg stoppt kurze Erholung - AktienCheck.de",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0eGlmX3pPNE1neTlMdG1FdjFzdkVzdEdTdXh2eFV5RDRfX0pmUVJKbHlzR2dfcDdFZE9FT0l6QklUNmVob3piQWVtd0pTNWFwZGxRWUt6RXJpSFR0N0hEeXJkRmhpMHhwbS1sYWpzYWtjZzJVaGRXUGt4RFQ?oc=5",
+            "source": "AktienCheck.de",
+            "published": "20.12., 07:58"
+          },
+          {
+            "title": "Gold: Käufer in China und Japan zieren sich - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSkZHY2pabnJ3c3lFLVdEV1Jsd3lxV2poV01TNmFfUEFCU2dEUThYZkxmOWY4OXdpdDdLZGpMR3V5ajB4ZW9NdWI5aVk0bFZmMDZSVnRYTk9iMXJ0YnRwaHpKMm5DbnFRVG9PRWxjb3Q5T28tbGM2djQ5MzB6Q0JLRDg1VjBfbVZCTW01MnRDdGJWYkRWQ21PWGFRUQ?oc=5",
             "source": "Börse Express",
-            "published": "17.12., 14:32"
-          },
-          {
-            "title": "Goldreserven der Zentralbanken: Sanktionen und US-Dollar - CEO Magazyn",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16MXR0T0VjOXRDcVhpX0RCa0hZdWtqa0ZlQ0dvaHo0eUI3dVE0SXZKLU9QcXY4cG1WMkpPWmgxbkUwV3dHVm1uQ3g0SFVIZnN1OHZFVzlQZi1ITVU0djNWUUtQRVpSTU1JaVgzRThhNldScGQtUUE?oc=5",
-            "source": "CEO Magazyn",
-            "published": "19.12., 15:20"
-          },
-          {
-            "title": "Gold: Australische Zentralbank verkauft Hälfte der Reserven wegen Dollarschwäche - Manager Magazin",
-            "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQTjhyNmJYakVIZGY2Rlg3OW5wQ3N2UEJPN2UySGF0YVd4MVkzWjNDdWZVRVV4LUZ2d3V4VlJlTTJkNnZBVHlkaUE4bnFJZGg5REtiNHV2SWV0Q1Z3M1FPQ0hFcEFNaDlDN1RBQzM5VUJjbFJSMldGZEloUjRJZDZ2ZzRxTUU3NzFPRGRieDAyb2xYRl9HbUFkdFV5aXYtYkZDNkpGU1otWGxsb2xOM19US3pNTHRlTlhFcVVBMnZ6a1lpYXZhN25oYVNBSHFiSzUwM0RmQmxTQlJsMnBGdHdrY21GcWxsYmRZUlV6Q08wdTYtZDdCdEtpa0ZXMjJuLXh1?oc=5",
-            "source": "Manager Magazin",
-            "published": "15.12., 16:40"
+            "published": "20.12., 04:08"
           }
         ]
       }
