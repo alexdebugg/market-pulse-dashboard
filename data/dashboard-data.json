@@ -1,8 +1,8 @@
 {
   "is_sample": false,
   "source": "Yahoo Finance Kursdaten + Google News RSS Kontext",
-  "generated_at_utc": "2026-12-20T19:46:24+00:00",
-  "generated_at_vienna": "20.12.2026, 20:46 Uhr",
+  "generated_at_utc": "2026-12-21T11:30:14+00:00",
+  "generated_at_vienna": "21.12.2026, 12:30 Uhr",
   "market_mood_internal": "risk-on",
   "assets": [
     {
@@ -12,22 +12,18 @@
       "currency": "EUR",
       "description": "iShares Core MSCI World UCITS ETF als handelbarer Developed-Markets-Proxy",
       "price_decimals": 2,
-      "last_date": "2026-12-17",
-      "last_close": 127.70500183105469,
-      "previous_close": 124.04499816894531,
-      "change_abs": 3.66,
-      "change_pct": 2.95,
-      "change_5d_pct": 0.6,
-      "change_1m_pct": 0.47,
-      "change_3m_pct": -0.68,
+      "last_date": "2026-12-21",
+      "last_close": 130.5800018310547,
+      "previous_close": 127.70500183105469,
+      "change_abs": 2.88,
+      "change_pct": 2.25,
+      "change_5d_pct": 3.12,
+      "change_1m_pct": 2.99,
+      "change_3m_pct": 0.94,
       "change_1y_pct": null,
-      "ytd_pct": 14.25,
-      "volatility_30d_pct": 23.87,
+      "ytd_pct": 16.82,
+      "volatility_30d_pct": 24.7,
       "sparkline": [
-        {
-          "date": "2026-08-14",
-          "close": 128.86500549316406
-        },
         {
           "date": "2026-08-17",
           "close": 128.6999969482422
@@ -383,6 +379,10 @@
         {
           "date": "2026-12-17",
           "close": 127.70500183105469
+        },
+        {
+          "date": "2026-12-21",
+          "close": 130.5800018310547
         }
       ],
       "explanation": {
@@ -393,9 +393,9 @@
           "China/EM"
         ],
         "bullets": [
-          "Der Kurs ist deutlich gestiegen: +2.95 % gegenüber dem vorherigen Schlusskurs.",
+          "Der Kurs ist deutlich gestiegen: +2.25 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: China/EM.",
-          "Wichtigste gefundene Headlines: Leverage Shares 5x Long Nasdaq 100 ETP Securities | XS2399364152 | A3GWCW - extraETF | MSCI World aktuell | Index | Stand | Kurs | (A3DR38,GB00BJDQQQ59) - Finanzen.net."
+          "Wichtigste gefundene Headlines: Leverage Shares 5x Long Nasdaq 100 ETP Securities | XS2399364152 | A3GWCW - extraETF | Leverage Shares 3x Long Nasdaq 100 ETP Securities - Finanzen.net."
         ],
         "headlines": [
           {
@@ -405,10 +405,10 @@
             "published": "18.12., 09:00"
           },
           {
-            "title": "MSCI World aktuell | Index | Stand | Kurs | (A3DR38,GB00BJDQQQ59) - Finanzen.net",
-            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81b1RKWWVtVTlINjA5b1FUZXhXWHRQazNFMG85UkI3enk0eTF0OEUwMU9OVHA2YmdzeEhGQlNqX3JUQzBYSkVIZ1doSVkwb1VqUHJn?oc=5",
+            "title": "Leverage Shares 3x Long Nasdaq 100 ETP Securities - Finanzen.net",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVVIzbG5GN0JfWnpOSHhXTHNQWndOSkI0N3JzNUFITmVtREE2R3hVVEJnNzRJdVFTeWpaRG1KdFZMQjltT3hOdEQ2LTJZbUJqWVk2NFk0XzVlUFhWdUdBOENDTVk1YXJOd080OFZHSjBMcXhiZV9Bd1BiYkdZdEEyc2toM21LR1AwZF9mc0RvYUI0eWphd1FYbUJpRWFaNkdhX1htaWs3bw?oc=5",
             "source": "Finanzen.net",
-            "published": "18.12., 22:27"
+            "published": "18.12., 16:33"
           },
           {
             "title": "Nasdaq Emerging Markets Real Estate NTR Index [Index] - boerse.de",
@@ -432,22 +432,18 @@
       "currency": "EUR",
       "description": "iShares Core MSCI EM IMI UCITS ETF als Emerging-Markets-Proxy",
       "price_decimals": 2,
-      "last_date": "2026-12-17",
-      "last_close": 44.67900085449219,
-      "previous_close": 43.12799835205078,
-      "change_abs": 1.55,
-      "change_pct": 3.6,
-      "change_5d_pct": 1.78,
-      "change_1m_pct": 3.34,
-      "change_3m_pct": -8.7,
+      "last_date": "2026-12-21",
+      "last_close": 44.944000244140625,
+      "previous_close": 44.67900085449219,
+      "change_abs": 0.26,
+      "change_pct": 0.59,
+      "change_5d_pct": 2.28,
+      "change_1m_pct": 4.33,
+      "change_3m_pct": -8.56,
       "change_1y_pct": null,
-      "ytd_pct": 16.51,
-      "volatility_30d_pct": 41.05,
+      "ytd_pct": 17.2,
+      "volatility_30d_pct": 40.96,
       "sparkline": [
-        {
-          "date": "2026-08-14",
-          "close": 47.18299865722656
-        },
         {
           "date": "2026-08-17",
           "close": 47.987998962402344
@@ -803,6 +799,10 @@
         {
           "date": "2026-12-17",
           "close": 44.67900085449219
+        },
+        {
+          "date": "2026-12-21",
+          "close": 44.944000244140625
         }
       ],
       "explanation": {
@@ -816,7 +816,7 @@
           "Geopolitik/Sicherheit"
         ],
         "bullets": [
-          "Der Kurs ist deutlich gestiegen: +3.60 % gegenüber dem vorherigen Schlusskurs.",
+          "Der Kurs ist spürbar gestiegen: +0.59 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, China/EM, Geopolitik/Sicherheit.",
           "Wichtigste gefundene Headlines: Man Funds plc - Man Global Emerging Markets Local Currency Rates I C Fonds - Finanzen.net | Geldanlage: Warum Schwellenländeranleihen wieder attraktiv sind - Handelsblatt."
         ],
@@ -855,22 +855,18 @@
       "currency": "EUR",
       "description": "iShares MSCI World Small Cap UCITS ETF als Small-Cap-Proxy",
       "price_decimals": 3,
-      "last_date": "2026-12-17",
-      "last_close": 9.140000343322754,
-      "previous_close": 8.960000038146973,
-      "change_abs": 0.18,
-      "change_pct": 2.01,
-      "change_5d_pct": 0.12,
-      "change_1m_pct": 1.26,
-      "change_3m_pct": 1.2,
+      "last_date": "2026-12-21",
+      "last_close": 9.263999938964844,
+      "previous_close": 9.140000343322754,
+      "change_abs": 0.124,
+      "change_pct": 1.36,
+      "change_5d_pct": 1.41,
+      "change_1m_pct": 3.49,
+      "change_3m_pct": 2.05,
       "change_1y_pct": null,
-      "ytd_pct": 17.48,
-      "volatility_30d_pct": 19.84,
+      "ytd_pct": 19.07,
+      "volatility_30d_pct": 20.1,
       "sparkline": [
-        {
-          "date": "2026-08-14",
-          "close": 9.32699966430664
-        },
         {
           "date": "2026-08-17",
           "close": 9.32800006866455
@@ -1226,6 +1222,10 @@
         {
           "date": "2026-12-17",
           "close": 9.140000343322754
+        },
+        {
+          "date": "2026-12-21",
+          "close": 9.263999938964844
         }
       ],
       "explanation": {
@@ -1236,7 +1236,7 @@
           "KI/Tech"
         ],
         "bullets": [
-          "Der Kurs ist deutlich gestiegen: +2.01 % gegenüber dem vorherigen Schlusskurs.",
+          "Der Kurs ist deutlich gestiegen: +1.36 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: KI/Tech.",
           "Wichtigste gefundene Headlines: Congressman Makes 75+ Stock Trades: Here Are 8 Small-Cap Stocks that Stand Out - TradingView | Small Caps: Chancen in der Realwirtschaft - e-fundresearch.com."
         ],
@@ -1653,38 +1653,37 @@
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
-          "KI/Tech",
-          "Geopolitik/Sicherheit"
+          "KI/Tech"
         ],
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.92 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: KI/Tech, Geopolitik/Sicherheit.",
-          "Wichtigste gefundene Headlines: Google AI Overviews: Erwachsene können die KI-Zusammenfassungen nicht abschalten - BornCity | Alphabet Aktie: Helium kommt zum alten Preis! - Börse Express."
+          "Gefundene Nachrichten-Themen: KI/Tech.",
+          "Wichtigste gefundene Headlines: Google spricht ausnahmsweise ehrlich über die Zukunft des WWW und löscht es direkt wieder - The Decoder | Google Cloud und Salesforce präsentieren Geminiforce: Informieren, verkaufen, nachbereiten ohne App-Wechsel - Report Verlag."
         ],
         "headlines": [
           {
-            "title": "Google AI Overviews: Erwachsene können die KI-Zusammenfassungen nicht abschalten - BornCity",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbmFRa0k0eklMMmtUMVVvUGJ3dmJnWmdITjAyUTFqQllQaTYxQkNaTDYwMzlwbmtaSHhLeEtWeG1aV19ITWtkVWFEUHo5bTE2bHM5b1JNQ1hZZGdKRFZQTzAxOGNJb3Z2WHExendOUWxGY3BHVXd6bzNKV1FuMHVZNC1UXzAtT084dzMySlRHM0FvWjNUMFFyRzRWZVhLV2NSNmdDY1F0TDFKaXM?oc=5",
-            "source": "BornCity",
-            "published": "20.12., 04:05"
+            "title": "Google spricht ausnahmsweise ehrlich über die Zukunft des WWW und löscht es direkt wieder - The Decoder",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQTYwalRqQUh1Smp0Y2wzdVZEWk1KTXhOQUZmY2RnRGtYajROd01QTVcyX01UOHpzcjg0b2JOM0FITTNKNUMySU9yTFN5VXJOTWhBLWhHWllCbEduWlJvVFd5LUFYSEQwNDlPTVRyYXQybHdXY1JUckVubzNYeWcyM2xFa2pPZUdlOWlKaUtraGJzRS1ZUWRJMkY0SDJHbTg2U1FBdlk3amI5MEpDWVEtdWQtYjFWZw?oc=5",
+            "source": "The Decoder",
+            "published": "21.12., 11:00"
           },
           {
-            "title": "Alphabet Aktie: Helium kommt zum alten Preis! - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNEVfMXdjaXNoUEhaanJSb25ETVNUVHNsSTV6UkVpd2FyVWpCTFBrMnJZamxRLU1lczNIX3ZvbzgzYUh2N3RvaUVrMHJJdEdoZ0M5dm4xdVZVRWRfaGJDUjVTdzY3dnpRVzlpSHFYLXQxMm5WcUp6SDVORjBycEQ3RmR6VXBmSDdYRVZfdUhOcHRwTV8ta1pmMkN4SQ?oc=5",
-            "source": "Börse Express",
-            "published": "20.12., 16:50"
-          },
-          {
-            "title": "Passkeys, HDR und schnellere Scans: Das bringt Immich 4.0 - PC Games Hardware",
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYm5sVUFjY0ttOGZmenhpa1V3NC1leWRYOXBEcVBKVWZPYkZ2ZjVrS09RUF96VUktWnVwNnZyOUx0emEzYm1wNGlmcTF3TlhPZ3hKV19aR2R6VEpPSVZ4Z0x3ZU9EbnVNMld0enJScHFUdUFmS0xpcmVYZVMySGx4UkNiM2g3b1JiTk9jdWV4bGUzVG0yajFFRlROMFhvNEgwdTUtWGYwdmdQdWFzMkswdEJ1VkhRdzJXS21McHp2ZUpuQ2J2a1RsSFZuYmNtb1dfd0paZg?oc=5",
-            "source": "PC Games Hardware",
-            "published": "20.12., 15:30"
+            "title": "Google Cloud und Salesforce präsentieren Geminiforce: Informieren, verkaufen, nachbereiten ohne App-Wechsel - Report Verlag",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOFIzNURNa0F2ZlNwMVFSWGlidXVrSVNtNmZvYnJBd1U4T1BYdzMxUW5WaWQtcmFXWkFQc201T29Pd3Jmc2VKNUJNSjVCZnlzOFJybzVlRnJ1eUt2MXV1Y1dCV3ZzdHBtZ3hrMGJ4VTdsZlJYZUoxMGVpVi1pM01nZG5qaFhYQWFVTTU4V0NwdDV2Y1VidjI2RU9BVFRIb1o5VGFVQUY2ZEJvaGIwZnJlNHFEWWV3TWFxX0J6eHVweVZ1c0h4LVpMcC1SV2_SAdsBQVVfeXFMT2d4NVhZTWRjUk1WQ3E0OWdXdi1sTHFrRW02eU1WSDZndi1JR3JXMENoaU5LTnB5b0x3dWJUckRKbnR6aHVUdU1aTzEwSHh1X0xKZjFGZ3AwR1ZMaFAzaGRYRmlyUjlTcVNNV0Y4R3ZWVXFpZlRqZTRoZTZFSHJlMlQ1NGJRNE…",
+            "source": "Report Verlag",
+            "published": "10.12., 16:54"
           },
           {
             "title": "UKSH und Google Cloud: KI-Assistent für Ärzte im Test - kma Online",
             "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM0JmOGZDVTUtUUdLR2FFbXByT1dfQk1UdXhZNVJ0cU00dmxuMWVENkhZVTNVb1JYM2I1WFlrekVjdzR2R2s0clBrc3dKQ3AxZV9uMzhOVC11cU10U05HRnB4cHE5eXhGM3pTOTZENU03Y0tmMU1yUWJBRFk0NUE5M0hTd0hERnp6aXNZckZzMTJXbVF2Q3pOMy1hTVMzeEZhaHZhMlJqWU9aeTBUNnRvVUNkcmVNdXFXUHd1Qndn?oc=5",
             "source": "kma Online",
             "published": "17.12., 09:53"
+          },
+          {
+            "title": "UKSH und Google Cloud setzen digitalen Meilenstein: KI-Assistent entlastet Ärztinnen und Ärzte - idw – Informationsdienst Wissenschaft",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN0hDTHRBWTFWdlJoTTZmd1NaUENiaGVUeHBKMVFSMGhQMjYtbGdneXEyMXRodXVGb2dwWmhGZi1fNHpQOWQyV0VsNkozQnF6bDhjTm9pVkRJMXNzUW5nQWtFV096Ym5CejI4NnlaZ1ZQMkhnSWRCMkg4NXJ2WWdVb3Z4RlB5QXB2MThXS3dqaDNqV0ZuaDFwcUNPUi1mOWZLSG16aWQtd1RqSERSQzJPZ0J1aVZ3TXQ3cF94d3BYaHdrejdjcExiX29jMnlWTUlUOFFmVGJadw?oc=5",
+            "source": "idw – Informationsdienst Wissenschaft",
+            "published": "17.12., 12:57"
           }
         ]
       }
@@ -1696,22 +1695,18 @@
       "currency": "USD/oz",
       "description": "Goldpreis, primär über Gold-Future, fallback XAU/USD",
       "price_decimals": 2,
-      "last_date": "2026-12-18",
-      "last_close": 3677.89990234375,
-      "previous_close": 3734.60009765625,
-      "change_abs": -56.7,
-      "change_pct": -1.52,
-      "change_5d_pct": -1.76,
-      "change_1m_pct": -1.71,
-      "change_3m_pct": -16.1,
+      "last_date": "2026-12-21",
+      "last_close": 3662.89990234375,
+      "previous_close": 3677.89990234375,
+      "change_abs": -15.0,
+      "change_pct": -0.41,
+      "change_5d_pct": -0.72,
+      "change_1m_pct": -0.61,
+      "change_3m_pct": -16.3,
       "change_1y_pct": null,
-      "ytd_pct": -15.28,
-      "volatility_30d_pct": 30.63,
+      "ytd_pct": -15.62,
+      "volatility_30d_pct": 30.58,
       "sparkline": [
-        {
-          "date": "2026-08-13",
-          "close": 4420.39990234375
-        },
         {
           "date": "2026-08-14",
           "close": 4437.2998046875
@@ -2067,44 +2062,50 @@
         {
           "date": "2026-12-18",
           "close": 3677.89990234375
+        },
+        {
+          "date": "2026-12-21",
+          "close": 3662.89990234375
         }
       ],
       "explanation": {
         "direction": "gefallen",
-        "confidence": "niedrig",
-        "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
+        "confidence": "mittel",
+        "summary": "Plausibler Nachrichtenbezug: Der Kurs ist gefallen und die gefundenen Schlagzeilen enthalten überwiegend belastend wirkende Formulierungen. Die Quellen passen damit zur Richtung, beweisen aber keine Kausalität.",
         "themes": [
-          "US-Dollar"
+          "Zinsen/Fed",
+          "US-Dollar",
+          "Geopolitik/Sicherheit"
         ],
         "bullets": [
-          "Der Kurs ist deutlich gefallen: -1.52 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: US-Dollar.",
-          "Wichtigste gefundene Headlines: BofA-Umfrage – US-Dollar überlaufen, Gold unterbewertet - IG | Gold: Zweite Minuswoche am Stück - Börse Express."
+          "Der Kurs ist spürbar gefallen: -0.41 % gegenüber dem vorherigen Schlusskurs.",
+          "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, Geopolitik/Sicherheit.",
+          "Wichtigste gefundene Headlines: Gold: Das könnte die Wende einläuten - Der Aktionär | Gold im Risk-off: Warum der sichere Hafen derzeit nicht schützt | News | Aktuell - investrends.ch."
         ],
         "headlines": [
           {
-            "title": "BofA-Umfrage – US-Dollar überlaufen, Gold unterbewertet - IG",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQclVNcW5kb3RQLVFKOXRUMHByZlMyZ05BckVnOFctVnhybnNZY1cxMkYxZ3dNWWFYWUlwYTF1a3dvbkJVVW5NNXpCYVRqeFh3WFdIcVNDVkJOb3pJN2hXQkxEdlRlZ2hGT01HdGF0Z05JRzZfbWdyVW5Qa2hoRVpBdVlGNUpNYmF5TTJ0ODJPWFRwZzA1UkE?oc=5",
-            "source": "IG",
-            "published": "15.12., 16:07"
-          },
-          {
-            "title": "Gold: Zweite Minuswoche am Stück - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV3hlemhPeHBlR2hCaGlNVk9JZUNKNlA0clBYZHUyci1rTkRRNXRsNC0wR0RPR3FmbmNwNGNiNTIxaUFUbk5FZy1NbThUSmJ4dERPYUFJMzBvYlpvMXNad1Q2Vks4REN1OWxRTjVUeC1aNW9wR29vZnNQUjRvSFRBNXMxRGYzaEhUZTJVVg?oc=5",
-            "source": "Börse Express",
-            "published": "20.12., 17:31"
-          },
-          {
-            "title": "Gold nach dem Rücksetzer: 2027 wieder bei 5.000 Dollar? - Der Aktionär",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGdiblQ3d3lGUW8xZWgtX25Zakh1ZEJ3N3ZOMFhyclRCallmMjR1UTBPMWdLS3NLZEJfa2ZDRl9Sc0gwZDVaVGpzVm40MTRGZTRsYlRxeUxtY0p3Y28xQ1FYOTBQQmRheHV6V0lpRDBvRzJEU1JtUV94Z1V6T1VSc1VUNlNTTGJmdWNjd09lUWcyUm91WGJ1QmFteWc5QnFXREY5bC0wN0NOTGZ0ZWlXNGZrZjVNSVcwVVE?oc=5",
+            "title": "Gold: Das könnte die Wende einläuten - Der Aktionär",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOamJ5X0JCWm91TEdfcmVDN05ZS0pEZndQUUpwckNyTm5pY21WdmdoZ1kwbUJ3ekpNSnprZTFqTlc5VTlXakxkSVlCTE54bXBPbzdUZVVkTGRyZ2lfVWJ6amctTldCdmlHanBmRDhWeE93ajh3WW5TZ3M0ZVZsYVI4Y3o1SlRkbEZyTjlWQmlwS05OOUdFbFhsY0dkMmZLcTJrRi1pYg?oc=5",
             "source": "Der Aktionär",
-            "published": "16.12., 07:20"
+            "published": "21.12., 09:35"
           },
           {
-            "title": "Gold: Australische Zentralbank verkauft Hälfte der Reserven wegen Dollarschwäche - Manager Magazin",
-            "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQTjhyNmJYakVIZGY2Rlg3OW5wQ3N2UEJPN2UySGF0YVd4MVkzWjNDdWZVRVV4LUZ2d3V4VlJlTTJkNnZBVHlkaUE4bnFJZGg5REtiNHV2SWV0Q1Z3M1FPQ0hFcEFNaDlDN1RBQzM5VUJjbFJSMldGZEloUjRJZDZ2ZzRxTUU3NzFPRGRieDAyb2xYRl9HbUFkdFV5aXYtYkZDNkpGU1otWGxsb2xOM19US3pNTHRlTlhFcVVBMnZ6a1lpYXZhN25oYVNBSHFiSzUwM0RmQmxTQlJsMnBGdHdrY21GcWxsYmRZUlV6Q08wdTYtZDdCdEtpa0ZXMjJuLXh1?oc=5",
-            "source": "Manager Magazin",
-            "published": "15.12., 16:40"
+            "title": "Gold im Risk-off: Warum der sichere Hafen derzeit nicht schützt | News | Aktuell - investrends.ch",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY1hpNGdFQTgzV0tfZDdKRmhVZDZxLU4wSWcxRXV0a3M2cjU2Rm5RMUE0QXFRWVBaM3NHVFZSTFIzeHRPbEZXYzV2LXdWcVRWWGxWQXlySzVjSnhhcTRaN3o3bzFiV0VBMWN1TktZQUR2dkZLN0lDb0ROMUJUcUhVTXVFWWs3X3hDcXpUcnZLclZsWWljUmxGbWc2NVlfRGdGcFE?oc=5",
+            "source": "investrends.ch",
+            "published": "21.12., 06:00"
+          },
+          {
+            "title": "Vermögensverwalter prognostiziert: Beste Aussichten für Gold 2027 trotz Fed? - Börse Online",
+            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQjBqUXFzM0hMSktUT0ZLOXg3X0hyZGVicVB0aGJEYXhYcFlndUJZeGRpNXNvOEhpX0sxaWF4SnJSYkJEY1RrcW5kT3Rlck0tUE1kOEdpdlpiUGlXZHBBZlMtajc0YjF6cnZQMlJtcGNKNFZ3Y3ZoeGlfYmdlQUtTblZVZ253NFlXa1FQXzJNZGswVzJZQ0tNVHQxVzZSSDhPSl9Mbk4xdTdyR05mQjZob2ZXaDFXTU54VnZFN2pTSW1xMzBlLU50LXd3QmJuZ0IzdzluZE4xVkY?oc=5",
+            "source": "Börse Online",
+            "published": "21.12., 10:00"
+          },
+          {
+            "title": "Gold: Schwächerer Dollar schiebt den Preis an - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZXk4TnowcVg4YkFlZmJETjNuWjZ3dWx5NDhyOElPMzhqVGF6MGhKYkhYTi1KNE9OZVR6dG1ZeWtrVTlLZDgtMDd4Tk5yUVcwQVBQR1YxLThSY25oMXdxaEZMVWdMcVZwc0lIUTRWdC1FRU10bUt1aEIyNHdESWJSUUJIYlJ6R3RDd3JJX2xTQmFkR2JKdEdWZktYbzFQQQ?oc=5",
+            "source": "Börse Express",
+            "published": "21.12., 03:43"
           }
         ]
       }
