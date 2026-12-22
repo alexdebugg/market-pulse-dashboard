@@ -1,8 +1,8 @@
 {
   "is_sample": false,
   "source": "Yahoo Finance Kursdaten + Google News RSS Kontext",
-  "generated_at_utc": "2026-12-21T22:50:08+00:00",
-  "generated_at_vienna": "21.12.2026, 23:50 Uhr",
+  "generated_at_utc": "2026-12-22T10:58:51+00:00",
+  "generated_at_vienna": "22.12.2026, 11:58 Uhr",
   "market_mood_internal": "neutral",
   "assets": [
     {
@@ -12,17 +12,17 @@
       "currency": "EUR",
       "description": "iShares Core MSCI World UCITS ETF als handelbarer Developed-Markets-Proxy",
       "price_decimals": 2,
-      "last_date": "2026-12-21",
-      "last_close": 130.60499572753906,
+      "last_date": "2026-12-22",
+      "last_close": 130.65499877929688,
       "previous_close": 127.70500183105469,
-      "change_abs": 2.9,
-      "change_pct": 2.27,
-      "change_5d_pct": 3.13,
-      "change_1m_pct": 3.01,
-      "change_3m_pct": 0.96,
+      "change_abs": 2.95,
+      "change_pct": 2.31,
+      "change_5d_pct": 3.17,
+      "change_1m_pct": 3.05,
+      "change_3m_pct": 1.0,
       "change_1y_pct": null,
-      "ytd_pct": 16.85,
-      "volatility_30d_pct": 24.72,
+      "ytd_pct": 16.89,
+      "volatility_30d_pct": 24.75,
       "sparkline": [
         {
           "date": "2026-08-17",
@@ -381,8 +381,8 @@
           "close": 127.70500183105469
         },
         {
-          "date": "2026-12-21",
-          "close": 130.60499572753906
+          "date": "2026-12-22",
+          "close": 130.65499877929688
         }
       ],
       "explanation": {
@@ -393,11 +393,17 @@
           "China/EM"
         ],
         "bullets": [
-          "Der Kurs ist deutlich gestiegen: +2.27 % gegenüber dem vorherigen Schlusskurs.",
+          "Der Kurs ist deutlich gestiegen: +2.31 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: China/EM.",
-          "Wichtigste gefundene Headlines: Leverage Shares 5x Long Nasdaq 100 ETP Securities | XS2399364152 | A3GWCW - extraETF | Curis Aktie: Nasdaq-Aus ab Dienstag - Börse Express."
+          "Wichtigste gefundene Headlines: Nasdaq Emerging Markets Real Estate Large Mid Cap Index [Index] - boerse.de | Leverage Shares 5x Long Nasdaq 100 ETP Securities | XS2399364152 | A3GWCW - extraETF."
         ],
         "headlines": [
+          {
+            "title": "Nasdaq Emerging Markets Real Estate Large Mid Cap Index [Index] - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ0FSSTJLVkxyWTBwa29BYmI0NEk2UFhKV3N6bGY4N05TaE1yTFJ5RE5xWG4tYnBwRzBBV3FvUUxPTzdwYkFfeEVYT05zVC1OWUNsX2hqS1FvSWJaRHgyeS1CcUt0TUtmOUR2X0FqQS1BbG9pUzJRMmZQZEowaXAyc3NfM2xSdHdINEhhUUhMMTBhNHFWcG9JNzJodmd2SFVFcUZ5NVpqMGVyUzdyUF9tMQ?oc=5",
+            "source": "boerse.de",
+            "published": "22.12., 07:51"
+          },
           {
             "title": "Leverage Shares 5x Long Nasdaq 100 ETP Securities | XS2399364152 | A3GWCW - extraETF",
             "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TSDQ1OFFTODRpTGl3eEFfY3YwcmF4aXZWZVFaV3hHMzZtbGtObVoxcFNQaXdqTEZ6ZjBsWERiWE9fcnpHYUhFV05rQW1oVmd4MGoySWh3bDFaTlBY?oc=5",
@@ -405,22 +411,16 @@
             "published": "18.12., 09:00"
           },
           {
-            "title": "Curis Aktie: Nasdaq-Aus ab Dienstag - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY19MdEI0ZEJHMjE3alBnSkRWTzM0TjYtbDVRTWdyellHTEZMTG4xSGJucnFiRDZjV3k1RU5KZElFV3ktSmdqQnFIR3gyZnlpTnZnVkwwTnFXTk1La0dhcWRCTmdzR0JzbUZHUm9QZjEwU1E1UEdRYy1EWXozem9QQXl1TFB3bDJ2bXV1Q2xoYw?oc=5",
-            "source": "Börse Express",
-            "published": "21.12., 18:52"
+            "title": "EBIT von PayPay Corporation - American Depository Shares – NASDAQ:PAYP - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdWRaVUVlX1FtSF9lYU9IUngwUjhRcFVSVGlJNWdQWC1kTU94NVBCQ3NucDhUbjQydEc0OG8ycGFqTTRPZzB4dHZ6SGN0bjkxUV93VnBuVm5CamVmS1RwYklDUlFNS2F5WU5IWjRCSWl0SGlxZS1vMU5hcnl4OTdPRDdlelRrQWM?oc=5",
+            "source": "TradingView",
+            "published": "22.12., 01:37"
           },
           {
-            "title": "Leverage Shares 5x Long Nasdaq 100 ETP Securities - Finanzen.net",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT0NJZ2tKZUZzWXNWMGc5ZEppZDdQN2ZGUXJ5ejN0SkdaVU5tcXJLZ1NYSnlWWWcxd1ZhU1FRWUEtYnhKSWZoZENoRkNmbE56NmFkYUJNLXpVSHZibmFQbGI1X1Vwb3ZRTjdoeHYyVnhFSVBqVUdaUVBQaElPRlFyYjdMbEROZS12eExkQjhMZ0IzeG9qZFE?oc=5",
+            "title": "Leverage Shares 3x Long Nasdaq 100 ETP Securities - Finanzen.net",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVVIzbG5GN0JfWnpOSHhXTHNQWndOSkI0N3JzNUFITmVtREE2R3hVVEJnNzRJdVFTeWpaRG1KdFZMQjltT3hOdEQ2LTJZbUJqWVk2NFk0XzVlUFhWdUdBOENDTVk1YXJOd080OFZHSjBMcXhiZV9Bd1BiYkdZdEEyc2toM21LR1AwZF9mc0RvYUI0eWphd1FYbUJpRWFaNkdhX1htaWs3bw?oc=5",
             "source": "Finanzen.net",
-            "published": "16.12., 00:00"
-          },
-          {
-            "title": "Nasdaq Emerging Markets Real Estate NTR Index [Index] - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmlPVlRtMWJneUZpYzdkdzk0d3hZMUJ0Y0hEREI1eFRZX0VJM0J1c0ZFTU12TDVabXlleDl3VmJpb1Q3TkQ4bjFlY1ltcXlNYTR1cjgtQ0JKQkt6QnpINEgwaWRDallTVUFESVFlUkJOeWhscVp3MzdQZkpJN3p2M05nVldCTlNQTGdwM2VRR2pNM1RqTnIwYXQ2dV9yUEt1LUxV?oc=5",
-            "source": "boerse.de",
-            "published": "19.12., 06:44"
+            "published": "18.12., 16:33"
           }
         ]
       }
@@ -432,17 +432,17 @@
       "currency": "EUR",
       "description": "iShares Core MSCI EM IMI UCITS ETF als Emerging-Markets-Proxy",
       "price_decimals": 2,
-      "last_date": "2026-12-21",
-      "last_close": 44.66600036621094,
+      "last_date": "2026-12-22",
+      "last_close": 44.08100128173828,
       "previous_close": 44.67900085449219,
-      "change_abs": -0.01,
-      "change_pct": -0.03,
-      "change_5d_pct": 1.65,
-      "change_1m_pct": 3.68,
-      "change_3m_pct": -9.13,
+      "change_abs": -0.6,
+      "change_pct": -1.34,
+      "change_5d_pct": 0.31,
+      "change_1m_pct": 2.32,
+      "change_3m_pct": -10.32,
       "change_1y_pct": null,
-      "ytd_pct": 16.48,
-      "volatility_30d_pct": 40.94,
+      "ytd_pct": 14.95,
+      "volatility_30d_pct": 41.15,
       "sparkline": [
         {
           "date": "2026-08-17",
@@ -801,14 +801,14 @@
           "close": 44.67900085449219
         },
         {
-          "date": "2026-12-21",
-          "close": 44.66600036621094
+          "date": "2026-12-22",
+          "close": 44.08100128173828
         }
       ],
       "explanation": {
-        "direction": "kaum verändert",
+        "direction": "gefallen",
         "confidence": "niedrig",
-        "summary": "Kaum Kursbewegung: Obwohl aktuelle Schlagzeilen gefunden wurden, ist die Tagesbewegung zu klein für eine sinnvolle Ursache-Wirkung-Aussage.",
+        "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
           "Zinsen/Fed",
           "US-Dollar",
@@ -816,7 +816,7 @@
           "Geopolitik/Sicherheit"
         ],
         "bullets": [
-          "Der Kurs liegt nahezu unverändert gegenüber dem letzten Schlusskurs.",
+          "Der Kurs ist deutlich gefallen: -1.34 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, China/EM, Geopolitik/Sicherheit.",
           "Wichtigste gefundene Headlines: Man Funds plc - Man Global Emerging Markets Local Currency Rates I C Fonds - Finanzen.net | Geldanlage: Warum Schwellenländeranleihen wieder attraktiv sind - Handelsblatt."
         ],
@@ -837,7 +837,7 @@
             "title": "PISE ICAV - JOHCM Global Emerging Markets Opportunities Fund US Dollar IP Fonds - Finanzen.net",
             "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUFRPejJSNXF6OVRCZ0ZlUEFpSmxzUEJpVDUxZ2l1akh1cVR1NGp3eWg3SExDV3UyelgtbE9yanhvZ0JZWDBUdFhsNm95YnVmTm0wUUFKS0JUZ3k1eTdJNU83SXhXTWUzYXpWU0Y4Ym9LYUU5Uk1uVm9nZzBjcURZWFoyLXR2VFMyMmcyblNMN2tsZGhIR0hJcWhSblVzYTM4VHJFZk9oODIwdDVuVFBrZmRtZ1lMbUJTbW9zOGlEUnNMT1BoNzB5N3RZdw?oc=5",
             "source": "Finanzen.net",
-            "published": "19.12., 01:31"
+            "published": "21.12., 12:23"
           },
           {
             "title": "EM-Anleihen: Diese rohstoffreichen Schwellenländer profitieren - das investment",
@@ -855,17 +855,17 @@
       "currency": "EUR",
       "description": "iShares MSCI World Small Cap UCITS ETF als Small-Cap-Proxy",
       "price_decimals": 3,
-      "last_date": "2026-12-21",
-      "last_close": 9.258999824523926,
+      "last_date": "2026-12-22",
+      "last_close": 9.272000312805176,
       "previous_close": 9.140000343322754,
-      "change_abs": 0.119,
-      "change_pct": 1.3,
-      "change_5d_pct": 1.36,
-      "change_1m_pct": 3.43,
-      "change_3m_pct": 1.99,
+      "change_abs": 0.132,
+      "change_pct": 1.44,
+      "change_5d_pct": 1.5,
+      "change_1m_pct": 3.57,
+      "change_3m_pct": 2.14,
       "change_1y_pct": null,
-      "ytd_pct": 19.01,
-      "volatility_30d_pct": 20.07,
+      "ytd_pct": 19.18,
+      "volatility_30d_pct": 20.15,
       "sparkline": [
         {
           "date": "2026-08-17",
@@ -1224,8 +1224,8 @@
           "close": 9.140000343322754
         },
         {
-          "date": "2026-12-21",
-          "close": 9.258999824523926
+          "date": "2026-12-22",
+          "close": 9.272000312805176
         }
       ],
       "explanation": {
@@ -1236,7 +1236,7 @@
           "KI/Tech"
         ],
         "bullets": [
-          "Der Kurs ist deutlich gestiegen: +1.30 % gegenüber dem vorherigen Schlusskurs.",
+          "Der Kurs ist deutlich gestiegen: +1.44 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: KI/Tech.",
           "Wichtigste gefundene Headlines: Congressman Makes 75+ Stock Trades: Here Are 8 Small-Cap Stocks that Stand Out - TradingView | Small Caps: Chancen in der Realwirtschaft - e-fundresearch.com."
         ],
@@ -1650,36 +1650,35 @@
       ],
       "explanation": {
         "direction": "gestiegen",
-        "confidence": "mittel",
-        "summary": "Plausibler Nachrichtenbezug: Der Kurs ist gestiegen und die gefundenen Schlagzeilen enthalten überwiegend positiv wirkende Formulierungen. Die Quellen passen damit zur Richtung, beweisen aber keine Kausalität.",
+        "confidence": "niedrig",
+        "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
           "KI/Tech",
-          "Geopolitik/Sicherheit",
-          "Gewinne/Analysten"
+          "Regulierung"
         ],
         "bullets": [
           "Der Kurs ist deutlich gestiegen: +2.72 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: KI/Tech, Geopolitik/Sicherheit, Gewinne/Analysten.",
-          "Wichtigste gefundene Headlines: Alphabet-Aktie: Wie Gemini Helium den Cloud-Erfolg antreibt - Investor-Verlag | Alphabet-Aktie an der NASDAQ fester: Erholung nach dem Oktober-Einbruch und was Analysten erwarten - Finanzen.net."
+          "Gefundene Nachrichten-Themen: KI/Tech, Regulierung.",
+          "Wichtigste gefundene Headlines: Revolgy, a Leading Google Cloud Partner, Is Acquired by Sela Cloud - Onvista | (3⁺) ALPHABET - Googles Geldmaschine \"Suche\" wächst stark, aber die Monetarisierung muss neu gedacht werden - stock3."
         ],
         "headlines": [
+          {
+            "title": "Revolgy, a Leading Google Cloud Partner, Is Acquired by Sela Cloud - Onvista",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVy1tUnVUbEplTmI2MVRxQm1HRTF1cGhPR0tzTDlabGFhMl93bldEbmhtSTRHeFBfMUg4V0tVY1Uxd2gzWlFQcnJ0S2Y5ZURvNFlxQ2J0TTR1eGRyQjlIT0N3V0FlOWNkaWVreWhaalBTV3Q3Z2tNZ2JDa2l6SUtLaXFWODBTM3RvMVJURVZMQ1hKbUhPaUVXSkkwVG5qTkZ3d0JIN2ljdzJRS0lWMmFtV1hDVjNuWms?oc=5",
+            "source": "Onvista",
+            "published": "22.12., 10:54"
+          },
+          {
+            "title": "(3⁺) ALPHABET - Googles Geldmaschine \"Suche\" wächst stark, aber die Monetarisierung muss neu gedacht werden - stock3",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNFJOS3lTemlGSTByVExaQWFwV2I2V01vcXNTc19BQkRFakhhZktkcGxzbGRLbkUwSFRBSGdkVV9DZXNqMW92TnJlU2g1LUxDckozQmtBcGJBR2tISUY2ejNmOVZSN2lQSVRpbENYaWNpcmhqbkpYRUktTlp2VGE4NEtUclZqeEoxRk5NTDJaSE5mc0tLZkZEckNGVUZ5Tm54eWo1VHdNbFNISGNzeUMtNzJmX244NkE5RFM0MkgxZHJsTVRVdTNoQ3hSSQ?oc=5",
+            "source": "stock3",
+            "published": "22.12., 09:10"
+          },
           {
             "title": "Alphabet-Aktie: Wie Gemini Helium den Cloud-Erfolg antreibt - Investor-Verlag",
             "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUDAwdjloc1R4b3ZSczJ1NWFVNmN4SFRCSEpZLWNJaFh6NEhOTE1hUkdLZ1ZkWmlWZnFtWHpYcTRTV3pOZUxXTHlSb3E1WTd6cWFPZG42MnVZZzNKdVpWNV9yQ0Nwc3I1aWlBSEd5WHZqWjA2VFZiQjVBNXQxTVQzQXpPRi1tU3FFRXdfbVgtUHZZSVJrU3VKMWVoQ1E2MXhWVW5oMnByZjluNHAxOGxWRjE2Q3ZrRzBPakVZZzJTNHl5WWloS1cwbkZCbmxtZw?oc=5",
             "source": "Investor-Verlag",
             "published": "21.12., 19:54"
-          },
-          {
-            "title": "Alphabet-Aktie an der NASDAQ fester: Erholung nach dem Oktober-Einbruch und was Analysten erwarten - Finanzen.net",
-            "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSlNLLUZra0lFYndCcE5Pb1gxNE4xc3VEWEdkZGp4YWYwUnNoeWNOZGJ3cGhLeTdnNnB5eUpSVGZEMGlESU1hV0c3VTN6dWwwMkJIZE4xcDJ6UVVFNk5MdzJBMGxnaGJISGwxQk5sSG9yNmFOQ2VQWlJsUnVsVjdQa3EyQm1tYUtiU005RTNZNzgwTVowRUN3N1pVcG9scVZYWFVSNHV5NXBZNTE5bHd4NGt0N0twVTFFekVVMmpQV1o2MnhzVWx5WGVCMTBxbndFSXJtUF9jUFJ6ckVhYlpfaFBjRWNDMVF4bWc?oc=5",
-            "source": "Finanzen.net",
-            "published": "21.12., 22:02"
-          },
-          {
-            "title": "Dank Alphabet-News: Mag7 geben Gas - Der Aktionär",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZElZNVFHQUduaG11VGNnQk0yXzQtOU9hdnRhV1NHYlFqOTZsUVBWSHU3QkFZYWxoZjVtRXFvUWdYbzg3SnhKYXMzX2NzaFRZWWxMWXVYTHZRY2lMNUg1YVk0MkhQdWVHOHh3SmtITEZvcXhQVFprTElScUoweFpsU1RFcTlMMng5R2MwdmdhYlg4RDh4?oc=5",
-            "source": "Der Aktionär",
-            "published": "21.12., 17:17"
           },
           {
             "title": "Google Cloud und Salesforce präsentieren Geminiforce: Informieren, verkaufen, nachbereiten ohne App-Wechsel - Report Verlag",
@@ -1697,22 +1696,18 @@
       "currency": "USD/oz",
       "description": "Goldpreis, primär über Gold-Future, fallback XAU/USD",
       "price_decimals": 2,
-      "last_date": "2026-12-21",
-      "last_close": 3634.60009765625,
-      "previous_close": 3677.89990234375,
-      "change_abs": -43.3,
-      "change_pct": -1.18,
-      "change_5d_pct": -1.49,
-      "change_1m_pct": -1.38,
-      "change_3m_pct": -16.95,
+      "last_date": "2026-12-22",
+      "last_close": 3604.39990234375,
+      "previous_close": 3635.89990234375,
+      "change_abs": -31.5,
+      "change_pct": -0.87,
+      "change_5d_pct": -3.58,
+      "change_1m_pct": 2.53,
+      "change_3m_pct": -16.53,
       "change_1y_pct": null,
-      "ytd_pct": -16.27,
-      "volatility_30d_pct": 30.68,
+      "ytd_pct": -16.97,
+      "volatility_30d_pct": 30.43,
       "sparkline": [
-        {
-          "date": "2026-08-14",
-          "close": 4437.2998046875
-        },
         {
           "date": "2026-08-17",
           "close": 4473.7001953125
@@ -2067,46 +2062,49 @@
         },
         {
           "date": "2026-12-21",
-          "close": 3634.60009765625
+          "close": 3635.89990234375
+        },
+        {
+          "date": "2026-12-22",
+          "close": 3604.39990234375
         }
       ],
       "explanation": {
         "direction": "gefallen",
-        "confidence": "mittel",
-        "summary": "Plausibler Nachrichtenbezug: Der Kurs ist gefallen und die gefundenen Schlagzeilen enthalten überwiegend belastend wirkende Formulierungen. Die Quellen passen damit zur Richtung, beweisen aber keine Kausalität.",
+        "confidence": "niedrig",
+        "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
-          "Zinsen/Fed",
-          "Geopolitik/Sicherheit"
+          "Inflation"
         ],
         "bullets": [
-          "Der Kurs ist deutlich gefallen: -1.18 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: Zinsen/Fed, Geopolitik/Sicherheit.",
-          "Wichtigste gefundene Headlines: Gold: Das könnte die Wende einläuten - Der Aktionär | Gold im Risk-off: Warum der sichere Hafen derzeit nicht schützt | News | Aktuell - investrends.ch."
+          "Der Kurs ist spürbar gefallen: -0.87 % gegenüber dem vorherigen Schlusskurs.",
+          "Gefundene Nachrichten-Themen: Inflation.",
+          "Wichtigste gefundene Headlines: Gold: Goldpreis schwankt stark – Was den Kurs 2027 bewegen wird - WirtschaftsWoche | Gold auf fast Dreiwochentief: Verschärft US-Inflation den Ausverkauf? - Invezz."
         ],
         "headlines": [
           {
-            "title": "Gold: Das könnte die Wende einläuten - Der Aktionär",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOamJ5X0JCWm91TEdfcmVDN05ZS0pEZndQUUpwckNyTm5pY21WdmdoZ1kwbUJ3ekpNSnprZTFqTlc5VTlXakxkSVlCTE54bXBPbzdUZVVkTGRyZ2lfVWJ6amctTldCdmlHanBmRDhWeE93ajh3WW5TZ3M0ZVZsYVI4Y3o1SlRkbEZyTjlWQmlwS05OOUdFbFhsY0dkMmZLcTJrRi1pYg?oc=5",
-            "source": "Der Aktionär",
-            "published": "21.12., 09:35"
+            "title": "Gold: Goldpreis schwankt stark – Was den Kurs 2027 bewegen wird - WirtschaftsWoche",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYUpoSnJQYndUdDkwYllsNEhUZ19xTU53bjFoc3dOeGwtVkJ5eEJzaUhBc3lBTWltYVdUZUpVOUVIN2xGSlE2U2sySHFsQ3ZkeFVKUnJxdUN4NjZaZU5pM3NxOEtnZFdud3hfZ2NCRlRCSnJaZ1dRNnl5QXZoclJCSmlpX1h2SDZ6ZTZDQmd4QllBVXp1Sy1MMUdMWTlVOEFtSUJVaGYtVlMwMTZxcVYzS2NKYUFBYll0UGs2Z2NmczZ2X0M2aG1ZNlJISVNzcE5iVnhN?oc=5",
+            "source": "WirtschaftsWoche",
+            "published": "22.12., 07:17"
           },
           {
-            "title": "Gold im Risk-off: Warum der sichere Hafen derzeit nicht schützt | News | Aktuell - investrends.ch",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY1hpNGdFQTgzV0tfZDdKRmhVZDZxLU4wSWcxRXV0a3M2cjU2Rm5RMUE0QXFRWVBaM3NHVFZSTFIzeHRPbEZXYzV2LXdWcVRWWGxWQXlySzVjSnhhcTRaN3o3bzFiV0VBMWN1TktZQUR2dkZLN0lDb0ROMUJUcUhVTXVFWWs3X3hDcXpUcnZLclZsWWljUmxGbWc2NVlfRGdGcFE?oc=5",
-            "source": "investrends.ch",
-            "published": "21.12., 06:00"
+            "title": "Gold auf fast Dreiwochentief: Verschärft US-Inflation den Ausverkauf? - Invezz",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1NdVptOWxMcmhIZE1lOFVYUXl2dG1pc2ppeEFJXzNKU0ZESnRORE5jaHF2eW5Pczg3QVAydWJKcUlXa0hQQV9rLW5ld3Etd0VlQkg4Ump3ellvSjVDc0FNYnplNXEwcWlPdkVBLWxWT1pBV3liVWFWVTFXa0Qyc0xUY2x0VkU0QTc2aEVLbUlocEFvWmp4UTNjd1h5by1BOExiN2I3YkRXdw?oc=5",
+            "source": "Invezz",
+            "published": "22.12., 11:08"
+          },
+          {
+            "title": "Gold: Händler wetten auf den frühen Zinsschritt - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRkI1blFUREZJT3h2Z0pWWGdOVGs3d0lWM1FvQzBrWE5OTl9wY1pfVnNHR1luUEZhaFpKRDFTLVp6UWlQRkRZcC1vX0hTSm5ESlhkbjd5dS1YZUQwV05GSWNBQzVyUUxtbkswNmZBT25FQ2dKZjJCRm9tTEZxcXo5QjZYYm8wSU9GclY3cmlxakUwX0g0bHZnYUJTVjJySzNPd1E?oc=5",
+            "source": "Börse Express",
+            "published": "22.12., 10:14"
           },
           {
             "title": "Comeback ohne Rekord? Was Banken dem Goldpreis 2027 wirklich zutrauen - Finanzen.net",
             "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPY09lcnQwYUFoRmk3STAwbGFWWG1pYmF3LXVDNnpJZi1vOElzZXk3azJMdURPR3hBeGdSd29neENOa2YzU3p4cDVjdURzTktzT3pad3c1eWU3ZmlnSUl0OEtYZkJiaUhveGtzMndFUHViejlkM0o3SXlINWNYRWhUcmxrMk1iakhUdHVrUW03cFdVZDR0clBla05kVklwU29RaktXbi05UlhDMTdWbnprSG9xREl2cmR2UzdmVjFqNkl1VkZRcWtiT1RzWk40SUIwTllDd2NVVzJGWmx2SXI5V0V2YkZERkF1ZTlQTjJsQ000THFOR2FvQXYzU0NGMzRYMTJYNHJ3?oc=5",
             "source": "Finanzen.net",
-            "published": "21.12., 17:42"
-          },
-          {
-            "title": "Vermögensverwalter prognostiziert: Beste Aussichten für Gold 2027 trotz Fed? - Börse Online",
-            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQjBqUXFzM0hMSktUT0ZLOXg3X0hyZGVicVB0aGJEYXhYcFlndUJZeGRpNXNvOEhpX0sxaWF4SnJSYkJEY1RrcW5kT3Rlck0tUE1kOEdpdlpiUGlXZHBBZlMtajc0YjF6cnZQMlJtcGNKNFZ3Y3ZoeGlfYmdlQUtTblZVZ253NFlXa1FQXzJNZGswVzJZQ0tNVHQxVzZSSDhPSl9Mbk4xdTdyR05mQjZob2ZXaDFXTU54VnZFN2pTSW1xMzBlLU50LXd3QmJuZ0IzdzluZE4xVkY?oc=5",
-            "source": "Börse Online",
-            "published": "21.12., 10:00"
+            "published": "21.12., 23:55"
           }
         ]
       }
