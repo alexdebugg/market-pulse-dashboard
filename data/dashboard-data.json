@@ -1,8 +1,8 @@
 {
   "is_sample": false,
   "source": "Yahoo Finance Kursdaten + Google News RSS Kontext",
-  "generated_at_utc": "2026-12-24T11:09:53+00:00",
-  "generated_at_vienna": "24.12.2026, 12:09 Uhr",
+  "generated_at_utc": "2026-12-24T21:00:08+00:00",
+  "generated_at_vienna": "24.12.2026, 22:00 Uhr",
   "market_mood_internal": "risk-on",
   "assets": [
     {
@@ -818,12 +818,12 @@
         "bullets": [
           "Der Kurs ist leicht gestiegen: +0.33 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, China/EM, Geopolitik/Sicherheit.",
-          "Wichtigste gefundene Headlines: Man Funds plc - Man Global Emerging Markets Local Currency Rates I C Fonds - Finanzen.net | Emerging markets disappointed investors in 2026. Could these countries outperform in 2027? - TradingView."
+          "Wichtigste gefundene Headlines: BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A1421D | LU1305479401 - Finanzen.net | Emerging markets disappointed investors in 2026. Could these countries outperform in 2027? - TradingView."
         ],
         "headlines": [
           {
-            "title": "Man Funds plc - Man Global Emerging Markets Local Currency Rates I C Fonds - Finanzen.net",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUIwbnJ4eUVHcGJpc2ZTdmZGVmtGaERwRkFuRkhhSWktT2dVZFh2Snp5WHJrVm5NRmNTel9pSDVrY3BDOHhlVVVsc0lVRDlJWXE4UFBSMXp3YjBBYXRrMmZOQ1llMkVZbEF6ekJNbkh5OFpETEJLN2RJREJud3dWaGFhd1JSbTVsd21lVENjbHA3NlM3QnN1SEhqU29vaUZKRnMxYzNVMjRxMkZWcGs4?oc=5",
+            "title": "BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A1421D | LU1305479401 - Finanzen.net",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMEdhTFJmS2ZyYkxCd2hVa1VfVjFsRWNvTkJLdWhaOEZHWlFJWlg3cjQyNTdlNEpVdTVaMk5ReTF2N0RvZVRkM19tZzRJOThYR1FKcTJYOUVPNm9fc19XNHg3VklmS2lKLXMxSHNZTWZxVTA1XzJvMlhpeTlTM0ViSW95RQ?oc=5",
             "source": "Finanzen.net",
             "published": "18.12., 00:00"
           },
@@ -840,8 +840,8 @@
             "published": "06.12., 09:00"
           },
           {
-            "title": "BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A1421D | LU1305479401 - Finanzen.net",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMEdhTFJmS2ZyYkxCd2hVa1VfVjFsRWNvTkJLdWhaOEZHWlFJWlg3cjQyNTdlNEpVdTVaMk5ReTF2N0RvZVRkM19tZzRJOThYR1FKcTJYOUVPNm9fc19XNHg3VklmS2lKLXMxSHNZTWZxVTA1XzJvMlhpeTlTM0ViSW95RQ?oc=5",
+            "title": "Man Funds plc - Man Global Emerging Markets Local Currency Rates I C Fonds - Finanzen.net",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUIwbnJ4eUVHcGJpc2ZTdmZGVmtGaERwRkFuRkhhSWktT2dVZFh2Snp5WHJrVm5NRmNTel9pSDVrY3BDOHhlVVVsc0lVRDlJWXE4UFBSMXp3YjBBYXRrMmZOQ1llMkVZbEF6ekJNbkh5OFpETEJLN2RJREJud3dWaGFhd1JSbTVsd21lVENjbHA3NlM3QnN1SEhqU29vaUZKRnMxYzNVMjRxMkZWcGs4?oc=5",
             "source": "Finanzen.net",
             "published": "18.12., 00:00"
           }
@@ -1276,22 +1276,18 @@
       "currency": "USD",
       "description": "Alphabet Inc. Class A",
       "price_decimals": 2,
-      "last_date": "2026-12-23",
-      "last_close": 289.4200134277344,
-      "previous_close": 289.9200134277344,
-      "change_abs": -0.5,
-      "change_pct": -0.17,
-      "change_5d_pct": 8.8,
-      "change_1m_pct": 2.59,
-      "change_3m_pct": -15.46,
+      "last_date": "2026-12-24",
+      "last_close": 292.9100036621094,
+      "previous_close": 289.4200134277344,
+      "change_abs": 3.49,
+      "change_pct": 1.21,
+      "change_5d_pct": 4.64,
+      "change_1m_pct": 4.97,
+      "change_3m_pct": -14.83,
       "change_1y_pct": null,
-      "ytd_pct": -7.53,
-      "volatility_30d_pct": 43.73,
+      "ytd_pct": -6.42,
+      "volatility_30d_pct": 43.44,
       "sparkline": [
-        {
-          "date": "2026-08-18",
-          "close": 344.20001220703125
-        },
         {
           "date": "2026-08-19",
           "close": 344.7200012207031
@@ -1647,38 +1643,42 @@
         {
           "date": "2026-12-23",
           "close": 289.4200134277344
+        },
+        {
+          "date": "2026-12-24",
+          "close": 292.9100036621094
         }
       ],
       "explanation": {
-        "direction": "gefallen",
+        "direction": "gestiegen",
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
           "KI/Tech"
         ],
         "bullets": [
-          "Der Kurs ist leicht gefallen: -0.17 % gegenüber dem vorherigen Schlusskurs.",
+          "Der Kurs ist deutlich gestiegen: +1.21 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: KI/Tech.",
-          "Wichtigste gefundene Headlines: Google AI Overviews: Drei Wege führen zu Suchergebnissen ohne KI - BornCity | Alphabet Aktie: Ultra-Abos haben sich mehr als verdoppelt - Börse Express."
+          "Wichtigste gefundene Headlines: Alphabet Aktie: Gravenhurst rät, den Rücksetzer zu nutzen - Börse Express | Revolgy, a Leading Google Cloud Partner, Is Acquired by Sela Cloud - Onvista."
         ],
         "headlines": [
           {
-            "title": "Google AI Overviews: Drei Wege führen zu Suchergebnissen ohne KI - BornCity",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTmx6bnJSQlpFemZVaXVUdmMyNzNkSzlCY0haSTA3eDZURjkwTkU2V3RpeHV6bGhqTlA4MG0zakttOE5SdFlYeVpCbzY0TV80cWpoV1BzZUR6SjZIcmpuSnl6NDJVTUgxbXhwdVFYdHBFQVJrOGQ3ZTNuSXhFNnBBTW5QTm1rWDhvMFhZcm9QOEdGYlpsbUE?oc=5",
-            "source": "BornCity",
-            "published": "23.12., 16:02"
-          },
-          {
-            "title": "Alphabet Aktie: Ultra-Abos haben sich mehr als verdoppelt - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVF6UUFOVTF3aUhlNDRmMGdVN05WRTQyN01wcmxzTjhSaUZMTFQ4Mk0xejh5VkpFd0w2V1hQNEp0YUYxRWVuY2gzaXZXSXNGUVppSWtuY1ZFemlLaWtCVk16NW51UXZFV2F1OU1wTk9yYkRRcWtJWk5Wd2dWbzlKRUZTRHo5Y2U0S2puSUNRclphVXJqLVZtWE9zQlFWX3A1Y3lWQWZYOGVob3ZC?oc=5",
+            "title": "Alphabet Aktie: Gravenhurst rät, den Rücksetzer zu nutzen - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOczFrWEtsUVpjRG1UZm9kU0FLWHo5SXlSWG9xREVSWHpIYmswQmpOSXN0eXpxeHJjVFBVS0JuMS0xcGVLZTdJb0hwUjZoOWQwcHVvX3otWDJMUkFlNXlRSDdLaV93dEdrTWk3bHVib1FSSDJmQko5QW1TYUNUTEJHY0V1aVhsaVBudEhic2ZvSTlYQUwyVU1ZYS0waDVMYmtYTDF3aWVmNk5HVWpPR1E?oc=5",
             "source": "Börse Express",
-            "published": "24.12., 10:49"
+            "published": "24.12., 20:04"
           },
           {
             "title": "Revolgy, a Leading Google Cloud Partner, Is Acquired by Sela Cloud - Onvista",
             "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVy1tUnVUbEplTmI2MVRxQm1HRTF1cGhPR0tzTDlabGFhMl93bldEbmhtSTRHeFBfMUg4V0tVY1Uxd2gzWlFQcnJ0S2Y5ZURvNFlxQ2J0TTR1eGRyQjlIT0N3V0FlOWNkaWVreWhaalBTV3Q3Z2tNZ2JDa2l6SUtLaXFWODBTM3RvMVJURVZMQ1hKbUhPaUVXSkkwVG5qTkZ3d0JIN2ljdzJRS0lWMmFtV1hDVjNuWms?oc=5",
             "source": "Onvista",
             "published": "22.12., 10:54"
+          },
+          {
+            "title": "Google AI Overviews: Drei Wege führen zu Suchergebnissen ohne KI - BornCity",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTmx6bnJSQlpFemZVaXVUdmMyNzNkSzlCY0haSTA3eDZURjkwTkU2V3RpeHV6bGhqTlA4MG0zakttOE5SdFlYeVpCbzY0TV80cWpoV1BzZUR6SjZIcmpuSnl6NDJVTUgxbXhwdVFYdHBFQVJrOGQ3ZTNuSXhFNnBBTW5QTm1rWDhvMFhZcm9QOEdGYlpsbUE?oc=5",
+            "source": "BornCity",
+            "published": "23.12., 16:02"
           },
           {
             "title": "Google AI Mode bringt bislang weniger Werbegeld ein - Golem.de",
@@ -1697,16 +1697,16 @@
       "description": "Goldpreis, primär über Gold-Future, fallback XAU/USD",
       "price_decimals": 2,
       "last_date": "2026-12-24",
-      "last_close": 3662.199951171875,
+      "last_close": 3646.699951171875,
       "previous_close": 3618.60009765625,
-      "change_abs": 43.6,
-      "change_pct": 1.2,
-      "change_5d_pct": -1.94,
-      "change_1m_pct": 2.82,
-      "change_3m_pct": -15.25,
+      "change_abs": 28.1,
+      "change_pct": 0.78,
+      "change_5d_pct": -2.35,
+      "change_1m_pct": 2.38,
+      "change_3m_pct": -15.61,
       "change_1y_pct": null,
-      "ytd_pct": -15.64,
-      "volatility_30d_pct": 30.4,
+      "ytd_pct": -16.0,
+      "volatility_30d_pct": 30.24,
       "sparkline": [
         {
           "date": "2026-08-19",
@@ -2066,27 +2066,51 @@
         },
         {
           "date": "2026-12-24",
-          "close": 3662.199951171875
+          "close": 3646.699951171875
         }
       ],
       "explanation": {
         "direction": "gestiegen",
         "confidence": "niedrig",
-        "summary": "Keine belastbare Begründung gefunden: Für diesen Wert wurden beim automatischen Abruf keine aktuellen verwertbaren Schlagzeilen gefunden. Es wird daher bewusst keine Ursache behauptet.",
-        "themes": [],
-        "bullets": [
-          "Der Kurs ist deutlich gestiegen: +1.20 % gegenüber dem vorherigen Schlusskurs.",
-          "Nächster sinnvoller Schritt: Nachrichtenlage manuell prüfen oder eine bessere News-API anbinden."
+        "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
+        "themes": [
+          "Zinsen/Fed",
+          "US-Dollar",
+          "Regulierung"
         ],
-        "headlines": []
+        "bullets": [
+          "Der Kurs ist spürbar gestiegen: +0.78 % gegenüber dem vorherigen Schlusskurs.",
+          "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, Regulierung.",
+          "Wichtigste gefundene Headlines: Gold 2027 auf 6.000 Dollar? Das ist meine Prognose - Börse Online | Gold: Nach oben geht's mit Dollar-Rückenwind - Börse Express."
+        ],
+        "headlines": [
+          {
+            "title": "Gold 2027 auf 6.000 Dollar? Das ist meine Prognose - Börse Online",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnRBUzgzNlZHTjcxTDRqaGhpNmZaYzl0ampjQnk2MlZUR053b0Z1bUJsOFptNmptQmlxQUNnU2lKcnBtSlkySVhGQU5UXzIxVXMwR2NSNXlhWVpDYUprT3g1OWY5cDZIV2FYeElGQmllaWg0cWlRZ0tMWm1ubXNRNkQ5YXBNakljdzBfSXA0TTJqTXNkaEc2bU5IcWtJbzZjNGROR2lTbWNyNjd0V1pF?oc=5",
+            "source": "Börse Online",
+            "published": "24.12., 16:45"
+          },
+          {
+            "title": "Gold: Nach oben geht's mit Dollar-Rückenwind - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcHdiZWJpdl94Smc0LU1fTW81LUZTTnZxQ3cxVWo5WTdFQ2Y4MFBSTkRwRk1YQXlCUzFrUDZOcTgxTXN6cklZVHhsYmVsQlFIUXUwUmNYMFItZldWTlh6RzVsbVlyeVJzQVlBNlV6Mktabklid2c0ckhiMWZ0dGlVY2VPdzY3SVZvQ05PMWpvYW1lTWx5QWJ3VnJ6Zw?oc=5",
+            "source": "Börse Express",
+            "published": "24.12., 13:19"
+          },
+          {
+            "title": "Gold steuert wegen Sorgen über Zinserhöhungen der Fed auf dritten Wochenverlust in Folge zu - MarketScreener Deutschland",
+            "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNFdpTURpODBVR21OUG81SWlRM2ZWdHEzUnZHQ1RtN0NPeTduYWZId3ZhN1RhOUJ0aXZPc2I3aF9sUWR0VVhwbk9EZFFrWHR0RlphOEVIN3NIVk42dnU4TWljRkpwVFFTU3RlclZ2RV9MT3pGNFFKV0FjeW92cm11Q0VvYmlQNHVIS3JtVkk3Y3FuUVY0OWRqSi1fT19qZjBUaFcyWmFyNzYzbE9OeEdWUjV1d0VCSFdmdUV4V1JxRFRoSlVnOXRjRDgxVXJkUldHNVg4a3VSNXRTektoRENtZzB1Ul9GSDNSa2J1MEh2TFM?oc=5",
+            "source": "MarketScreener Deutschland",
+            "published": "24.12., 14:48"
+          },
+          {
+            "title": "Goldpreis Prognose: Worauf Anleger nach dem Preissturz 2027 achten sollten - Manager Magazin",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTTczdHY0S1dONHg5Y01fTGl2V1hYVWF3bXk1dEhuVG50SHQzYXhIYldJN3ozUHpVdFRvQW01VmJTaERWbUIycjNocFd5VkFSdklVWUp2WTNRMFdNRlpXTFRJbklXN1RyWE10ZGZHelFCZWl0TG5XRjI0MTQ4VHMyb0U5MVZyZkJscFliSE9pYVVsZDBkSVpTaDgwcVRTN3U1bjhwMnRlREtxQmxqOGQ3LUoyck51S0RoYy1EZg?oc=5",
+            "source": "Manager Magazin",
+            "published": "23.12., 09:52"
+          }
+        ]
       }
     }
   ],
-  "errors": [
-    {
-      "symbol": "GC=F",
-      "stage": "news",
-      "error": "Could not fetch https://news.google.com/rss/search?q=%28gold+OR+%22gold+price%22+OR+bullion%29+%28dollar+OR+yields+OR+Fed+OR+inflation+OR+safe-haven+OR+geopolitical%29&hl=de&gl=AT&ceid=AT%3Ade: HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "errors": []
 }
