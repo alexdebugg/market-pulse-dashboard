@@ -1,8 +1,8 @@
 {
   "is_sample": false,
   "source": "Yahoo Finance Kursdaten + Google News RSS Kontext",
-  "generated_at_utc": "2026-12-25T11:19:01+00:00",
-  "generated_at_vienna": "25.12.2026, 12:19 Uhr",
+  "generated_at_utc": "2026-12-25T21:05:36+00:00",
+  "generated_at_vienna": "25.12.2026, 22:05 Uhr",
   "market_mood_internal": "risk-on",
   "assets": [
     {
@@ -390,12 +390,13 @@
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
+          "Zinsen/Fed",
           "China/EM"
         ],
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.74 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: China/EM.",
-          "Wichtigste gefundene Headlines: Nasdaq Emerging Markets Insurance Large Mid Cap Index [Index] - boerse.de | Nasdaq Developed Markets Consumer DiscretionaryIndex [Index] - boerse.de."
+          "Gefundene Nachrichten-Themen: Zinsen/Fed, China/EM.",
+          "Wichtigste gefundene Headlines: Nasdaq Emerging Markets Insurance Large Mid Cap Index [Index] - boerse.de | Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net."
         ],
         "headlines": [
           {
@@ -405,22 +406,22 @@
             "published": "25.12., 10:30"
           },
           {
-            "title": "Nasdaq Developed Markets Consumer DiscretionaryIndex [Index] - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWDk2dGV2MnJhMEtzQ2RicDNiUG9yUjNDR3hfelZmTHFUQWIta1hrWXNrSVpLaUtBTnhleGFETndGVHJ3Q24xemw2RHBBM0xqbk96eHZ5MXM0c2JGYU5aLTBmSXFlZFBpSVlkODJaSHRXeVJ2c3JzR1VEWmpFbThZc0NxVXlTZ1lFblViX0hKSjF2VzlwNzhJYjFCRU9KZHd2eUZj?oc=5",
-            "source": "boerse.de",
-            "published": "25.12., 02:24"
+            "title": "Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYXF1d3d4Z1NkcjFtSUo5cmNqNldPcENHYmtwb1BUR1VqX2EtVDdvZmctMm4yY0xUSUZZazNRMWR4NHk3MGIyQ1FjaGwtd2Q3QkxjS3gxeDY2M2hFYWtBcVFXdG9fNF9pdHVsd2FKUkwzUHZ1STAwcFNVbHB4VGNZYkRoa2hXa0NJVW0xTnRFVVlxT3d0TVE0?oc=5",
+            "source": "Finanzen.net",
+            "published": "22.12., 00:00"
           },
           {
-            "title": "Nasdaq Emerging Markets Insurance Large Mid Cap NTR Index [Index] - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcVc3dHRYa3NYV0ZobVpLN05ZM0hlWXhqSS1MZHNzeXdqYVl6LXFrS3dObWRyS0I3TWZUZnotcy1laVVyQ29sTVBCLTctSzZSQjVoeG1HQ0RoZWx4cDN5MUlSLWxydmstVktYY2c2SWNkNnpzc3pwNzRjZ3hDd2wxb3RubUFJVWZWSWcyQXpMUlFYSXBoM0hHeXZjSVVZMVFWRG1jY05HVW5Rdw?oc=5",
-            "source": "boerse.de",
-            "published": "24.12., 06:22"
+            "title": "Ausstehende Stammaktien gesamt von BlackRock Credit Strategies Fund Class U Shares – NASDAQ:CRDUX - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOHpYWTRpcWVfWFJNMXpIMjd1bG5vZ0V6cXdkM21GNnZXTi04M3hvYURFX2g4c1lFNm5xaUNUMEVQXzdlUldRSHZPbGhkeW5xYjQzenFyMW56M253MDZOUENMejZ5X0c5aTNUZVA3MkszUllXRzdFVk41ekZsdWs4R2ZTMXdzOWpiek5MZ1Zzd0UyNE5fbkNGUldEbEpyeFB1UGMza3A5czZrZw?oc=5",
+            "source": "TradingView",
+            "published": "25.12., 06:52"
           },
           {
-            "title": "Nasdaq Emerging Markets Real Estate Large Mid Cap Index [Index] - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ0FSSTJLVkxyWTBwa29BYmI0NEk2UFhKV3N6bGY4N05TaE1yTFJ5RE5xWG4tYnBwRzBBV3FvUUxPTzdwYkFfeEVYT05zVC1OWUNsX2hqS1FvSWJaRHgyeS1CcUt0TUtmOUR2X0FqQS1BbG9pUzJRMmZQZEowaXAyc3NfM2xSdHdINEhhUUhMMTBhNHFWcG9JNzJodmd2SFVFcUZ5NVpqMGVyUzdyUF9tMQ?oc=5",
+            "title": "Nasdaq Emerging Markets Consumer Discretionary Large Mid Cap Index [Index] - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORzBOSEFQdTZsdVBIQ2ppdlI0ZE4zYnZuYW51NnVwX0Vvajd4blFkM3pIeGpCdGNTU0UyaXRueC1HeGNHSXpyeFdhQ3RoRGsxUjBxOVZYaWFTTHMxWVo3WHlQTDhYWXVNN0dHeFczT3o0ekViN1BQQ01yWFZKaFlfM1c5cl82YmQ2dENBa09ZTE9QTjVybHBUOWQyU2ZDNWJJRWp6cEU2dzdiUjFEN1J5aUpYZzZkRE1DNlE?oc=5",
             "source": "boerse.de",
-            "published": "24.12., 08:40"
+            "published": "25.12., 11:38"
           }
         ]
       }
@@ -818,7 +819,7 @@
         "bullets": [
           "Der Kurs ist leicht gestiegen: +0.33 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, China/EM, Geopolitik/Sicherheit.",
-          "Wichtigste gefundene Headlines: BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A3EE6Q | LU2469037274 - Finanzen.net | Stocks get Christmas boost from US-China trade truce, dollar firm - TradingView."
+          "Wichtigste gefundene Headlines: BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A3EE6Q | LU2469037274 - Finanzen.net | Emerging markets disappointed investors in 2026. Could these countries outperform in 2027? - TradingView."
         ],
         "headlines": [
           {
@@ -828,10 +829,10 @@
             "published": "21.12., 00:00"
           },
           {
-            "title": "Stocks get Christmas boost from US-China trade truce, dollar firm - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc29JS2JnUFdDLVNWcEM0R1FSTnlBUXdJWUk0Nmw2UFhGZmJjYjd3ZnNMUDhHdkJEZUZuRVZTOXlmVjFxXzR3T3VqZHBWUUdINnV2X0F3NDdEa3R5S0ZOMEVyY1ZrNm9samRoQkdxTXN0ZlhuazFpWVhocFZfRUwxTTdiQ2FsQ3pmNkpQYTZLY1MtZFZSSlpFam9VaTBILW05NEEtQnctMmJnWll5NlIxbTI3S2FwUXJwU0o3NExiVnpFc0FrYzNwbThUei1wdw?oc=5",
+            "title": "Emerging markets disappointed investors in 2026. Could these countries outperform in 2027? - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcnU4Qm1IZTZUdmtabldhYkJEaktUWGR5NjJ1enBfRlFZQ1VsRng2ZGt6eTluY0lyRlQwX0pCWXZoWFRFakp2NEhCRnpINDZnaUM5TWVGQlBoSnRNNWcxRGRBY2Q5UVRMSTgzanZZa1JiekNnaWEzM05UOTB3WkdkOEpSTTdzYmR1bEFZMDYwTW5XaFc0TXlUbnRpd1k1RG03OFMzSG84R090VV9WNFVwMi1DSnNwWEJFZnJKZF93czl5UG56cERXMy1PNTZ5NE1McGdtYUJ1V2F0Q1Bfc3BTVw?oc=5",
             "source": "TradingView",
-            "published": "24.12., 16:29"
+            "published": "21.12., 11:35"
           },
           {
             "title": "Geldanlage: Warum Schwellenländeranleihen wieder attraktiv sind - Handelsblatt",
@@ -1230,23 +1231,22 @@
       ],
       "explanation": {
         "direction": "gestiegen",
-        "confidence": "niedrig",
-        "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
+        "confidence": "mittel",
+        "summary": "Plausibler Nachrichtenbezug: Der Kurs ist gestiegen und die gefundenen Schlagzeilen enthalten überwiegend positiv wirkende Formulierungen. Die Quellen passen damit zur Richtung, beweisen aber keine Kausalität.",
         "themes": [
-          "KI/Tech",
           "Konjunktur"
         ],
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.48 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: KI/Tech, Konjunktur.",
-          "Wichtigste gefundene Headlines: Kelly Partners Secures $150m PGIM Facility to Refinance Debt and Fund Acquisitions - TradingView | Diese US-Small-Cap-Aktien sind jetzt attraktiv - Morningstar."
+          "Gefundene Nachrichten-Themen: Konjunktur.",
+          "Wichtigste gefundene Headlines: Aktueller RUSSELL.JUN27 Kurs | Micro E-mini Russell 2000 Jun 27 Future] Stand & Chart - eToro | Diese US-Small-Cap-Aktien sind jetzt attraktiv - Morningstar."
         ],
         "headlines": [
           {
-            "title": "Kelly Partners Secures $150m PGIM Facility to Refinance Debt and Fund Acquisitions - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdFRsamlwUFJjUV9PbmtURTNRV1VUNG1JaklPVGJQVGhUa01jelpjRHBKdXlHUHpqX2Q3RFc4eDlsMDFIcENlSElsUzJiNFhxV3JLTlh0SVV2c2dFczB0bThjaHJiSnptQk9iQ2hUcGlaM1dVYWpsWU14S0ZBVnFmb2txM1pYZlhQQTJvdU1ETmhEVmhQbWtzaC1QVXNJa05zVEs1cG5nR0pNempoa2Y0N2JJV2d0MGtnUlJ6V1psZnZQTENNWXpBQ1NXa1lFTHhUdkNNNVVPUQ?oc=5",
-            "source": "TradingView",
-            "published": "22.12., 06:00"
+            "title": "Aktueller RUSSELL.JUN27 Kurs | Micro E-mini Russell 2000 Jun 27 Future] Stand & Chart - eToro",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XY3hTY0tTRW00bUs0a09sRTlIU0x3QkRxTmx6cjVFNFlGcUFyTENlbjJzT2d0MTBUYUc2cFQ5UUtDRWpFT1c2d0xWbTJtVFVpdzF1c2pBV0tIdw?oc=5",
+            "source": "eToro",
+            "published": "25.12., 16:26"
           },
           {
             "title": "Diese US-Small-Cap-Aktien sind jetzt attraktiv - Morningstar",
@@ -1255,16 +1255,16 @@
             "published": "06.07., 09:00"
           },
           {
-            "title": "S&P 500 bricht um 2,91 % ein – Dow gibt 3,13 % nach, Nasdaq verliert 3,03 % - CEO Economy",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YTGRwM2hLY1FRb1ZMLVJtVmFJOVVJeU1sTVZWS1hCV2VOcG02SVZCR3VRS01jV29EbHBlSG40MU1IeDdNc0ZWRjVReGx3MHRlcFdBeWZrY3pLb2NhZFduNXg3QjJaNGtTVlg4eldDYw?oc=5",
-            "source": "CEO Economy",
-            "published": "10.12., 09:00"
+            "title": "Kelly Partners Secures $150m PGIM Facility to Refinance Debt and Fund Acquisitions - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdFRsamlwUFJjUV9PbmtURTNRV1VUNG1JaklPVGJQVGhUa01jelpjRHBKdXlHUHpqX2Q3RFc4eDlsMDFIcENlSElsUzJiNFhxV3JLTlh0SVV2c2dFczB0bThjaHJiSnptQk9iQ2hUcGlaM1dVYWpsWU14S0ZBVnFmb2txM1pYZlhQQTJvdU1ETmhEVmhQbWtzaC1QVXNJa05zVEs1cG5nR0pNempoa2Y0N2JJV2d0MGtnUlJ6V1psZnZQTENNWXpBQ1NXa1lFTHhUdkNNNVVPUQ?oc=5",
+            "source": "TradingView",
+            "published": "22.12., 06:00"
           },
           {
-            "title": "Russell 2000: KI allein ist nicht das Problem - LYNX Online Broker",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWFFPdWRGcmdpR2RFSXlkZV9jdWRPRUZpQkh4SGU0MmhrMlVMWWNDR3VWdk1NY3g4emN6M2d1bzFya3Vpd1JISE9WdE9PT1ZFZFoyOFRYRXRZUGI3M0xnTWhKMkZ1NTdOQS1HOFhFXzVRMENEMUI3U2RDZ2s0Z3FEZElBZFBSYUxuc3VWSGtvRkExUFVaci1hUi1R?oc=5",
-            "source": "LYNX Online Broker",
-            "published": "23.11., 09:00"
+            "title": "S&P 500 legt um 0,81% auf 7.404,20 Punkte zu, während Nasdaq 1,31% und Dow 0,22% gewinnen - CEO Economy",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxa1ZQd01QR0k0TnVDN21vMDJZZ24ybkZSTk5TUFFUR0s2LVhFQWlWX3VIVEsyejM0R3g5cTRfSGEzM0FIUDJFTm4yOTZsT2VuY3dQd0t6VEFxekRrSXlTT1FuSVRrWDdkUFkzbG53WQ?oc=5",
+            "source": "CEO Economy",
+            "published": "01.12., 09:00"
           }
         ]
       }
@@ -1676,16 +1676,16 @@
             "published": "25.12., 07:20"
           },
           {
-            "title": "Google One / Google AI: Die besten Abos im Cloud- und KI-Bereich - darum bin ich sehr zufrieden (Kommentar) - GoogleWatchBlog",
-            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPek9xTVVWeG1LQngxOHVqRnJBbkc1Yk5OMFdqMFJqbnktTUpjWUpIU291RFpPbU5YU1IyUmg3TjJrLXFNalhoYXUzdG5Ea21MVGtUa19BZ2ZwenJzZXlYWk9KTGVXSEFiV2phVXJIdXhENjBXRGs1LVNxcVRxdUxLem02dl9NRVFEQi1wZFUzT0ZQbng0elVJTG1IQXRiSXlGdTlPR2Zqdm16UDEwYmp4bW4zcVZMUk5nSmEtbWxhQ09HS0EyZTN6MFZ3ZWFOVm5Uek80cUtn0gHbAUFVX3lxTE1qeUV1SlhEel9fbldLTkhWdUFVcWVUQm1tYkt4OHNnQWNJcVhTSm5sZmpTaE9tcHFFT2s3dG5QQUZ3MVFLNVRkc1owZENoQmkyOHA2cGJ5cWJCZTNvclRnZnhYTk9ydDdhbFJjeDFDUDJHVHduNnBTTFFOdn…",
-            "source": "GoogleWatchBlog",
-            "published": "25.12., 11:00"
-          },
-          {
             "title": "Revolgy, a Leading Google Cloud Partner, Is Acquired by Sela Cloud - Onvista",
             "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVy1tUnVUbEplTmI2MVRxQm1HRTF1cGhPR0tzTDlabGFhMl93bldEbmhtSTRHeFBfMUg4V0tVY1Uxd2gzWlFQcnJ0S2Y5ZURvNFlxQ2J0TTR1eGRyQjlIT0N3V0FlOWNkaWVreWhaalBTV3Q3Z2tNZ2JDa2l6SUtLaXFWODBTM3RvMVJURVZMQ1hKbUhPaUVXSkkwVG5qTkZ3d0JIN2ljdzJRS0lWMmFtV1hDVjNuWms?oc=5",
             "source": "Onvista",
             "published": "22.12., 10:54"
+          },
+          {
+            "title": "Google AI Overviews: Drei Wege führen zu Suchergebnissen ohne KI - BornCity",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTmx6bnJSQlpFemZVaXVUdmMyNzNkSzlCY0haSTA3eDZURjkwTkU2V3RpeHV6bGhqTlA4MG0zakttOE5SdFlYeVpCbzY0TV80cWpoV1BzZUR6SjZIcmpuSnl6NDJVTUgxbXhwdVFYdHBFQVJrOGQ3ZTNuSXhFNnBBTW5QTm1rWDhvMFhZcm9QOEdGYlpsbUE?oc=5",
+            "source": "BornCity",
+            "published": "23.12., 16:02"
           }
         ]
       }
@@ -2081,14 +2081,20 @@
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.78 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar.",
-          "Wichtigste gefundene Headlines: Gold 2027 auf 6.000 Dollar? Das ist meine Prognose - Börse Online | Goldpreis Prognose: Worauf Anleger nach dem Preissturz 2027 achten sollten - Manager Magazin."
+          "Wichtigste gefundene Headlines: Gold: Markt setzt auf die nächste Zinserhöhung - Börse Express | Goldpreis auf Talfahrt: Banken sehen 2027 wieder 4.500 Dollar - Investor-Verlag."
         ],
         "headlines": [
           {
-            "title": "Gold 2027 auf 6.000 Dollar? Das ist meine Prognose - Börse Online",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnRBUzgzNlZHTjcxTDRqaGhpNmZaYzl0ampjQnk2MlZUR053b0Z1bUJsOFptNmptQmlxQUNnU2lKcnBtSlkySVhGQU5UXzIxVXMwR2NSNXlhWVpDYUprT3g1OWY5cDZIV2FYeElGQmllaWg0cWlRZ0tMWm1ubXNRNkQ5YXBNakljdzBfSXA0TTJqTXNkaEc2bU5IcWtJbzZjNGROR2lTbWNyNjd0V1pF?oc=5",
-            "source": "Börse Online",
-            "published": "24.12., 22:00"
+            "title": "Gold: Markt setzt auf die nächste Zinserhöhung - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUXFVNTRPTHpVRmp2d3A2elZQYjJnZUhYazhDWkJLTXlfR3BBOWlFRWVDbXp5ekJnNFdaSHlvc251cU9pMXctZl9LWVJMYUNQR0dCcEtVcDdTb29yNlU1OVBjR1FZc3F6akNIRlpOS2x4bV82SVZpVDEzNFJsTmlWS2Zwby1HLXlNcEhlUmlvVjIyeTVSaEk0akxjdUI1anZV?oc=5",
+            "source": "Börse Express",
+            "published": "25.12., 17:43"
+          },
+          {
+            "title": "Goldpreis auf Talfahrt: Banken sehen 2027 wieder 4.500 Dollar - Investor-Verlag",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOHc4RXJ6Q0l5ckU5STIwVWIzekpBRm1WT1ByNXZUNWVUc012WWlVZUhqdUhIRGVsandlQlMzS2JYUEhyYnhWLW91UGZ4b1RwTGFVSnUxZUFFb0x2OUVvLTZqd1VTNWd6LUcya0Z3NklYb0tKMTdkZWlsd3lhSUF6OXBzWTRTLWF5VGdzUHRCX3JueWYxd2t6QV92VmlFWEMzV0JHcWRsUURPcHpQU0RMUUVhOUJzdk5oRmlN?oc=5",
+            "source": "Investor-Verlag",
+            "published": "25.12., 14:06"
           },
           {
             "title": "Goldpreis Prognose: Worauf Anleger nach dem Preissturz 2027 achten sollten - Manager Magazin",
@@ -2097,16 +2103,10 @@
             "published": "23.12., 09:52"
           },
           {
-            "title": "Gold: Nach oben geht's mit Dollar-Rückenwind - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcHdiZWJpdl94Smc0LU1fTW81LUZTTnZxQ3cxVWo5WTdFQ2Y4MFBSTkRwRk1YQXlCUzFrUDZOcTgxTXN6cklZVHhsYmVsQlFIUXUwUmNYMFItZldWTlh6RzVsbVlyeVJzQVlBNlV6Mktabklid2c0ckhiMWZ0dGlVY2VPdzY3SVZvQ05PMWpvYW1lTWx5QWJ3VnJ6Zw?oc=5",
-            "source": "Börse Express",
-            "published": "24.12., 13:19"
-          },
-          {
-            "title": "Goldpreis Prognose 2027: Experte sieht Fundamentaldaten trotz Zinserhöhungen der Fed intakt - Finanzen.net",
-            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZnFZU0dwWGh5S1dUOEhPcEZjREM2aGhiM1A4NllZMkNJQXJwQk9seWpIUjdxMUxfdVlGQWhLV0VoaE9KelFMZFprQVhpVXlWUVEwdGJHakRDWUlsNHlxdjl1R3NPeWlQWTlkbjVSTnppNExrclpmWGVubjBLbGhCRUQzOXJzdGoyN00tTUpsREh3QjhmMEhHRXZrUE5JbVNrWkJUZjFqaWozbzlzVGJsQkdkR1RoU2czdjAxZG5KczNJaC14b0ZieTRHYnl6UlYwYWcyVHdWUkxUWk9HYUUxYk1xV0hscmVSc0tSMQ?oc=5",
-            "source": "Finanzen.net",
-            "published": "23.12., 21:16"
+            "title": "Gold schließt höher, da Dollar und Ölpreise weiter nachgeben - aktien.news",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVUhldHJpem1JNWRlS05waXZScWJkMmhybXZaQXdmTVVqRnVUWjFRVVpZRGRhaW83QVphY09vcWRSU2NPalM0OHg0NjdoaThNcGtubkxsQmtUODBubHk3Wi0zbmw0TkFaeElzQUFPZEptV0ZpMHV4Tmtncl9ETzB5cVF4b1dWZnFLTEVuLQ?oc=5",
+            "source": "aktien.news",
+            "published": "25.12., 15:30"
           }
         ]
       }
