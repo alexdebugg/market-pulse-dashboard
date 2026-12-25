@@ -1,8 +1,8 @@
 {
   "is_sample": false,
   "source": "Yahoo Finance Kursdaten + Google News RSS Kontext",
-  "generated_at_utc": "2026-12-24T21:00:08+00:00",
-  "generated_at_vienna": "24.12.2026, 22:00 Uhr",
+  "generated_at_utc": "2026-12-25T11:19:01+00:00",
+  "generated_at_vienna": "25.12.2026, 12:19 Uhr",
   "market_mood_internal": "risk-on",
   "assets": [
     {
@@ -395,9 +395,21 @@
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.74 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: China/EM.",
-          "Wichtigste gefundene Headlines: Nasdaq Emerging Markets Insurance Large Mid Cap NTR Index [Index] - boerse.de | Leverage Shares 5x Long Nasdaq 100 ETP Securities | XS2399364152 | A3GWCW - extraETF."
+          "Wichtigste gefundene Headlines: Nasdaq Emerging Markets Insurance Large Mid Cap Index [Index] - boerse.de | Nasdaq Developed Markets Consumer DiscretionaryIndex [Index] - boerse.de."
         ],
         "headlines": [
+          {
+            "title": "Nasdaq Emerging Markets Insurance Large Mid Cap Index [Index] - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWVl2Q3VFQ05tbzFfdlJqTGQ3NUI1WlUzd2JFLXBuQ0lBUmM1dnR0SlpfaHdQMVIyM2p4dVRiUFNQby1XZ3NoMWZUUWd0Tk5ieFhCbndaYVRuMGM2S1BraGZmdXpmbmlBMUNFQmU4cGY5V3c0RFBMRjlmeldPdU1sSzN5ZkFWT0ZWX0hka3hnOTBBVm83NlFHU3hsdy01YTdxejZVSEV4eDVFVVk?oc=5",
+            "source": "boerse.de",
+            "published": "25.12., 10:30"
+          },
+          {
+            "title": "Nasdaq Developed Markets Consumer DiscretionaryIndex [Index] - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWDk2dGV2MnJhMEtzQ2RicDNiUG9yUjNDR3hfelZmTHFUQWIta1hrWXNrSVpLaUtBTnhleGFETndGVHJ3Q24xemw2RHBBM0xqbk96eHZ5MXM0c2JGYU5aLTBmSXFlZFBpSVlkODJaSHRXeVJ2c3JzR1VEWmpFbThZc0NxVXlTZ1lFblViX0hKSjF2VzlwNzhJYjFCRU9KZHd2eUZj?oc=5",
+            "source": "boerse.de",
+            "published": "25.12., 02:24"
+          },
           {
             "title": "Nasdaq Emerging Markets Insurance Large Mid Cap NTR Index [Index] - boerse.de",
             "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcVc3dHRYa3NYV0ZobVpLN05ZM0hlWXhqSS1MZHNzeXdqYVl6LXFrS3dObWRyS0I3TWZUZnotcy1laVVyQ29sTVBCLTctSzZSQjVoeG1HQ0RoZWx4cDN5MUlSLWxydmstVktYY2c2SWNkNnpzc3pwNzRjZ3hDd2wxb3RubUFJVWZWSWcyQXpMUlFYSXBoM0hHeXZjSVVZMVFWRG1jY05HVW5Rdw?oc=5",
@@ -405,22 +417,10 @@
             "published": "24.12., 06:22"
           },
           {
-            "title": "Leverage Shares 5x Long Nasdaq 100 ETP Securities | XS2399364152 | A3GWCW - extraETF",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TSDQ1OFFTODRpTGl3eEFfY3YwcmF4aXZWZVFaV3hHMzZtbGtObVoxcFNQaXdqTEZ6ZjBsWERiWE9fcnpHYUhFV05rQW1oVmd4MGoySWh3bDFaTlBY?oc=5",
-            "source": "extraETF",
-            "published": "18.12., 09:00"
-          },
-          {
             "title": "Nasdaq Emerging Markets Real Estate Large Mid Cap Index [Index] - boerse.de",
             "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ0FSSTJLVkxyWTBwa29BYmI0NEk2UFhKV3N6bGY4N05TaE1yTFJ5RE5xWG4tYnBwRzBBV3FvUUxPTzdwYkFfeEVYT05zVC1OWUNsX2hqS1FvSWJaRHgyeS1CcUt0TUtmOUR2X0FqQS1BbG9pUzJRMmZQZEowaXAyc3NfM2xSdHdINEhhUUhMMTBhNHFWcG9JNzJodmd2SFVFcUZ5NVpqMGVyUzdyUF9tMQ?oc=5",
             "source": "boerse.de",
             "published": "24.12., 08:40"
-          },
-          {
-            "title": "Nasdaq Emerging Markets Consumer Products and Services Large Mid Cap NTR Index [Index] - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORE80R2NmeWszUjhKNEE0NGRkTkgzZTFrVmcyNFBJVzdYVi1wcE4way1QVEktcHdxU253Rlp1Q2tBWnhROXZFZmg0eDJSMkNOU1VoWU5lRjlfQ3piUUEwdmt4d21QeGhJb09mSExqNVRHbnRlU3BkZGp3V2kwWUhzbzN2YVY2bk41SFZjVDNuajVJeXVyX0lXWEh2ZU9Rd3VoNzY5YU5kbFB2S3BZNjczVzd0a3dkYTdBTTNieU9oTWhJc3FFZTFqeFZ0QUI?oc=5",
-            "source": "boerse.de",
-            "published": "24.12., 06:21"
           }
         ]
       }
@@ -818,20 +818,20 @@
         "bullets": [
           "Der Kurs ist leicht gestiegen: +0.33 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, China/EM, Geopolitik/Sicherheit.",
-          "Wichtigste gefundene Headlines: BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A1421D | LU1305479401 - Finanzen.net | Emerging markets disappointed investors in 2026. Could these countries outperform in 2027? - TradingView."
+          "Wichtigste gefundene Headlines: BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A3EE6Q | LU2469037274 - Finanzen.net | Stocks get Christmas boost from US-China trade truce, dollar firm - TradingView."
         ],
         "headlines": [
           {
-            "title": "BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A1421D | LU1305479401 - Finanzen.net",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMEdhTFJmS2ZyYkxCd2hVa1VfVjFsRWNvTkJLdWhaOEZHWlFJWlg3cjQyNTdlNEpVdTVaMk5ReTF2N0RvZVRkM19tZzRJOThYR1FKcTJYOUVPNm9fc19XNHg3VklmS2lKLXMxSHNZTWZxVTA1XzJvMlhpeTlTM0ViSW95RQ?oc=5",
+            "title": "BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A3EE6Q | LU2469037274 - Finanzen.net",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORHBKRHpBRG1TaGFYNVZhNHpEUHZqTzYweTRoSUpncVZYbVd4Zy1uMF9VWjU2TFpCelVPQlpxaGdfc0hVMGV0UzJiOUt5R3BndjRoQzl1aWpDQW9HNExZa2lfaERjY3VoMlhhbWZrRUFWNENLYjM3bE16eVJRcGg0WXNpQQ?oc=5",
             "source": "Finanzen.net",
-            "published": "18.12., 00:00"
+            "published": "21.12., 00:00"
           },
           {
-            "title": "Emerging markets disappointed investors in 2026. Could these countries outperform in 2027? - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcnU4Qm1IZTZUdmtabldhYkJEaktUWGR5NjJ1enBfRlFZQ1VsRng2ZGt6eTluY0lyRlQwX0pCWXZoWFRFakp2NEhCRnpINDZnaUM5TWVGQlBoSnRNNWcxRGRBY2Q5UVRMSTgzanZZa1JiekNnaWEzM05UOTB3WkdkOEpSTTdzYmR1bEFZMDYwTW5XaFc0TXlUbnRpd1k1RG03OFMzSG84R090VV9WNFVwMi1DSnNwWEJFZnJKZF93czl5UG56cERXMy1PNTZ5NE1McGdtYUJ1V2F0Q1Bfc3BTVw?oc=5",
+            "title": "Stocks get Christmas boost from US-China trade truce, dollar firm - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc29JS2JnUFdDLVNWcEM0R1FSTnlBUXdJWUk0Nmw2UFhGZmJjYjd3ZnNMUDhHdkJEZUZuRVZTOXlmVjFxXzR3T3VqZHBWUUdINnV2X0F3NDdEa3R5S0ZOMEVyY1ZrNm9samRoQkdxTXN0ZlhuazFpWVhocFZfRUwxTTdiQ2FsQ3pmNkpQYTZLY1MtZFZSSlpFam9VaTBILW05NEEtQnctMmJnWll5NlIxbTI3S2FwUXJwU0o3NExiVnpFc0FrYzNwbThUei1wdw?oc=5",
             "source": "TradingView",
-            "published": "21.12., 11:35"
+            "published": "24.12., 16:29"
           },
           {
             "title": "Geldanlage: Warum Schwellenländeranleihen wieder attraktiv sind - Handelsblatt",
@@ -840,10 +840,10 @@
             "published": "06.12., 09:00"
           },
           {
-            "title": "Man Funds plc - Man Global Emerging Markets Local Currency Rates I C Fonds - Finanzen.net",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUIwbnJ4eUVHcGJpc2ZTdmZGVmtGaERwRkFuRkhhSWktT2dVZFh2Snp5WHJrVm5NRmNTel9pSDVrY3BDOHhlVVVsc0lVRDlJWXE4UFBSMXp3YjBBYXRrMmZOQ1llMkVZbEF6ekJNbkh5OFpETEJLN2RJREJud3dWaGFhd1JSbTVsd21lVENjbHA3NlM3QnN1SEhqU29vaUZKRnMxYzNVMjRxMkZWcGs4?oc=5",
-            "source": "Finanzen.net",
-            "published": "18.12., 00:00"
+            "title": "Emerging Markets: Schlechte Nachrichten, gute Einstiegschancen? - e-fundresearch.com",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQY3Nnb01ZWm1lX3dTNW5aS1Y0M0VVME4tSzc4M3FaaHJjRzBmZDJzSDQ1LTBVeWZTcG1wZjBYZWpadlJBa3Nnaks1WFdDSWNPaXJfWUlfWkcwbklfdnctdWRMcnk3LU1GRzU0WUZ6UDhUZXp5MmNia1VLTllCSXoyYlhKMEI2amZQeXptVjFPb21nU3R5Y0ZXeURZZml5VVRCWkpjWTY4Z2ZlbmpLR3g5eUNQT0JuVzVrOHdnQ1V1bTgza0pNWFpEMGJCODhzZGs?oc=5",
+            "source": "e-fundresearch.com",
+            "published": "09.04., 09:00"
           }
         ]
       }
@@ -1239,14 +1239,14 @@
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.48 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: KI/Tech, Konjunktur.",
-          "Wichtigste gefundene Headlines: Markets Await Consumer Sentiment Reading - TradingView | Diese US-Small-Cap-Aktien sind jetzt attraktiv - Morningstar."
+          "Wichtigste gefundene Headlines: Kelly Partners Secures $150m PGIM Facility to Refinance Debt and Fund Acquisitions - TradingView | Diese US-Small-Cap-Aktien sind jetzt attraktiv - Morningstar."
         ],
         "headlines": [
           {
-            "title": "Markets Await Consumer Sentiment Reading - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZV9LTzhWWmFRelhORVBudGwtV3dGNmtxaDR6ZXFMRkRDY1JTOEZNLW00THE5eUx4UWU3a05EUkVNRmpxaDl2eGI3T1VxZjNxYWJ6QjlHTWQ3UkN1aUtCRTRTaGhWSTBUN242STcwbTlGZlRMdExpLXlsV1N1Y2NtUVdFRnFFT3EtVlB0U1IyYWk4eWdoM1JCZXJJcw?oc=5",
+            "title": "Kelly Partners Secures $150m PGIM Facility to Refinance Debt and Fund Acquisitions - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdFRsamlwUFJjUV9PbmtURTNRV1VUNG1JaklPVGJQVGhUa01jelpjRHBKdXlHUHpqX2Q3RFc4eDlsMDFIcENlSElsUzJiNFhxV3JLTlh0SVV2c2dFczB0bThjaHJiSnptQk9iQ2hUcGlaM1dVYWpsWU14S0ZBVnFmb2txM1pYZlhQQTJvdU1ETmhEVmhQbWtzaC1QVXNJa05zVEs1cG5nR0pNempoa2Y0N2JJV2d0MGtnUlJ6V1psZnZQTENNWXpBQ1NXa1lFTHhUdkNNNVVPUQ?oc=5",
             "source": "TradingView",
-            "published": "18.12., 15:53"
+            "published": "22.12., 06:00"
           },
           {
             "title": "Diese US-Small-Cap-Aktien sind jetzt attraktiv - Morningstar",
@@ -1654,37 +1654,38 @@
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
-          "KI/Tech"
+          "KI/Tech",
+          "Geopolitik/Sicherheit"
         ],
         "bullets": [
           "Der Kurs ist deutlich gestiegen: +1.21 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: KI/Tech.",
-          "Wichtigste gefundene Headlines: Alphabet Aktie: Gravenhurst rät, den Rücksetzer zu nutzen - Börse Express | Revolgy, a Leading Google Cloud Partner, Is Acquired by Sela Cloud - Onvista."
+          "Gefundene Nachrichten-Themen: KI/Tech, Geopolitik/Sicherheit.",
+          "Wichtigste gefundene Headlines: Google löscht Blogbeitrag: „Weit weniger Klicks“ durch KI - it-daily.net | Warum Google Fotos deinen Speicher so schnell füllt – und welcher Schalter das ändert - t3n."
         ],
         "headlines": [
           {
-            "title": "Alphabet Aktie: Gravenhurst rät, den Rücksetzer zu nutzen - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOczFrWEtsUVpjRG1UZm9kU0FLWHo5SXlSWG9xREVSWHpIYmswQmpOSXN0eXpxeHJjVFBVS0JuMS0xcGVLZTdJb0hwUjZoOWQwcHVvX3otWDJMUkFlNXlRSDdLaV93dEdrTWk3bHVib1FSSDJmQko5QW1TYUNUTEJHY0V1aVhsaVBudEhic2ZvSTlYQUwyVU1ZYS0waDVMYmtYTDF3aWVmNk5HVWpPR1E?oc=5",
-            "source": "Börse Express",
-            "published": "24.12., 20:04"
+            "title": "Google löscht Blogbeitrag: „Weit weniger Klicks“ durch KI - it-daily.net",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OZm9Eckpqb0hnWE5tT3hhVnI5cGZFVV95TWtEOWRBYXhrSDItbl9zU0g2UVRxSURGS2JvTXhwUVl3UGhERGxRQ2ktNUs1aFJia2lOeFJQU0JoR0Jzcmx0c3NkRmZfVWVTVVFFLVNR?oc=5",
+            "source": "it-daily.net",
+            "published": "25.12., 10:01"
+          },
+          {
+            "title": "Warum Google Fotos deinen Speicher so schnell füllt – und welcher Schalter das ändert - t3n",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JakhYeW42bmJtd1FUR0hXN2szdU83WlVMdXI1N2hkNnFoRTVnU1dFVldUUE93aENodmFUT043TzZqbkp1WHhUX1RVbDRNVl9ET200Q3o2R0pEOVBqbk1tSlpLaGczUnJJ?oc=5",
+            "source": "t3n",
+            "published": "25.12., 07:20"
+          },
+          {
+            "title": "Google One / Google AI: Die besten Abos im Cloud- und KI-Bereich - darum bin ich sehr zufrieden (Kommentar) - GoogleWatchBlog",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPek9xTVVWeG1LQngxOHVqRnJBbkc1Yk5OMFdqMFJqbnktTUpjWUpIU291RFpPbU5YU1IyUmg3TjJrLXFNalhoYXUzdG5Ea21MVGtUa19BZ2ZwenJzZXlYWk9KTGVXSEFiV2phVXJIdXhENjBXRGs1LVNxcVRxdUxLem02dl9NRVFEQi1wZFUzT0ZQbng0elVJTG1IQXRiSXlGdTlPR2Zqdm16UDEwYmp4bW4zcVZMUk5nSmEtbWxhQ09HS0EyZTN6MFZ3ZWFOVm5Uek80cUtn0gHbAUFVX3lxTE1qeUV1SlhEel9fbldLTkhWdUFVcWVUQm1tYkt4OHNnQWNJcVhTSm5sZmpTaE9tcHFFT2s3dG5QQUZ3MVFLNVRkc1owZENoQmkyOHA2cGJ5cWJCZTNvclRnZnhYTk9ydDdhbFJjeDFDUDJHVHduNnBTTFFOdn…",
+            "source": "GoogleWatchBlog",
+            "published": "25.12., 11:00"
           },
           {
             "title": "Revolgy, a Leading Google Cloud Partner, Is Acquired by Sela Cloud - Onvista",
             "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVy1tUnVUbEplTmI2MVRxQm1HRTF1cGhPR0tzTDlabGFhMl93bldEbmhtSTRHeFBfMUg4V0tVY1Uxd2gzWlFQcnJ0S2Y5ZURvNFlxQ2J0TTR1eGRyQjlIT0N3V0FlOWNkaWVreWhaalBTV3Q3Z2tNZ2JDa2l6SUtLaXFWODBTM3RvMVJURVZMQ1hKbUhPaUVXSkkwVG5qTkZ3d0JIN2ljdzJRS0lWMmFtV1hDVjNuWms?oc=5",
             "source": "Onvista",
             "published": "22.12., 10:54"
-          },
-          {
-            "title": "Google AI Overviews: Drei Wege führen zu Suchergebnissen ohne KI - BornCity",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTmx6bnJSQlpFemZVaXVUdmMyNzNkSzlCY0haSTA3eDZURjkwTkU2V3RpeHV6bGhqTlA4MG0zakttOE5SdFlYeVpCbzY0TV80cWpoV1BzZUR6SjZIcmpuSnl6NDJVTUgxbXhwdVFYdHBFQVJrOGQ3ZTNuSXhFNnBBTW5QTm1rWDhvMFhZcm9QOEdGYlpsbUE?oc=5",
-            "source": "BornCity",
-            "published": "23.12., 16:02"
-          },
-          {
-            "title": "Google AI Mode bringt bislang weniger Werbegeld ein - Golem.de",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU3Q1Q0dXRlRjcWpsTEkwY0t2NU9QZEdTLS1pckNuRkYwSndfRThKU09KRVVaRC1hRjhrenBqZXRPNktTMDV3T0RhajRUcHplc3JRZzhWU3F4b2FCSW9tdU5xdnd3UW9SeVp3c1lZYmFYTUttR0lkQlhfQmp6M1hBWlFOeTZmdVBzYlNROXEyTGpvcWJTN1phWUsxWFM4bU96M3BMVms0dmFUeHVVZFktd3l3?oc=5",
-            "source": "Golem.de",
-            "published": "23.12., 14:52"
           }
         ]
       }
@@ -2075,20 +2076,25 @@
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
           "Zinsen/Fed",
-          "US-Dollar",
-          "Regulierung"
+          "US-Dollar"
         ],
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.78 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, Regulierung.",
-          "Wichtigste gefundene Headlines: Gold 2027 auf 6.000 Dollar? Das ist meine Prognose - Börse Online | Gold: Nach oben geht's mit Dollar-Rückenwind - Börse Express."
+          "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar.",
+          "Wichtigste gefundene Headlines: Gold 2027 auf 6.000 Dollar? Das ist meine Prognose - Börse Online | Goldpreis Prognose: Worauf Anleger nach dem Preissturz 2027 achten sollten - Manager Magazin."
         ],
         "headlines": [
           {
             "title": "Gold 2027 auf 6.000 Dollar? Das ist meine Prognose - Börse Online",
             "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnRBUzgzNlZHTjcxTDRqaGhpNmZaYzl0ampjQnk2MlZUR053b0Z1bUJsOFptNmptQmlxQUNnU2lKcnBtSlkySVhGQU5UXzIxVXMwR2NSNXlhWVpDYUprT3g1OWY5cDZIV2FYeElGQmllaWg0cWlRZ0tMWm1ubXNRNkQ5YXBNakljdzBfSXA0TTJqTXNkaEc2bU5IcWtJbzZjNGROR2lTbWNyNjd0V1pF?oc=5",
             "source": "Börse Online",
-            "published": "24.12., 16:45"
+            "published": "24.12., 22:00"
+          },
+          {
+            "title": "Goldpreis Prognose: Worauf Anleger nach dem Preissturz 2027 achten sollten - Manager Magazin",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTTczdHY0S1dONHg5Y01fTGl2V1hYVWF3bXk1dEhuVG50SHQzYXhIYldJN3ozUHpVdFRvQW01VmJTaERWbUIycjNocFd5VkFSdklVWUp2WTNRMFdNRlpXTFRJbklXN1RyWE10ZGZHelFCZWl0TG5XRjI0MTQ4VHMyb0U5MVZyZkJscFliSE9pYVVsZDBkSVpTaDgwcVRTN3U1bjhwMnRlREtxQmxqOGQ3LUoyck51S0RoYy1EZg?oc=5",
+            "source": "Manager Magazin",
+            "published": "23.12., 09:52"
           },
           {
             "title": "Gold: Nach oben geht's mit Dollar-Rückenwind - Börse Express",
@@ -2097,16 +2103,10 @@
             "published": "24.12., 13:19"
           },
           {
-            "title": "Gold steuert wegen Sorgen über Zinserhöhungen der Fed auf dritten Wochenverlust in Folge zu - MarketScreener Deutschland",
-            "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNFdpTURpODBVR21OUG81SWlRM2ZWdHEzUnZHQ1RtN0NPeTduYWZId3ZhN1RhOUJ0aXZPc2I3aF9sUWR0VVhwbk9EZFFrWHR0RlphOEVIN3NIVk42dnU4TWljRkpwVFFTU3RlclZ2RV9MT3pGNFFKV0FjeW92cm11Q0VvYmlQNHVIS3JtVkk3Y3FuUVY0OWRqSi1fT19qZjBUaFcyWmFyNzYzbE9OeEdWUjV1d0VCSFdmdUV4V1JxRFRoSlVnOXRjRDgxVXJkUldHNVg4a3VSNXRTektoRENtZzB1Ul9GSDNSa2J1MEh2TFM?oc=5",
-            "source": "MarketScreener Deutschland",
-            "published": "24.12., 14:48"
-          },
-          {
-            "title": "Goldpreis Prognose: Worauf Anleger nach dem Preissturz 2027 achten sollten - Manager Magazin",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTTczdHY0S1dONHg5Y01fTGl2V1hYVWF3bXk1dEhuVG50SHQzYXhIYldJN3ozUHpVdFRvQW01VmJTaERWbUIycjNocFd5VkFSdklVWUp2WTNRMFdNRlpXTFRJbklXN1RyWE10ZGZHelFCZWl0TG5XRjI0MTQ4VHMyb0U5MVZyZkJscFliSE9pYVVsZDBkSVpTaDgwcVRTN3U1bjhwMnRlREtxQmxqOGQ3LUoyck51S0RoYy1EZg?oc=5",
-            "source": "Manager Magazin",
-            "published": "23.12., 09:52"
+            "title": "Goldpreis Prognose 2027: Experte sieht Fundamentaldaten trotz Zinserhöhungen der Fed intakt - Finanzen.net",
+            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZnFZU0dwWGh5S1dUOEhPcEZjREM2aGhiM1A4NllZMkNJQXJwQk9seWpIUjdxMUxfdVlGQWhLV0VoaE9KelFMZFprQVhpVXlWUVEwdGJHakRDWUlsNHlxdjl1R3NPeWlQWTlkbjVSTnppNExrclpmWGVubjBLbGhCRUQzOXJzdGoyN00tTUpsREh3QjhmMEhHRXZrUE5JbVNrWkJUZjFqaWozbzlzVGJsQkdkR1RoU2czdjAxZG5KczNJaC14b0ZieTRHYnl6UlYwYWcyVHdWUkxUWk9HYUUxYk1xV0hscmVSc0tSMQ?oc=5",
+            "source": "Finanzen.net",
+            "published": "23.12., 21:16"
           }
         ]
       }
