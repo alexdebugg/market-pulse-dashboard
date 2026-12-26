@@ -1,8 +1,8 @@
 {
   "is_sample": false,
   "source": "Yahoo Finance Kursdaten + Google News RSS Kontext",
-  "generated_at_utc": "2026-12-26T10:48:25+00:00",
-  "generated_at_vienna": "26.12.2026, 11:48 Uhr",
+  "generated_at_utc": "2026-12-26T19:55:13+00:00",
+  "generated_at_vienna": "26.12.2026, 20:55 Uhr",
   "market_mood_internal": "risk-on",
   "assets": [
     {
@@ -411,16 +411,16 @@
             "published": "22.12., 00:00"
           },
           {
-            "title": "Nasdaq Emerging Markets Insurance Large Mid Cap NTR Index [Index] - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSWZ6Q2FXRkU2TkRsNXBrSnBlakxreXhSWWlvQmd1NHNPcU54dDV2Yi1obEc5eWNuaHBOamdtaDNxSEVvdkJYNWMtdTBXcGYwWHNmMHBYaGNCVzBld3ZGN1ZpazQxal80LXhDeXBJamFzTHd2cW0wakVqRTZfX3lDdUgtcUpaUkgzZ3Z6QzYyMFRuS0VnZXFvLXNYLVJDUk55Wi1MdVVyM09NcG1PRkVWLXFFcw?oc=5",
+            "title": "Nasdaq Developed Markets Consumer Staples Large Mid CapIndex [Index] - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRHhYRllpM2pJOFpQbEtFejZheHJGc3F6Znp6a0d1emZtWTloT3FvdFU0Um5rZUxiX2djT0M1Z3NGRmdkYV9MSV9lWlFWUWtnYmIzeE1EZUQtVU1sRzJ5bTJHUFBQSDh6cXhSTXlwbk5PZmdsa1Z1ajdsVldyNUdDUWd4b2plSXpTM1F0TlNoYUQyUl9qRFZNMXlwU0JTS0xqYWxCcDBGLVJPQmJkZy1SN0NLRXlFWmM?oc=5",
             "source": "boerse.de",
-            "published": "26.12., 06:12"
+            "published": "26.12., 05:20"
           },
           {
-            "title": "Nasdaq Emerging Markets Real Estate Large Mid Cap Index [Index] - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ0FSSTJLVkxyWTBwa29BYmI0NEk2UFhKV3N6bGY4N05TaE1yTFJ5RE5xWG4tYnBwRzBBV3FvUUxPTzdwYkFfeEVYT05zVC1OWUNsX2hqS1FvSWJaRHgyeS1CcUt0TUtmOUR2X0FqQS1BbG9pUzJRMmZQZEowaXAyc3NfM2xSdHdINEhhUUhMMTBhNHFWcG9JNzJodmd2SFVFcUZ5NVpqMGVyUzdyUF9tMQ?oc=5",
+            "title": "Nasdaq Emerging Markets Real Estate Index [Index] - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcHAwX0tDOVVvdmItRksyRlByMVBRajJxQ1R5MjEwOWo3SnZUbjBDRXpWUmNRenByUkV4TnJ6RmdBSldjWEZpQk44U0x5UG9IWHR1MzFwWG1wMHRQX3dwdkRoT09sTTljbFFub0t0VGxzZW0zNElGUkJ1VGRUdjhrb3NXQVNRYkM4aktfc3Y0QWRLQzZPMFZZaDVaQQ?oc=5",
             "source": "boerse.de",
-            "published": "26.12., 06:24"
+            "published": "26.12., 01:02"
           }
         ]
       }
@@ -818,14 +818,20 @@
         "bullets": [
           "Der Kurs ist leicht gestiegen: +0.33 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, China/EM, Geopolitik/Sicherheit.",
-          "Wichtigste gefundene Headlines: BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A3EE6Q | LU2469037274 - Finanzen.net | Emerging markets disappointed investors in 2026. Could these countries outperform in 2027? - TradingView."
+          "Wichtigste gefundene Headlines: BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A1421D | LU1305479401 - Finanzen.net | Man Funds plc - Man Global Emerging Markets Local Currency Rates I C Fonds - Finanzen.net."
         ],
         "headlines": [
           {
-            "title": "BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A3EE6Q | LU2469037274 - Finanzen.net",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORHBKRHpBRG1TaGFYNVZhNHpEUHZqTzYweTRoSUpncVZYbVd4Zy1uMF9VWjU2TFpCelVPQlpxaGdfc0hVMGV0UzJiOUt5R3BndjRoQzl1aWpDQW9HNExZa2lfaERjY3VoMlhhbWZrRUFWNENLYjM3bE16eVJRcGg0WXNpQQ?oc=5",
+            "title": "BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A1421D | LU1305479401 - Finanzen.net",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMEdhTFJmS2ZyYkxCd2hVa1VfVjFsRWNvTkJLdWhaOEZHWlFJWlg3cjQyNTdlNEpVdTVaMk5ReTF2N0RvZVRkM19tZzRJOThYR1FKcTJYOUVPNm9fc19XNHg3VklmS2lKLXMxSHNZTWZxVTA1XzJvMlhpeTlTM0ViSW95RQ?oc=5",
             "source": "Finanzen.net",
-            "published": "21.12., 00:00"
+            "published": "23.12., 00:00"
+          },
+          {
+            "title": "Man Funds plc - Man Global Emerging Markets Local Currency Rates I C Fonds - Finanzen.net",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUIwbnJ4eUVHcGJpc2ZTdmZGVmtGaERwRkFuRkhhSWktT2dVZFh2Snp5WHJrVm5NRmNTel9pSDVrY3BDOHhlVVVsc0lVRDlJWXE4UFBSMXp3YjBBYXRrMmZOQ1llMkVZbEF6ekJNbkh5OFpETEJLN2RJREJud3dWaGFhd1JSbTVsd21lVENjbHA3NlM3QnN1SEhqU29vaUZKRnMxYzNVMjRxMkZWcGs4?oc=5",
+            "source": "Finanzen.net",
+            "published": "23.12., 00:00"
           },
           {
             "title": "Emerging markets disappointed investors in 2026. Could these countries outperform in 2027? - TradingView",
@@ -838,12 +844,6 @@
             "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYTRkb2hRMGFFTzZGcU5NcU95Sy1XekwtcV9OUmgxN1VXWkkxWkVsT2FhaVV1eUNPZEo1d2tQZG5VZ0R5ejhZb2lCeEdZNWFrLWFDR0l5SXphZW8zcVhVZzBGSVAzYXBaMWVsVUdNYVpnbUdib1ladC01U3JOdUpQSDZlOU41cTBCZkktWnh2LXZaLURUc2EtQTl4ZTZFaXhhb1ZGVGU1R1RRTXU4WEc5RzRLem5nY1Z3bkFSVzBFTmpWMzVRaVZMSWN0QjEtZzZUeEU0STVn?oc=5",
             "source": "Handelsblatt",
             "published": "06.12., 09:00"
-          },
-          {
-            "title": "Schwellenländeraktien: Warum die Rally noch lange nicht vorbei sein muss - das investment",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORWhrYXBSQm40ZTRfTFZaRFVTdXZFM29UdXRZYXlzZUVOZ29QbDhMSUpJN2VkRTJxbjFVcXBCSC01di1UbkFXeTlCLUJuQ1FVZ0tjdDl4R2d2VnZzS0RUTnpra3liTWtIZXBoc3ZwNFFTMjFQUzRoakVnYmRFVWJ3dXlES2stVlJVSXBiY05nQklzRTFFSXFjV0IxV1ZkbENFdmlrRzVn?oc=5",
-            "source": "das investment",
-            "published": "09.11., 09:00"
           }
         ]
       }
@@ -1238,7 +1238,7 @@
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.48 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: Konjunktur.",
-          "Wichtigste gefundene Headlines: Aktueller RUSSELL.JUN27 Kurs | Micro E-mini Russell 2000 Jun 27 Future] Stand & Chart - eToro | Diese US-Small-Cap-Aktien sind jetzt attraktiv - Morningstar."
+          "Wichtigste gefundene Headlines: Aktueller RUSSELL.JUN27 Kurs | Micro E-mini Russell 2000 Jun 27 Future] Stand & Chart - eToro | Kelly Partners Secures $150m PGIM Facility to Refinance Debt and Fund Acquisitions - TradingView."
         ],
         "headlines": [
           {
@@ -1246,12 +1246,6 @@
             "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XY3hTY0tTRW00bUs0a09sRTlIU0x3QkRxTmx6cjVFNFlGcUFyTENlbjJzT2d0MTBUYUc2cFQ5UUtDRWpFT1c2d0xWbTJtVFVpdzF1c2pBV0tIdw?oc=5",
             "source": "eToro",
             "published": "25.12., 16:26"
-          },
-          {
-            "title": "Diese US-Small-Cap-Aktien sind jetzt attraktiv - Morningstar",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNXF1VURGVVhhSUhQWnc3NDlSUTVfU3BWb2hXd3pPN1Z5VWFGa2p4WV84cFd1WTlVaEFheEZ4eVhUVjBlVnBwdlBHTURVR2ptUGMzME5DeFNfR3lHVUhGTHRMVmIwU2ZXNFJUdlBlYW1XZ2M4aXJMTTlCWnNLbmxZc3FndTVMV1NXdmQ5cm9sdVQ?oc=5",
-            "source": "Morningstar",
-            "published": "06.07., 09:00"
           },
           {
             "title": "Kelly Partners Secures $150m PGIM Facility to Refinance Debt and Fund Acquisitions - TradingView",
@@ -1264,6 +1258,12 @@
             "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxa1ZQd01QR0k0TnVDN21vMDJZZ24ybkZSTk5TUFFUR0s2LVhFQWlWX3VIVEsyejM0R3g5cTRfSGEzM0FIUDJFTm4yOTZsT2VuY3dQd0t6VEFxekRrSXlTT1FuSVRrWDdkUFkzbG53WQ?oc=5",
             "source": "CEO Economy",
             "published": "01.12., 09:00"
+          },
+          {
+            "title": "ETF-Empfehlungen 2027 » Die besten ETFs für die Zukunft - Finanzwissen",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55QVNvMXFEY2JXTVE0WDZZUkhHYlEzUVRvdzdUb1FKOGhydC0wd2U0dW1CT25feUNjYzlnemJqMzBTb0RITy11bXBqa1lSTW93MDVF?oc=5",
+            "source": "Finanzwissen",
+            "published": "14.12., 09:00"
           }
         ]
       }
@@ -1658,20 +1658,14 @@
         "bullets": [
           "Der Kurs ist deutlich gestiegen: +1.21 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: KI/Tech.",
-          "Wichtigste gefundene Headlines: Gemini ignoriert deine Modellwahl: Das hilft zahlenden Nutzern - Notebookcheck | Alphabet Aktie: Anthropic-Paket ist rund 256 Milliarden wert - Börse Express."
+          "Wichtigste gefundene Headlines: Google One & YouTube Premium: Kostenloser Vorteil für Abonnenten; YT Premium Family jetzt in Google AI Ultra - GoogleWatchBlog | Revolgy, a Leading Google Cloud Partner, Is Acquired by Sela Cloud - OnVista."
         ],
         "headlines": [
           {
-            "title": "Gemini ignoriert deine Modellwahl: Das hilft zahlenden Nutzern - Notebookcheck",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObVhpWWJ3NHBNal9xN0tzT3NwVi1WbGNvNHpmQnJ1TlU1N2pNTXZvMTNJbzNQRTFJZ29jYkpPOU4zdVVHTXNOamZtWmQwN01takprZWpheHdkVGtmaVQyX200eHJGcFdqQXN4dVRzejkzcFdQakJ6SmZjYzU1VkF3N0lsY2ZyQVFld216bkVJbGU2Y3U5ZWRiTDNvTXcyT2xlYmpaaUtlV0ZrZw?oc=5",
-            "source": "Notebookcheck",
-            "published": "26.12., 08:32"
-          },
-          {
-            "title": "Alphabet Aktie: Anthropic-Paket ist rund 256 Milliarden wert - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM3dCN1h4UDdaU0cyX1oydTBsbWtGa2U0eXNURjhfUzVad2Utb2RidG9HNUtjbFBQMFoxZ0FmSlVOeS01YTNPRUgzXzFLNEZrSW9USmplNjRzTmNsYTJsUzRtQnVDOUp2UlJzTU52VFBNVmVGRzZCSERxRzJMSlREMWtCWExRMzhSVFE0ellKdzJVRXUtbFY2bjlndEVFMmJ3Vmd2MVRkRFIzUE5IcEZjVw?oc=5",
-            "source": "Börse Express",
-            "published": "26.12., 04:10"
+            "title": "Google One & YouTube Premium: Kostenloser Vorteil für Abonnenten; YT Premium Family jetzt in Google AI Ultra - GoogleWatchBlog",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WeUVuUEtMUHFWb1Nxb1ZCdzVZYUNQNUYtY3JiSndiV1JGdlMzejBFMXdyaHFZRkNDUmdwZ2dpNnk4bmU4T2lKcWdudDV1SkdobVHSAeQBQVVfeXFMUFNMbjl0UDU2ejJBOGFpd1prTW9jTGJWTTdZeG9nU3VHTVhmLUhfN0o3cWJTMlo5U0l0TXVNSmFaNWRBMEs3c2RVLTBQeGhRYUdBR0t0cmpWcVZvS292RTdKOTZzTmRvY0lXTGJEcVRTalAxUDNsRi1SeXg3WnlLeXZRQXpmQTVhckNwSUVyQW5JQ050M2ZHeTJ3SU55NXV3SUNtdXkwOWRsN0lTQkw3QlFET2s3c2pNcDdmZXhmOVVjYlF0WUhqVGtibElPQjhhSkttdkM5ekZxNzkzZDJXYS1tVWxX?oc=5",
+            "source": "GoogleWatchBlog",
+            "published": "26.12., 19:00"
           },
           {
             "title": "Revolgy, a Leading Google Cloud Partner, Is Acquired by Sela Cloud - OnVista",
@@ -1684,6 +1678,12 @@
             "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTmx6bnJSQlpFemZVaXVUdmMyNzNkSzlCY0haSTA3eDZURjkwTkU2V3RpeHV6bGhqTlA4MG0zakttOE5SdFlYeVpCbzY0TV80cWpoV1BzZUR6SjZIcmpuSnl6NDJVTUgxbXhwdVFYdHBFQVJrOGQ3ZTNuSXhFNnBBTW5QTm1rWDhvMFhZcm9QOEdGYlpsbUE?oc=5",
             "source": "BornCity",
             "published": "23.12., 16:02"
+          },
+          {
+            "title": "Alphabet Aktie: Anthropic-Paket ist rund 256 Milliarden wert - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM3dCN1h4UDdaU0cyX1oydTBsbWtGa2U0eXNURjhfUzVad2Utb2RidG9HNUtjbFBQMFoxZ0FmSlVOeS01YTNPRUgzXzFLNEZrSW9USmplNjRzTmNsYTJsUzRtQnVDOUp2UlJzTU52VFBNVmVGRzZCSERxRzJMSlREMWtCWExRMzhSVFE0ellKdzJVRXUtbFY2bjlndEVFMmJ3Vmd2MVRkRFIzUE5IcEZjVw?oc=5",
+            "source": "Börse Express",
+            "published": "26.12., 04:10"
           }
         ]
       }
@@ -2070,23 +2070,24 @@
       ],
       "explanation": {
         "direction": "gestiegen",
-        "confidence": "niedrig",
-        "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
+        "confidence": "mittel",
+        "summary": "Plausibler Nachrichtenbezug: Der Kurs ist gestiegen und die gefundenen Schlagzeilen enthalten überwiegend positiv wirkende Formulierungen. Die Quellen passen damit zur Richtung, beweisen aber keine Kausalität.",
         "themes": [
           "Zinsen/Fed",
-          "US-Dollar"
+          "US-Dollar",
+          "Gewinne/Analysten"
         ],
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.78 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar.",
-          "Wichtigste gefundene Headlines: Gold: UBS rückt nicht von 5.000 Dollar ab - Börse Express | Goldpreis Prognose: Worauf Anleger nach dem Preissturz 2027 achten sollten - Manager Magazin."
+          "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, Gewinne/Analysten.",
+          "Wichtigste gefundene Headlines: Gold: Analysten trauen ihm die Erholung zu - Börse Express | Goldpreis Prognose: Worauf Anleger nach dem Preissturz 2027 achten sollten - Manager Magazin."
         ],
         "headlines": [
           {
-            "title": "Gold: UBS rückt nicht von 5.000 Dollar ab - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX3JZUDRFRjJHZE84UWNjaDVpMHpweF9yU3B6SVN0WEtueWh6QlFqM3RjZ0tIMExEbll4cnBsV191TFdCa3lDS1ViOVI1b2ZLX3dpMk00Z195aG9pZHpOWWxRQUh0X3ZNd3o0bG4zRGc3emotLTI3RHd4UnRpN0tXNGtkOU5feThrSDJ4eXo1Y2ZUYUo5eW9R?oc=5",
+            "title": "Gold: Analysten trauen ihm die Erholung zu - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMXgteXBuNWRrbUNVV2Y4ZUZNOHRKSDhILXpqNHRKRjI5UUgzMU84SHlWZWc2eng5czJ5R0ctR1RYbzlVTFVJUDRXUDU0UVFESDVSY1FsRlN0UFhWclpnQnlpN19zQTdsMUFlTDRDYldsRkphUl9WTTNGdVVPQjFJWTFfbDUyR0MtTEpKNzNqclowaVFWQjk4SA?oc=5",
             "source": "Börse Express",
-            "published": "26.12., 05:20"
+            "published": "26.12., 19:14"
           },
           {
             "title": "Goldpreis Prognose: Worauf Anleger nach dem Preissturz 2027 achten sollten - Manager Magazin",
@@ -2095,10 +2096,10 @@
             "published": "23.12., 09:52"
           },
           {
-            "title": "Gold unter 4.000 Dollar: Lohnt sich der SPDR Gold ETF noch? - aktien.news",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQkp5OGhnVm93OWt2c3FPdjRBdVU5bHBlM2RaYi1DcktDTXNkVm0yNllVYTJGOVRLaTJMTU9nWXU0MGZTRm5kbTYxUGRha1JRT29IV2tiVHdzcE03Ym5nYUNyYTRJV3RKd2o1bWMwODNaYWhlXy1zZ2FabDZydmpiLVpuakFKVlE?oc=5",
-            "source": "aktien.news",
-            "published": "26.12., 08:30"
+            "title": "Goldminen-Aktien 2027: Unze im Boden ab 680 Dollar - AktienCheck.de",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42bHo1Sk1wbWtHM1hnRmFkRHhUczJrbWtqNHpfNzRDa1ViamtxeXBIVUZaalkybXVqZkdtT0tLVTNnU05zbE1DYkdzSzQ5Q092MEZvT20xU3dxWUFFMWY3a1Y3MVlqSUxOVmtaOTlkR19VcVB2WUp5dDlVVGkya3c?oc=5",
+            "source": "AktienCheck.de",
+            "published": "26.12., 19:11"
           },
           {
             "title": "Goldpreis Prognose 2027: Experte sieht Fundamentaldaten trotz Zinserhöhungen der Fed intakt - Finanzen.net",
