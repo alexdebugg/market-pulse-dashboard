@@ -1,8 +1,8 @@
 {
   "is_sample": false,
   "source": "Yahoo Finance Kursdaten + Google News RSS Kontext",
-  "generated_at_utc": "2026-12-25T21:05:36+00:00",
-  "generated_at_vienna": "25.12.2026, 22:05 Uhr",
+  "generated_at_utc": "2026-12-26T10:48:25+00:00",
+  "generated_at_vienna": "26.12.2026, 11:48 Uhr",
   "market_mood_internal": "risk-on",
   "assets": [
     {
@@ -390,20 +390,19 @@
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
-          "Zinsen/Fed",
           "China/EM"
         ],
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.74 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: Zinsen/Fed, China/EM.",
-          "Wichtigste gefundene Headlines: Nasdaq Emerging Markets Insurance Large Mid Cap Index [Index] - boerse.de | Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net."
+          "Gefundene Nachrichten-Themen: China/EM.",
+          "Wichtigste gefundene Headlines: Nasdaq Emerging Markets Consumer Products and Services Large Mid Cap NTR Index [Index] - boerse.de | Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net."
         ],
         "headlines": [
           {
-            "title": "Nasdaq Emerging Markets Insurance Large Mid Cap Index [Index] - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWVl2Q3VFQ05tbzFfdlJqTGQ3NUI1WlUzd2JFLXBuQ0lBUmM1dnR0SlpfaHdQMVIyM2p4dVRiUFNQby1XZ3NoMWZUUWd0Tk5ieFhCbndaYVRuMGM2S1BraGZmdXpmbmlBMUNFQmU4cGY5V3c0RFBMRjlmeldPdU1sSzN5ZkFWT0ZWX0hka3hnOTBBVm83NlFHU3hsdy01YTdxejZVSEV4eDVFVVk?oc=5",
+            "title": "Nasdaq Emerging Markets Consumer Products and Services Large Mid Cap NTR Index [Index] - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORThFc0xUcE1nWTAwTTl6VjVBbmo0c2ozUE1ubGlkX3NLVzZYZm9XWkNxNW1pV1NKcmgwNzRHT1FPX212eDZWX1dSdHpBamlZbGdsNFdJUlhZOHdGYUYtTnJpYW0xQ1hEeVJyWGVMOUw0aWhZUkxPQW9JUk9IVFQ5MUxiU0RqNzJNdmhLTHQ0OTZqSk1mRklkdkdmYW1pcmVoOF9ISmdrU2VCb09jQUFWNmhWNmFCb3p5ckRnTUQyWmJ0M3FUR2Y3Tjh3?oc=5",
             "source": "boerse.de",
-            "published": "25.12., 10:30"
+            "published": "26.12., 09:44"
           },
           {
             "title": "Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net",
@@ -412,16 +411,16 @@
             "published": "22.12., 00:00"
           },
           {
-            "title": "Ausstehende Stammaktien gesamt von BlackRock Credit Strategies Fund Class U Shares – NASDAQ:CRDUX - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOHpYWTRpcWVfWFJNMXpIMjd1bG5vZ0V6cXdkM21GNnZXTi04M3hvYURFX2g4c1lFNm5xaUNUMEVQXzdlUldRSHZPbGhkeW5xYjQzenFyMW56M253MDZOUENMejZ5X0c5aTNUZVA3MkszUllXRzdFVk41ekZsdWs4R2ZTMXdzOWpiek5MZ1Zzd0UyNE5fbkNGUldEbEpyeFB1UGMza3A5czZrZw?oc=5",
-            "source": "TradingView",
-            "published": "25.12., 06:52"
+            "title": "Nasdaq Emerging Markets Insurance Large Mid Cap NTR Index [Index] - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSWZ6Q2FXRkU2TkRsNXBrSnBlakxreXhSWWlvQmd1NHNPcU54dDV2Yi1obEc5eWNuaHBOamdtaDNxSEVvdkJYNWMtdTBXcGYwWHNmMHBYaGNCVzBld3ZGN1ZpazQxal80LXhDeXBJamFzTHd2cW0wakVqRTZfX3lDdUgtcUpaUkgzZ3Z6QzYyMFRuS0VnZXFvLXNYLVJDUk55Wi1MdVVyM09NcG1PRkVWLXFFcw?oc=5",
+            "source": "boerse.de",
+            "published": "26.12., 06:12"
           },
           {
-            "title": "Nasdaq Emerging Markets Consumer Discretionary Large Mid Cap Index [Index] - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORzBOSEFQdTZsdVBIQ2ppdlI0ZE4zYnZuYW51NnVwX0Vvajd4blFkM3pIeGpCdGNTU0UyaXRueC1HeGNHSXpyeFdhQ3RoRGsxUjBxOVZYaWFTTHMxWVo3WHlQTDhYWXVNN0dHeFczT3o0ekViN1BQQ01yWFZKaFlfM1c5cl82YmQ2dENBa09ZTE9QTjVybHBUOWQyU2ZDNWJJRWp6cEU2dzdiUjFEN1J5aUpYZzZkRE1DNlE?oc=5",
+            "title": "Nasdaq Emerging Markets Real Estate Large Mid Cap Index [Index] - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ0FSSTJLVkxyWTBwa29BYmI0NEk2UFhKV3N6bGY4N05TaE1yTFJ5RE5xWG4tYnBwRzBBV3FvUUxPTzdwYkFfeEVYT05zVC1OWUNsX2hqS1FvSWJaRHgyeS1CcUt0TUtmOUR2X0FqQS1BbG9pUzJRMmZQZEowaXAyc3NfM2xSdHdINEhhUUhMMTBhNHFWcG9JNzJodmd2SFVFcUZ5NVpqMGVyUzdyUF9tMQ?oc=5",
             "source": "boerse.de",
-            "published": "25.12., 11:38"
+            "published": "26.12., 06:24"
           }
         ]
       }
@@ -841,10 +840,10 @@
             "published": "06.12., 09:00"
           },
           {
-            "title": "Emerging Markets: Schlechte Nachrichten, gute Einstiegschancen? - e-fundresearch.com",
-            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQY3Nnb01ZWm1lX3dTNW5aS1Y0M0VVME4tSzc4M3FaaHJjRzBmZDJzSDQ1LTBVeWZTcG1wZjBYZWpadlJBa3Nnaks1WFdDSWNPaXJfWUlfWkcwbklfdnctdWRMcnk3LU1GRzU0WUZ6UDhUZXp5MmNia1VLTllCSXoyYlhKMEI2amZQeXptVjFPb21nU3R5Y0ZXeURZZml5VVRCWkpjWTY4Z2ZlbmpLR3g5eUNQT0JuVzVrOHdnQ1V1bTgza0pNWFpEMGJCODhzZGs?oc=5",
-            "source": "e-fundresearch.com",
-            "published": "09.04., 09:00"
+            "title": "Schwellenländeraktien: Warum die Rally noch lange nicht vorbei sein muss - das investment",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORWhrYXBSQm40ZTRfTFZaRFVTdXZFM29UdXRZYXlzZUVOZ29QbDhMSUpJN2VkRTJxbjFVcXBCSC01di1UbkFXeTlCLUJuQ1FVZ0tjdDl4R2d2VnZzS0RUTnpra3liTWtIZXBoc3ZwNFFTMjFQUzRoakVnYmRFVWJ3dXlES2stVlJVSXBiY05nQklzRTFFSXFjV0IxV1ZkbENFdmlrRzVn?oc=5",
+            "source": "das investment",
+            "published": "09.11., 09:00"
           }
         ]
       }
@@ -1654,31 +1653,30 @@
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
-          "KI/Tech",
-          "Geopolitik/Sicherheit"
+          "KI/Tech"
         ],
         "bullets": [
           "Der Kurs ist deutlich gestiegen: +1.21 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: KI/Tech, Geopolitik/Sicherheit.",
-          "Wichtigste gefundene Headlines: Google löscht Blogbeitrag: „Weit weniger Klicks“ durch KI - it-daily.net | Warum Google Fotos deinen Speicher so schnell füllt – und welcher Schalter das ändert - t3n."
+          "Gefundene Nachrichten-Themen: KI/Tech.",
+          "Wichtigste gefundene Headlines: Gemini ignoriert deine Modellwahl: Das hilft zahlenden Nutzern - Notebookcheck | Alphabet Aktie: Anthropic-Paket ist rund 256 Milliarden wert - Börse Express."
         ],
         "headlines": [
           {
-            "title": "Google löscht Blogbeitrag: „Weit weniger Klicks“ durch KI - it-daily.net",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OZm9Eckpqb0hnWE5tT3hhVnI5cGZFVV95TWtEOWRBYXhrSDItbl9zU0g2UVRxSURGS2JvTXhwUVl3UGhERGxRQ2ktNUs1aFJia2lOeFJQU0JoR0Jzcmx0c3NkRmZfVWVTVVFFLVNR?oc=5",
-            "source": "it-daily.net",
-            "published": "25.12., 10:01"
+            "title": "Gemini ignoriert deine Modellwahl: Das hilft zahlenden Nutzern - Notebookcheck",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObVhpWWJ3NHBNal9xN0tzT3NwVi1WbGNvNHpmQnJ1TlU1N2pNTXZvMTNJbzNQRTFJZ29jYkpPOU4zdVVHTXNOamZtWmQwN01takprZWpheHdkVGtmaVQyX200eHJGcFdqQXN4dVRzejkzcFdQakJ6SmZjYzU1VkF3N0lsY2ZyQVFld216bkVJbGU2Y3U5ZWRiTDNvTXcyT2xlYmpaaUtlV0ZrZw?oc=5",
+            "source": "Notebookcheck",
+            "published": "26.12., 08:32"
           },
           {
-            "title": "Warum Google Fotos deinen Speicher so schnell füllt – und welcher Schalter das ändert - t3n",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JakhYeW42bmJtd1FUR0hXN2szdU83WlVMdXI1N2hkNnFoRTVnU1dFVldUUE93aENodmFUT043TzZqbkp1WHhUX1RVbDRNVl9ET200Q3o2R0pEOVBqbk1tSlpLaGczUnJJ?oc=5",
-            "source": "t3n",
-            "published": "25.12., 07:20"
+            "title": "Alphabet Aktie: Anthropic-Paket ist rund 256 Milliarden wert - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM3dCN1h4UDdaU0cyX1oydTBsbWtGa2U0eXNURjhfUzVad2Utb2RidG9HNUtjbFBQMFoxZ0FmSlVOeS01YTNPRUgzXzFLNEZrSW9USmplNjRzTmNsYTJsUzRtQnVDOUp2UlJzTU52VFBNVmVGRzZCSERxRzJMSlREMWtCWExRMzhSVFE0ellKdzJVRXUtbFY2bjlndEVFMmJ3Vmd2MVRkRFIzUE5IcEZjVw?oc=5",
+            "source": "Börse Express",
+            "published": "26.12., 04:10"
           },
           {
-            "title": "Revolgy, a Leading Google Cloud Partner, Is Acquired by Sela Cloud - Onvista",
+            "title": "Revolgy, a Leading Google Cloud Partner, Is Acquired by Sela Cloud - OnVista",
             "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVy1tUnVUbEplTmI2MVRxQm1HRTF1cGhPR0tzTDlabGFhMl93bldEbmhtSTRHeFBfMUg4V0tVY1Uxd2gzWlFQcnJ0S2Y5ZURvNFlxQ2J0TTR1eGRyQjlIT0N3V0FlOWNkaWVreWhaalBTV3Q3Z2tNZ2JDa2l6SUtLaXFWODBTM3RvMVJURVZMQ1hKbUhPaUVXSkkwVG5qTkZ3d0JIN2ljdzJRS0lWMmFtV1hDVjNuWms?oc=5",
-            "source": "Onvista",
+            "source": "OnVista",
             "published": "22.12., 10:54"
           },
           {
@@ -2081,20 +2079,14 @@
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.78 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar.",
-          "Wichtigste gefundene Headlines: Gold: Markt setzt auf die nächste Zinserhöhung - Börse Express | Goldpreis auf Talfahrt: Banken sehen 2027 wieder 4.500 Dollar - Investor-Verlag."
+          "Wichtigste gefundene Headlines: Gold: UBS rückt nicht von 5.000 Dollar ab - Börse Express | Goldpreis Prognose: Worauf Anleger nach dem Preissturz 2027 achten sollten - Manager Magazin."
         ],
         "headlines": [
           {
-            "title": "Gold: Markt setzt auf die nächste Zinserhöhung - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUXFVNTRPTHpVRmp2d3A2elZQYjJnZUhYazhDWkJLTXlfR3BBOWlFRWVDbXp5ekJnNFdaSHlvc251cU9pMXctZl9LWVJMYUNQR0dCcEtVcDdTb29yNlU1OVBjR1FZc3F6akNIRlpOS2x4bV82SVZpVDEzNFJsTmlWS2Zwby1HLXlNcEhlUmlvVjIyeTVSaEk0akxjdUI1anZV?oc=5",
+            "title": "Gold: UBS rückt nicht von 5.000 Dollar ab - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX3JZUDRFRjJHZE84UWNjaDVpMHpweF9yU3B6SVN0WEtueWh6QlFqM3RjZ0tIMExEbll4cnBsV191TFdCa3lDS1ViOVI1b2ZLX3dpMk00Z195aG9pZHpOWWxRQUh0X3ZNd3o0bG4zRGc3emotLTI3RHd4UnRpN0tXNGtkOU5feThrSDJ4eXo1Y2ZUYUo5eW9R?oc=5",
             "source": "Börse Express",
-            "published": "25.12., 17:43"
-          },
-          {
-            "title": "Goldpreis auf Talfahrt: Banken sehen 2027 wieder 4.500 Dollar - Investor-Verlag",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOHc4RXJ6Q0l5ckU5STIwVWIzekpBRm1WT1ByNXZUNWVUc012WWlVZUhqdUhIRGVsandlQlMzS2JYUEhyYnhWLW91UGZ4b1RwTGFVSnUxZUFFb0x2OUVvLTZqd1VTNWd6LUcya0Z3NklYb0tKMTdkZWlsd3lhSUF6OXBzWTRTLWF5VGdzUHRCX3JueWYxd2t6QV92VmlFWEMzV0JHcWRsUURPcHpQU0RMUUVhOUJzdk5oRmlN?oc=5",
-            "source": "Investor-Verlag",
-            "published": "25.12., 14:06"
+            "published": "26.12., 05:20"
           },
           {
             "title": "Goldpreis Prognose: Worauf Anleger nach dem Preissturz 2027 achten sollten - Manager Magazin",
@@ -2103,10 +2095,16 @@
             "published": "23.12., 09:52"
           },
           {
-            "title": "Gold schließt höher, da Dollar und Ölpreise weiter nachgeben - aktien.news",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVUhldHJpem1JNWRlS05waXZScWJkMmhybXZaQXdmTVVqRnVUWjFRVVpZRGRhaW83QVphY09vcWRSU2NPalM0OHg0NjdoaThNcGtubkxsQmtUODBubHk3Wi0zbmw0TkFaeElzQUFPZEptV0ZpMHV4Tmtncl9ETzB5cVF4b1dWZnFLTEVuLQ?oc=5",
+            "title": "Gold unter 4.000 Dollar: Lohnt sich der SPDR Gold ETF noch? - aktien.news",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQkp5OGhnVm93OWt2c3FPdjRBdVU5bHBlM2RaYi1DcktDTXNkVm0yNllVYTJGOVRLaTJMTU9nWXU0MGZTRm5kbTYxUGRha1JRT29IV2tiVHdzcE03Ym5nYUNyYTRJV3RKd2o1bWMwODNaYWhlXy1zZ2FabDZydmpiLVpuakFKVlE?oc=5",
             "source": "aktien.news",
-            "published": "25.12., 15:30"
+            "published": "26.12., 08:30"
+          },
+          {
+            "title": "Goldpreis Prognose 2027: Experte sieht Fundamentaldaten trotz Zinserhöhungen der Fed intakt - Finanzen.net",
+            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZnFZU0dwWGh5S1dUOEhPcEZjREM2aGhiM1A4NllZMkNJQXJwQk9seWpIUjdxMUxfdVlGQWhLV0VoaE9KelFMZFprQVhpVXlWUVEwdGJHakRDWUlsNHlxdjl1R3NPeWlQWTlkbjVSTnppNExrclpmWGVubjBLbGhCRUQzOXJzdGoyN00tTUpsREh3QjhmMEhHRXZrUE5JbVNrWkJUZjFqaWozbzlzVGJsQkdkR1RoU2czdjAxZG5KczNJaC14b0ZieTRHYnl6UlYwYWcyVHdWUkxUWk9HYUUxYk1xV0hscmVSc0tSMQ?oc=5",
+            "source": "Finanzen.net",
+            "published": "23.12., 21:16"
           }
         ]
       }
