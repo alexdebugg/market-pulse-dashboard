@@ -1,8 +1,8 @@
 {
   "is_sample": false,
   "source": "Yahoo Finance Kursdaten + Google News RSS Kontext",
-  "generated_at_utc": "2026-12-26T19:55:13+00:00",
-  "generated_at_vienna": "26.12.2026, 20:55 Uhr",
+  "generated_at_utc": "2026-12-27T10:56:40+00:00",
+  "generated_at_vienna": "27.12.2026, 11:56 Uhr",
   "market_mood_internal": "risk-on",
   "assets": [
     {
@@ -390,19 +390,20 @@
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
+          "Zinsen/Fed",
           "China/EM"
         ],
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.74 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: China/EM.",
-          "Wichtigste gefundene Headlines: Nasdaq Emerging Markets Consumer Products and Services Large Mid Cap NTR Index [Index] - boerse.de | Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net."
+          "Gefundene Nachrichten-Themen: Zinsen/Fed, China/EM.",
+          "Wichtigste gefundene Headlines: Ingles Markets, Incorporated Marktkapitalisierung – NASDAQ:IMKTA - TradingView | Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net."
         ],
         "headlines": [
           {
-            "title": "Nasdaq Emerging Markets Consumer Products and Services Large Mid Cap NTR Index [Index] - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORThFc0xUcE1nWTAwTTl6VjVBbmo0c2ozUE1ubGlkX3NLVzZYZm9XWkNxNW1pV1NKcmgwNzRHT1FPX212eDZWX1dSdHpBamlZbGdsNFdJUlhZOHdGYUYtTnJpYW0xQ1hEeVJyWGVMOUw0aWhZUkxPQW9JUk9IVFQ5MUxiU0RqNzJNdmhLTHQ0OTZqSk1mRklkdkdmYW1pcmVoOF9ISmdrU2VCb09jQUFWNmhWNmFCb3p5ckRnTUQyWmJ0M3FUR2Y3Tjh3?oc=5",
-            "source": "boerse.de",
-            "published": "26.12., 09:44"
+            "title": "Ingles Markets, Incorporated Marktkapitalisierung – NASDAQ:IMKTA - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15WnFPVkRaRzFtNGFxWTF5TGhiemJLQzVTZWtPWFpxVndLdzlxMHdRMlJEZHFSbHNFcEM1dGNKM3ZfUmc0Tkt1ZjY5YXEtRTJqWmZKV01sV19HaHI1VnVOaUdSLUJZYV91MmxhMTNERUs2alpFUUFkN3Zn?oc=5",
+            "source": "TradingView",
+            "published": "26.12., 22:25"
           },
           {
             "title": "Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net",
@@ -411,16 +412,16 @@
             "published": "22.12., 00:00"
           },
           {
-            "title": "Nasdaq Developed Markets Consumer Staples Large Mid CapIndex [Index] - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRHhYRllpM2pJOFpQbEtFejZheHJGc3F6Znp6a0d1emZtWTloT3FvdFU0Um5rZUxiX2djT0M1Z3NGRmdkYV9MSV9lWlFWUWtnYmIzeE1EZUQtVU1sRzJ5bTJHUFBQSDh6cXhSTXlwbk5PZmdsa1Z1ajdsVldyNUdDUWd4b2plSXpTM1F0TlNoYUQyUl9qRFZNMXlwU0JTS0xqYWxCcDBGLVJPQmJkZy1SN0NLRXlFWmM?oc=5",
+            "title": "Nasdaq Emerging Markets Consumer Products and Services Large Mid Cap NTR Index [Index] - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORThFc0xUcE1nWTAwTTl6VjVBbmo0c2ozUE1ubGlkX3NLVzZYZm9XWkNxNW1pV1NKcmgwNzRHT1FPX212eDZWX1dSdHpBamlZbGdsNFdJUlhZOHdGYUYtTnJpYW0xQ1hEeVJyWGVMOUw0aWhZUkxPQW9JUk9IVFQ5MUxiU0RqNzJNdmhLTHQ0OTZqSk1mRklkdkdmYW1pcmVoOF9ISmdrU2VCb09jQUFWNmhWNmFCb3p5ckRnTUQyWmJ0M3FUR2Y3Tjh3?oc=5",
             "source": "boerse.de",
-            "published": "26.12., 05:20"
+            "published": "26.12., 09:44"
           },
           {
-            "title": "Nasdaq Emerging Markets Real Estate Index [Index] - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcHAwX0tDOVVvdmItRksyRlByMVBRajJxQ1R5MjEwOWo3SnZUbjBDRXpWUmNRenByUkV4TnJ6RmdBSldjWEZpQk44U0x5UG9IWHR1MzFwWG1wMHRQX3dwdkRoT09sTTljbFFub0t0VGxzZW0zNElGUkJ1VGRUdjhrb3NXQVNRYkM4aktfc3Y0QWRLQzZPMFZZaDVaQQ?oc=5",
+            "title": "Nasdaq Emerging Markets Real Estate Large Mid Cap Index [Index] - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ0FSSTJLVkxyWTBwa29BYmI0NEk2UFhKV3N6bGY4N05TaE1yTFJ5RE5xWG4tYnBwRzBBV3FvUUxPTzdwYkFfeEVYT05zVC1OWUNsX2hqS1FvSWJaRHgyeS1CcUt0TUtmOUR2X0FqQS1BbG9pUzJRMmZQZEowaXAyc3NfM2xSdHdINEhhUUhMMTBhNHFWcG9JNzJodmd2SFVFcUZ5NVpqMGVyUzdyUF9tMQ?oc=5",
             "source": "boerse.de",
-            "published": "26.12., 01:02"
+            "published": "26.12., 06:24"
           }
         ]
       }
@@ -1658,19 +1659,19 @@
         "bullets": [
           "Der Kurs ist deutlich gestiegen: +1.21 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: KI/Tech.",
-          "Wichtigste gefundene Headlines: Google One & YouTube Premium: Kostenloser Vorteil für Abonnenten; YT Premium Family jetzt in Google AI Ultra - GoogleWatchBlog | Revolgy, a Leading Google Cloud Partner, Is Acquired by Sela Cloud - OnVista."
+          "Wichtigste gefundene Headlines: Google AI Pro vs ChatGPT Plus vs Claude Pro, Preise für 2027 - Pasquale Pillitteri | Revolgy, a Leading Google Cloud Partner, Is Acquired by Sela Cloud - Onvista."
         ],
         "headlines": [
           {
-            "title": "Google One & YouTube Premium: Kostenloser Vorteil für Abonnenten; YT Premium Family jetzt in Google AI Ultra - GoogleWatchBlog",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WeUVuUEtMUHFWb1Nxb1ZCdzVZYUNQNUYtY3JiSndiV1JGdlMzejBFMXdyaHFZRkNDUmdwZ2dpNnk4bmU4T2lKcWdudDV1SkdobVHSAeQBQVVfeXFMUFNMbjl0UDU2ejJBOGFpd1prTW9jTGJWTTdZeG9nU3VHTVhmLUhfN0o3cWJTMlo5U0l0TXVNSmFaNWRBMEs3c2RVLTBQeGhRYUdBR0t0cmpWcVZvS292RTdKOTZzTmRvY0lXTGJEcVRTalAxUDNsRi1SeXg3WnlLeXZRQXpmQTVhckNwSUVyQW5JQ050M2ZHeTJ3SU55NXV3SUNtdXkwOWRsN0lTQkw3QlFET2s3c2pNcDdmZXhmOVVjYlF0WUhqVGtibElPQjhhSkttdkM5ekZxNzkzZDJXYS1tVWxX?oc=5",
-            "source": "GoogleWatchBlog",
-            "published": "26.12., 19:00"
+            "title": "Google AI Pro vs ChatGPT Plus vs Claude Pro, Preise für 2027 - Pasquale Pillitteri",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR1JqRXNXeHA4VEdteWNlUGdZNUFQaElUTl92YXVrM1JrSUt0NDZHTnlMa0M4T0w5WXRrTmxTd3ljblNQcUpyeDE2N0FEa0daYmsxTDVPaks2Y01EckliTXJqR1JMNHFVRDBWcVBxcldBM3dRMm9TNTc2MG5VU2pRVG5TeHRiMm9DRmVnWGxGRW1VbmEzYjhnQnpjTTVQOHpZ?oc=5",
+            "source": "Pasquale Pillitteri",
+            "published": "26.12., 23:28"
           },
           {
-            "title": "Revolgy, a Leading Google Cloud Partner, Is Acquired by Sela Cloud - OnVista",
+            "title": "Revolgy, a Leading Google Cloud Partner, Is Acquired by Sela Cloud - Onvista",
             "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVy1tUnVUbEplTmI2MVRxQm1HRTF1cGhPR0tzTDlabGFhMl93bldEbmhtSTRHeFBfMUg4V0tVY1Uxd2gzWlFQcnJ0S2Y5ZURvNFlxQ2J0TTR1eGRyQjlIT0N3V0FlOWNkaWVreWhaalBTV3Q3Z2tNZ2JDa2l6SUtLaXFWODBTM3RvMVJURVZMQ1hKbUhPaUVXSkkwVG5qTkZ3d0JIN2ljdzJRS0lWMmFtV1hDVjNuWms?oc=5",
-            "source": "OnVista",
+            "source": "Onvista",
             "published": "22.12., 10:54"
           },
           {
@@ -1680,10 +1681,10 @@
             "published": "23.12., 16:02"
           },
           {
-            "title": "Alphabet Aktie: Anthropic-Paket ist rund 256 Milliarden wert - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM3dCN1h4UDdaU0cyX1oydTBsbWtGa2U0eXNURjhfUzVad2Utb2RidG9HNUtjbFBQMFoxZ0FmSlVOeS01YTNPRUgzXzFLNEZrSW9USmplNjRzTmNsYTJsUzRtQnVDOUp2UlJzTU52VFBNVmVGRzZCSERxRzJMSlREMWtCWExRMzhSVFE0ellKdzJVRXUtbFY2bjlndEVFMmJ3Vmd2MVRkRFIzUE5IcEZjVw?oc=5",
-            "source": "Börse Express",
-            "published": "26.12., 04:10"
+            "title": "Google One & YouTube Premium: Kostenloser Vorteil für Abonnenten; YT Premium Family jetzt in Google AI Ultra - GoogleWatchBlog",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObl8walBLY25ZZUZtay1ZcWNLdWd6emgxdjFuQnpQU1owTEE0dDA3dS0yOGQ0ZmJZMzhuUGZFVW1GOFF4TFBtMmVrWS1NckwxTllHV2thbVFCRWQtM0xpdVJnWVNSekFfWUVyVFlNRUpCTGZvdXR5QkNpNkRFRm9SY20tSGU3WGIwam9NdHNoclFBWFBTWThSTEdIbWxqaTBTbXZ3X2ZQZHRCbjZrMi1NRmI0QUhzRWl6LWhNZTB3S0d5eDkwUmVkaVRDMHdERjV1aURQMkllT0h0RFptak9z0gHkAUFVX3lxTFBTTG45dFA1NnoyQThhaXdaa01vY0xiVk03WXhvZ1N1R01YZi1IXzdKN3FiUzJaOVNJdE11TUphWjVkQTBLN3NkVS0wUHhoUWFHQUdLdHJqVnFWb0tvdkU3Sjk2c05kb2NJV0xiRHFUU2pQMV…",
+            "source": "GoogleWatchBlog",
+            "published": "26.12., 19:00"
           }
         ]
       }
@@ -1696,16 +1697,16 @@
       "description": "Goldpreis, primär über Gold-Future, fallback XAU/USD",
       "price_decimals": 2,
       "last_date": "2026-12-24",
-      "last_close": 3646.699951171875,
+      "last_close": 3651.5,
       "previous_close": 3618.60009765625,
-      "change_abs": 28.1,
-      "change_pct": 0.78,
-      "change_5d_pct": -2.35,
-      "change_1m_pct": 2.38,
-      "change_3m_pct": -15.61,
+      "change_abs": 32.9,
+      "change_pct": 0.91,
+      "change_5d_pct": -2.23,
+      "change_1m_pct": 2.52,
+      "change_3m_pct": -15.5,
       "change_1y_pct": null,
-      "ytd_pct": -16.0,
-      "volatility_30d_pct": 30.24,
+      "ytd_pct": -15.89,
+      "volatility_30d_pct": 30.28,
       "sparkline": [
         {
           "date": "2026-08-19",
@@ -2065,7 +2066,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 3646.699951171875
+          "close": 3651.5
         }
       ],
       "explanation": {
@@ -2074,38 +2075,39 @@
         "summary": "Plausibler Nachrichtenbezug: Der Kurs ist gestiegen und die gefundenen Schlagzeilen enthalten überwiegend positiv wirkende Formulierungen. Die Quellen passen damit zur Richtung, beweisen aber keine Kausalität.",
         "themes": [
           "Zinsen/Fed",
+          "Inflation",
           "US-Dollar",
-          "Gewinne/Analysten"
+          "Geopolitik/Sicherheit"
         ],
         "bullets": [
-          "Der Kurs ist spürbar gestiegen: +0.78 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, Gewinne/Analysten.",
-          "Wichtigste gefundene Headlines: Gold: Analysten trauen ihm die Erholung zu - Börse Express | Goldpreis Prognose: Worauf Anleger nach dem Preissturz 2027 achten sollten - Manager Magazin."
+          "Der Kurs ist spürbar gestiegen: +0.91 % gegenüber dem vorherigen Schlusskurs.",
+          "Gefundene Nachrichten-Themen: Zinsen/Fed, Inflation, US-Dollar, Geopolitik/Sicherheit.",
+          "Wichtigste gefundene Headlines: Gold und Silber: Seltenes Signal macht Hoffnung, doch die Fed bremst - Finanzen.net | Gold: Der lahme Dollar stützt die Erholung - Börse Express."
         ],
         "headlines": [
           {
-            "title": "Gold: Analysten trauen ihm die Erholung zu - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMXgteXBuNWRrbUNVV2Y4ZUZNOHRKSDhILXpqNHRKRjI5UUgzMU84SHlWZWc2eng5czJ5R0ctR1RYbzlVTFVJUDRXUDU0UVFESDVSY1FsRlN0UFhWclpnQnlpN19zQTdsMUFlTDRDYldsRkphUl9WTTNGdVVPQjFJWTFfbDUyR0MtTEpKNzNqclowaVFWQjk4SA?oc=5",
-            "source": "Börse Express",
-            "published": "26.12., 19:14"
-          },
-          {
-            "title": "Goldpreis Prognose: Worauf Anleger nach dem Preissturz 2027 achten sollten - Manager Magazin",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTTczdHY0S1dONHg5Y01fTGl2V1hYVWF3bXk1dEhuVG50SHQzYXhIYldJN3ozUHpVdFRvQW01VmJTaERWbUIycjNocFd5VkFSdklVWUp2WTNRMFdNRlpXTFRJbklXN1RyWE10ZGZHelFCZWl0TG5XRjI0MTQ4VHMyb0U5MVZyZkJscFliSE9pYVVsZDBkSVpTaDgwcVRTN3U1bjhwMnRlREtxQmxqOGQ3LUoyck51S0RoYy1EZg?oc=5",
-            "source": "Manager Magazin",
-            "published": "23.12., 09:52"
-          },
-          {
-            "title": "Goldminen-Aktien 2027: Unze im Boden ab 680 Dollar - AktienCheck.de",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42bHo1Sk1wbWtHM1hnRmFkRHhUczJrbWtqNHpfNzRDa1ViamtxeXBIVUZaalkybXVqZkdtT0tLVTNnU05zbE1DYkdzSzQ5Q092MEZvT20xU3dxWUFFMWY3a1Y3MVlqSUxOVmtaOTlkR19VcVB2WUp5dDlVVGkya3c?oc=5",
-            "source": "AktienCheck.de",
-            "published": "26.12., 19:11"
-          },
-          {
-            "title": "Goldpreis Prognose 2027: Experte sieht Fundamentaldaten trotz Zinserhöhungen der Fed intakt - Finanzen.net",
-            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZnFZU0dwWGh5S1dUOEhPcEZjREM2aGhiM1A4NllZMkNJQXJwQk9seWpIUjdxMUxfdVlGQWhLV0VoaE9KelFMZFprQVhpVXlWUVEwdGJHakRDWUlsNHlxdjl1R3NPeWlQWTlkbjVSTnppNExrclpmWGVubjBLbGhCRUQzOXJzdGoyN00tTUpsREh3QjhmMEhHRXZrUE5JbVNrWkJUZjFqaWozbzlzVGJsQkdkR1RoU2czdjAxZG5KczNJaC14b0ZieTRHYnl6UlYwYWcyVHdWUkxUWk9HYUUxYk1xV0hscmVSc0tSMQ?oc=5",
+            "title": "Gold und Silber: Seltenes Signal macht Hoffnung, doch die Fed bremst - Finanzen.net",
+            "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNUzRCdXNsWlVSLXVTdzNIOUNwcVJOOC03VU04YmtzVVJmMnpGeTQtR2ljdzFEME04aHdqMlVYR3M0cXZzUzlXOVpYZVJMNXBoR1VjNGxFWGl5Ql8wZ2ppRVVVRnE1UU9qZUk1dEY3V2RobUVDcUJpQWVGM2RHRHdnS09XV0ljQ0htb29xTFZKRWZLRl8wVTVtSGlZY0hILUpLY2ZnUFRyMHY2cFR4X1dILTdsaFlxazk0Qkh5LTZ0NFVIdnZEVXNucThsQ0wtcjgyMWlLdUlPNWszaTNsTGY3VWpfTm9zdlpqOXpXVzQySFl3bzRNVmtpbUZQTHU5MTdScFQ4?oc=5",
             "source": "Finanzen.net",
-            "published": "23.12., 21:16"
+            "published": "27.12., 08:42"
+          },
+          {
+            "title": "Gold: Der lahme Dollar stützt die Erholung - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQXJmYXk2OXQ0dzVXclI0d0JwWWM3dVZiQXZZWFROanlxRkZuWlloUXFfSFhTUHNCdktMUDB1RVdIcTNKaWRpazlhRm5XaHBzVFNjd0JnX1c2aGNmRmo2cFA1cjQxWHBVVzNFZDBZaWVsdTh6QmNGWktPSmYtWHpNM25TWU9FRkhNclREdFdWSE5vSXhSVjNhVnZB?oc=5",
+            "source": "Börse Express",
+            "published": "27.12., 03:59"
+          },
+          {
+            "title": "Börsen-Mythen 2027: Gold schlägt die Inflation? Oft nicht - AktienCheck.de",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wYm5SSkFPZnBYVmx6N21BTDN5b1Q4aVVqZkN6b1d6YldDWWs1WnlRWG91bldrMFZyUVdvZlpubEswRG5Ib3Jrem0xd01xWS0tMGtMOF93VGNzUnhJV0NhQWpRQU84NW9RWVRRemxDOXU?oc=5",
+            "source": "AktienCheck.de",
+            "published": "27.12., 07:23"
+          },
+          {
+            "title": "Was ist 2027 vom Goldpreis zu erwarten? - Morningstar",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYVRWU2N1Mmxsa1hZY1IwVEY2bjV5dTdyRDVrVTdBVDhoc3l6am1DdGljRzBjWUF5UXkzbGNyRFFDMmxfNlItUVVBM0ZUMFFkTUFCYlVRNEYxODhKT3hXUTBxelhZRllPNk1ZLS16MDEyUTQzeG1LZkVkZTlyQkYzcDh1MElMTUU?oc=5",
+            "source": "Morningstar",
+            "published": "23.12., 11:18"
           }
         ]
       }
