@@ -1,9 +1,9 @@
 {
   "is_sample": false,
   "source": "Yahoo Finance Kursdaten + Google News RSS Kontext",
-  "generated_at_utc": "2026-12-31T11:55:18+00:00",
-  "generated_at_vienna": "31.12.2026, 12:55 Uhr",
-  "market_mood_internal": "neutral",
+  "generated_at_utc": "2026-12-31T21:42:25+00:00",
+  "generated_at_vienna": "31.12.2026, 22:42 Uhr",
+  "market_mood_internal": "risk-on",
   "assets": [
     {
       "name": "MSCI World",
@@ -393,20 +393,20 @@
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.55 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: keine klaren Themen erkannt.",
-          "Wichtigste gefundene Headlines: Nasdaq Developed Markets Travel and Leisure Large Mid CapIndex [Index] - boerse.de | Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net."
+          "Wichtigste gefundene Headlines: Nasdaq Developed Markets Travel and Leisure Large Mid Cap Index [Index] - boerse.de | INVESCO MARKETS II PLC - INVESCO NASDAQ-100 ESG ETF Kurs | A3CZGT | IE000COQKPO9 - Finanzen.net."
         ],
         "headlines": [
           {
-            "title": "Nasdaq Developed Markets Travel and Leisure Large Mid CapIndex [Index] - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTVUxX1lMekxPTElKNG50dTBfZFNybC1SZjJheFJOZmcwLURsWkpRR2cxdWowODFsQ2JJeERyMUpHMHlEaDV2NlVvVncwT1NBUUU3bzBNVEE0Um5hM2FDWFVjdS1iVHVtOThYNmNhX1dRZjVPQVpxbC0wTEhzVlNNbXl4Q3luaWtodVNiTm9VdTVfeXBlcGdJZ1ZJal9oYzAyanRZSWZMTkN6Mkh0aFVoV3ZkNEZZZFdhcHc?oc=5",
+            "title": "Nasdaq Developed Markets Travel and Leisure Large Mid Cap Index [Index] - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQU9yTWVMM3Z4SUhXRjZESEFiYlotOWVfZlFBaHBSRG1Ta2JoXzBGZGhvSldCQnl5N3FXX3FtaDlIQndTMkl2OW9XUnc0ZnQ4ZTIyTldyRm5ySVZmS1JJVzBpcjJSNFpSNTMtQV9JaVpUb2NLellva3NhbU5pVmh3SjhjVDlVUlJnbUhrRTFQbXlTRkItQVdZSUxjUXRqT3ZaNC01UVYxUkp0UEp6Z0pyYmoxeHBpRkha?oc=5",
             "source": "boerse.de",
-            "published": "30.12., 03:54"
+            "published": "29.12., 23:13"
           },
           {
-            "title": "Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net",
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYXF1d3d4Z1NkcjFtSUo5cmNqNldPcENHYmtwb1BUR1VqX2EtVDdvZmctMm4yY0xUSUZZazNRMWR4NHk3MGIyQ1FjaGwtd2Q3QkxjS3gxeDY2M2hFYWtBcVFXdG9fNF9pdHVsd2FKUkwzUHZ1STAwcFNVbHB4VGNZYkRoa2hXa0NJVW0xTnRFVVlxT3d0TVE0?oc=5",
+            "title": "INVESCO MARKETS II PLC - INVESCO NASDAQ-100 ESG ETF Kurs | A3CZGT | IE000COQKPO9 - Finanzen.net",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM3kxZl9Ec3pKR1lfVmJRZ2Z0LXRWYWZPVFFpdkJJcE9PcGttNy12VzR6dldWSWVNU2VQRURrR18ta3ZPQmpHanN1YWFpMzJ6RHdpa0FmeXdTdnJ3OWhWdkpMY0VUTzZ6SkZWal9fa3dBZEJNSkJmaUFuMEdwTUhVTXg2Mlc1aWJFdEd1Q21LLTI5NUQwX3c?oc=5",
             "source": "Finanzen.net",
-            "published": "22.12., 00:00"
+            "published": "29.12., 00:00"
           },
           {
             "title": "Leverage Shares -5x Short Nasdaq 100 ETP Securities | XS3373449761 | A4AU1Y - extraETF",
@@ -1228,8 +1228,8 @@
       ],
       "explanation": {
         "direction": "gestiegen",
-        "confidence": "mittel",
-        "summary": "Plausibler Nachrichtenbezug: Der Kurs ist gestiegen und die gefundenen Schlagzeilen enthalten überwiegend positiv wirkende Formulierungen. Die Quellen passen damit zur Richtung, beweisen aber keine Kausalität.",
+        "confidence": "niedrig",
+        "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
           "KI/Tech",
           "Konjunktur",
@@ -1238,20 +1238,20 @@
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.50 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: KI/Tech, Konjunktur, Gewinne/Analysten.",
-          "Wichtigste gefundene Headlines: Aktueller RUSSELL.JUN27 Kurs | Micro E-mini Russell 2000 Jun 27 Future] Stand & Chart - eToro | S&P 500 steigt um 0,71% auf 7.430,93 Punkte – Nasdaq und Dow setzen Gewinnserie fort - CEO Economy."
+          "Wichtigste gefundene Headlines: S&P 500 fällt um 0,84% auf 7.331,44 Punkte – dritter Verlusttag in Folge für die großen Indizes - CEO Economy | Aktueller RUSSELL.JUN27 Kurs | Micro E-mini Russell 2000 Jun 27 Future] Stand & Chart - eToro."
         ],
         "headlines": [
+          {
+            "title": "S&P 500 fällt um 0,84% auf 7.331,44 Punkte – dritter Verlusttag in Folge für die großen Indizes - CEO Economy",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nak1YLW5HVVFUMmRjQTlueVZ4VTVwaTZET1FsMXBBR1dWMmdzRm5DX0Vhb3dMdU1rLTloaTA2dm9qS3FoOUFnVWF6WU81anBGbEFVMEJMLTgtalBwUzY3VmI3aEtUNFFtMERSMTNJVQ?oc=5",
+            "source": "CEO Economy",
+            "published": "30.12., 23:30"
+          },
           {
             "title": "Aktueller RUSSELL.JUN27 Kurs | Micro E-mini Russell 2000 Jun 27 Future] Stand & Chart - eToro",
             "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XY3hTY0tTRW00bUs0a09sRTlIU0x3QkRxTmx6cjVFNFlGcUFyTENlbjJzT2d0MTBUYUc2cFQ5UUtDRWpFT1c2d0xWbTJtVFVpdzF1c2pBV0tIdw?oc=5",
             "source": "eToro",
             "published": "25.12., 16:26"
-          },
-          {
-            "title": "S&P 500 steigt um 0,71% auf 7.430,93 Punkte – Nasdaq und Dow setzen Gewinnserie fort - CEO Economy",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLSFJHYzU4Qnc0X1ZROXRfenlzZkV2Ry1oZ1V4a09TM2NUZ3AyVmNNQlJ0Y2Vka0JrNlNxSlh6SlVwUVdpdTBkS01hejNqTHFoSlhLSnhDRDhvTVVNdExxQmVEXzZLbkk4OW9fT3VJNA?oc=5",
-            "source": "CEO Economy",
-            "published": "24.12., 23:30"
           },
           {
             "title": "Ausblick auf den US-amerikanischen Aktienmarkt: Gewinner und Verlierer im 3. Quartal - Morningstar",
@@ -1275,22 +1275,18 @@
       "currency": "USD",
       "description": "Alphabet Inc. Class A",
       "price_decimals": 2,
-      "last_date": "2026-12-30",
-      "last_close": 282.04998779296875,
-      "previous_close": 285.54998779296875,
-      "change_abs": -3.5,
-      "change_pct": -1.23,
-      "change_5d_pct": -2.71,
-      "change_1m_pct": -4.44,
-      "change_3m_pct": -18.03,
+      "last_date": "2026-12-31",
+      "last_close": 281.25,
+      "previous_close": 282.04998779296875,
+      "change_abs": -0.8,
+      "change_pct": -0.28,
+      "change_5d_pct": -2.82,
+      "change_1m_pct": -6.24,
+      "change_3m_pct": -16.85,
       "change_1y_pct": null,
-      "ytd_pct": -9.89,
-      "volatility_30d_pct": 41.82,
+      "ytd_pct": -10.76,
+      "volatility_30d_pct": 41.66,
       "sparkline": [
-        {
-          "date": "2026-08-24",
-          "close": 348.05999755859375
-        },
         {
           "date": "2026-08-25",
           "close": 346.9599914550781
@@ -1646,6 +1642,10 @@
         {
           "date": "2026-12-30",
           "close": 282.04998779296875
+        },
+        {
+          "date": "2026-12-31",
+          "close": 281.25
         }
       ],
       "explanation": {
@@ -1656,16 +1656,16 @@
           "KI/Tech"
         ],
         "bullets": [
-          "Der Kurs ist deutlich gefallen: -1.23 % gegenüber dem vorherigen Schlusskurs.",
+          "Der Kurs ist leicht gefallen: -0.28 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: KI/Tech.",
-          "Wichtigste gefundene Headlines: Introduction to Generative AI von Google, der Leitfaden zum Kurs - Pasquale Pillitteri | Alphabet: Hacker kopieren Gemini Code aus Google-Testumgebung und werfen Fragen zur Cloud-Sicherheit auf - BörsenNEWS.de."
+          "Wichtigste gefundene Headlines: Google Analytics und Google Ads per MCP mit Claude verbinden - Pasquale Pillitteri | Alphabet: Hacker kopieren Gemini Code aus Google-Testumgebung und werfen Fragen zur Cloud-Sicherheit auf - BörsenNEWS.de."
         ],
         "headlines": [
           {
-            "title": "Introduction to Generative AI von Google, der Leitfaden zum Kurs - Pasquale Pillitteri",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcVpSTk5VSVVuN0ZYUGhMdVpsbU43NXpKczFSR1J1bldmcE81S1RTejltd3pzUEQzQWRURHgtZHU3eGN1SGFUR2theGl0OEJQWHRVWGxpMTRsSkEyQlJGdVNSY3plZ01kdGZWZlJnaGRPUUUyN1N1Skc2clBqbzJHVk9KYmVrQjBXb2VyWHZCY2xBVjF3TEU2Yk1DRi13aTZpOXp5Sg?oc=5",
+            "title": "Google Analytics und Google Ads per MCP mit Claude verbinden - Pasquale Pillitteri",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObXVwUk9xSFVJdnFMcHQxVlRVdWc1YnJHRnBsWmFPdVNNU1ZTX3V4ZUdsQzVLZzNLWVZ5ek9sdGRaMFFpV2pUeHhPTlA2ZjNJR3ZocHN5Q1VfODluWHVnc1BVbW5HZnRMR29UUHpLV0pnLWQ4dm9neHZoT2c2aURhcFZXNUFteW9QbmR1U0E1V2FGUHdHQkpRQ0wyR2NRbzJBbXNVTUhVZw?oc=5",
             "source": "Pasquale Pillitteri",
-            "published": "30.12., 18:01"
+            "published": "31.12., 13:50"
           },
           {
             "title": "Alphabet: Hacker kopieren Gemini Code aus Google-Testumgebung und werfen Fragen zur Cloud-Sicherheit auf - BörsenNEWS.de",
@@ -1696,16 +1696,16 @@
       "description": "Goldpreis, primär über Gold-Future, fallback XAU/USD",
       "price_decimals": 2,
       "last_date": "2026-12-31",
-      "last_close": 3563.60009765625,
+      "last_close": 3584.800048828125,
       "previous_close": 3533.60009765625,
-      "change_abs": 30.0,
-      "change_pct": 0.85,
-      "change_5d_pct": -1.52,
-      "change_1m_pct": -1.77,
-      "change_3m_pct": -15.2,
+      "change_abs": 51.2,
+      "change_pct": 1.45,
+      "change_5d_pct": -0.93,
+      "change_1m_pct": -1.18,
+      "change_3m_pct": -14.69,
       "change_1y_pct": null,
-      "ytd_pct": -17.91,
-      "volatility_30d_pct": 29.6,
+      "ytd_pct": -17.42,
+      "volatility_30d_pct": 29.84,
       "sparkline": [
         {
           "date": "2026-08-25",
@@ -2065,7 +2065,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": 3563.60009765625
+          "close": 3584.800048828125
         }
       ],
       "explanation": {
@@ -2074,38 +2074,37 @@
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
           "Zinsen/Fed",
-          "US-Dollar",
           "Regulierung"
         ],
         "bullets": [
-          "Der Kurs ist spürbar gestiegen: +0.85 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, Regulierung.",
-          "Wichtigste gefundene Headlines: Gold: Der Dollar drückt aufs Mehrwochentief - Börse Express | Gold steuert auf vierten Monatsverlust in Folge zu: Falkenhafter Fed-Ausblick belastet – Größtes Jahresminus seit 2013 - Investing.com Deut…."
+          "Der Kurs ist deutlich gestiegen: +1.45 % gegenüber dem vorherigen Schlusskurs.",
+          "Gefundene Nachrichten-Themen: Zinsen/Fed, Regulierung.",
+          "Wichtigste gefundene Headlines: Gold: Fed-Protokoll zeigt Kurs auf höhere Zinsen - Börse Express | Gold und Silber: Seltenes Signal macht Hoffnung, doch die Fed bremst - Finanzen.net."
         ],
         "headlines": [
           {
-            "title": "Gold: Der Dollar drückt aufs Mehrwochentief - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2V3eXVpN0JLTS02a2VnT0JGVnMyUTFMdVhJRkZaWGx1ejdnVXFBYjhMejhCYU1HazFzNUhQUlc2bTJsdGYtak54VXBPUGg1dVl6aTB3ZHFiSlBxLU0yT1JkUkFTVG1STi1TeWdySzZOR1FkeGxWQjZrUG1COWZzTEVtd3lIaGE2bEVnSk5aX1NYMDFBbzc0OEFsWQ?oc=5",
+            "title": "Gold: Fed-Protokoll zeigt Kurs auf höhere Zinsen - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT1ltM21hSTQ1N2padWNlVkV3RmxjV0E3RF8tN0x1QnJXZy1lTy0tUnBpT3p6N3VTblY0VEMtcDVMdXdkZERXUGxoSVFNQ2Fnc1lCN0VnYWdnUHNHb05sNV9WcHhKWUFYbUVPb3cwQU12ZGU4ZE8wem9JbHhoMjNPUGdfWGpTaloxSGJpVWRtWm56SGpsQ0tOTzdRcWpPdnlpeGc?oc=5",
             "source": "Börse Express",
-            "published": "31.12., 07:55"
-          },
-          {
-            "title": "Gold steuert auf vierten Monatsverlust in Folge zu: Falkenhafter Fed-Ausblick belastet – Größtes Jahresminus seit 2013 - Investing.com Deut…",
-            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcHV0UGNkcUtFSU1EUTFqZi1Tc0k5bTVWbTJVWWFMYlE5Ymw3ODJRb1BoUWlHdEV2dHRscWRCSEdpRklmemxxY05fUVRuTEZsdWlEc3VGX3hrSHdqYXJ6T0JhSVVOUDUwcGxjbENpdFZ2Y2U0bm5zdE5Ud2JUSW5KNWN0RzZwWkZVV1ByUDF5dUl6b3dSUXpHY2ZGaF9UMVZPWWFZb196cV8tRFlvc2o5SGJTRnd4R2k4MHZmLXNQc3MzYUlMUGNNWUdfRktOa0Q3eGVHYi0yUTUzOGdE?oc=5",
-            "source": "Investing.com Deutsch",
-            "published": "31.12., 03:05"
-          },
-          {
-            "title": "Gold steht vor dem größten Jahresverlust seit 2013 - restriktiver Fed-Ausblick belastet - MarketScreener Deutschland",
-            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWVd1VU1WZFphSmFEcVBVSWh4U2lyZnc3RHh4VXhjZS1iSWJtRk5JTlVvQTk3OUV4Ml9NdXpOMFRNdDNqdzRVS1kxOGlRdnR2YXJoZzBzYWJiUm04TUdIallmMlRLVTdBdG15R1NyRUlKLXFudzBGUmdZU0JmQ2V0TDF0RWtTOVY2cWNfRUdRSGhJVmg5Ynk5bGpNR3o3bzhBeDhZT2JNUV81N0NSV29ENXVrZGpYN1pSOThxdTRiZXdMQnJrSWRNbUpMeWpTd0JhSFNjSGtDc212N1hDYVc1WlVJMnNqMi0t?oc=5",
-            "source": "MarketScreener Deutschland",
-            "published": "31.12., 01:34"
+            "published": "31.12., 20:19"
           },
           {
             "title": "Gold und Silber: Seltenes Signal macht Hoffnung, doch die Fed bremst - Finanzen.net",
             "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNUzRCdXNsWlVSLXVTdzNIOUNwcVJOOC03VU04YmtzVVJmMnpGeTQtR2ljdzFEME04aHdqMlVYR3M0cXZzUzlXOVpYZVJMNXBoR1VjNGxFWGl5Ql8wZ2ppRVVVRnE1UU9qZUk1dEY3V2RobUVDcUJpQWVGM2RHRHdnS09XV0ljQ0htb29xTFZKRWZLRl8wVTVtSGlZY0hILUpLY2ZnUFRyMHY2cFR4X1dILTdsaFlxazk0Qkh5LTZ0NFVIdnZEVXNucThsQ0wtcjgyMWlLdUlPNWszaTNsTGY3VWpfTm9zdlpqOXpXVzQySFl3bzRNVmtpbUZQTHU5MTdScFQ4?oc=5",
             "source": "Finanzen.net",
             "published": "28.12., 19:48"
+          },
+          {
+            "title": "Gold: Was Experten für den Goldpreis 2027 prognostizieren - Handelsblatt",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLVBfZlNvRGRjQzE3QVFaMkw4YXgzWFUyRzNRRnM4TW5vUUs2YVI5Mkw4aE56dkFBeFlKbGQ5YUhhZlV2WnlmZGlkR3AtTlZkb0VYNkNGTkVESlVXR3FySUxwMzFqUl84N2I2am1XNlo0SE5aNTRKY2VLYnlkdDVieEhpVWdtRkk4WmZEbVBoYW9mRmpUUEtfa3g0Sl9BM1dhcVhOczg0YTdBa21ldVhnZTNMN3duRmp0a0xjMUl2VDd2NlBaVzR2UDFmem9ZbVNXMnc?oc=5",
+            "source": "Handelsblatt",
+            "published": "30.12., 09:15"
+          },
+          {
+            "title": "Gold steuert auf vierten Monatsverlust in Folge zu: Falkenhafter Fed-Ausblick belastet – Größtes Jahresminus seit 2013 - Investing.com Deut…",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcHV0UGNkcUtFSU1EUTFqZi1Tc0k5bTVWbTJVWWFMYlE5Ymw3ODJRb1BoUWlHdEV2dHRscWRCSEdpRklmemxxY05fUVRuTEZsdWlEc3VGX3hrSHdqYXJ6T0JhSVVOUDUwcGxjbENpdFZ2Y2U0bm5zdE5Ud2JUSW5KNWN0RzZwWkZVV1ByUDF5dUl6b3dSUXpHY2ZGaF9UMVZPWWFZb196cV8tRFlvc2o5SGJTRnd4R2k4MHZmLXNQc3MzYUlMUGNNWUdfRktOa0Q3eGVHYi0yUTUzOGdE?oc=5",
+            "source": "Investing.com Deutsch",
+            "published": "31.12., 03:05"
           }
         ]
       }
