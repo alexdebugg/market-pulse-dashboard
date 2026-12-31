@@ -1,8 +1,8 @@
 {
   "is_sample": false,
   "source": "Yahoo Finance Kursdaten + Google News RSS Kontext",
-  "generated_at_utc": "2026-12-30T21:47:25+00:00",
-  "generated_at_vienna": "30.12.2026, 22:47 Uhr",
+  "generated_at_utc": "2026-12-31T11:55:18+00:00",
+  "generated_at_vienna": "31.12.2026, 12:55 Uhr",
   "market_mood_internal": "neutral",
   "assets": [
     {
@@ -389,20 +389,18 @@
         "direction": "gestiegen",
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
-        "themes": [
-          "China/EM"
-        ],
+        "themes": [],
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.55 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: China/EM.",
-          "Wichtigste gefundene Headlines: Nasdaq Emerging Markets Travel and Leisure NTR Index [Index] - boerse.de | Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net."
+          "Gefundene Nachrichten-Themen: keine klaren Themen erkannt.",
+          "Wichtigste gefundene Headlines: Nasdaq Developed Markets Travel and Leisure Large Mid CapIndex [Index] - boerse.de | Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net."
         ],
         "headlines": [
           {
-            "title": "Nasdaq Emerging Markets Travel and Leisure NTR Index [Index] - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSW5pVmVSUUFXdnh6RlVILVItd1pSellPN09mZkVqMktXdTNWWGZUVlhxSVZQQUU4ZVlWSHR4RGUwZmg5Y0gtdExselROVVEweTBsWHQ5VFZ5cFdhanM4Q2oxQ2JNd0lBQlRGaFMtRzRaVzhXdk9vOGhVWHpFT0c5anFQQlBVcHhQRFV1cjJ1RXdVSXpxU1RzbVRWSlpITFJ5VV9wS0p2SktyTjFk?oc=5",
+            "title": "Nasdaq Developed Markets Travel and Leisure Large Mid CapIndex [Index] - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTVUxX1lMekxPTElKNG50dTBfZFNybC1SZjJheFJOZmcwLURsWkpRR2cxdWowODFsQ2JJeERyMUpHMHlEaDV2NlVvVncwT1NBUUU3bzBNVEE0Um5hM2FDWFVjdS1iVHVtOThYNmNhX1dRZjVPQVpxbC0wTEhzVlNNbXl4Q3luaWtodVNiTm9VdTVfeXBlcGdJZ1ZJal9oYzAyanRZSWZMTkN6Mkh0aFVoV3ZkNEZZZFdhcHc?oc=5",
             "source": "boerse.de",
-            "published": "30.12., 03:24"
+            "published": "30.12., 03:54"
           },
           {
             "title": "Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net",
@@ -411,16 +409,16 @@
             "published": "22.12., 00:00"
           },
           {
-            "title": "Star Holdings - Shares of Beneficial Interest Marktkapitalisierung – NASDAQ:STHO - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wR0dsaHh3WUtueXE4NXk4Tm5LVlZDRVYyanR0dmd1Tms1WTlVTE55cHBPdGZLMjZ3dWNnYm1KVjludDBmMl9fVFhGSmE4bDBXN25uUk84dld5NW9yNFpnMEFFZFJ1ek5saWxaNmNsRk1mRmRlZVNqMw?oc=5",
-            "source": "TradingView",
-            "published": "28.12., 03:07"
-          },
-          {
             "title": "Leverage Shares -5x Short Nasdaq 100 ETP Securities | XS3373449761 | A4AU1Y - extraETF",
             "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmZUhjNmxQU3JodWVkRkFCMUR2M3d0Y0x6NTdOTDNIU0dvWFB2OFBGaUN4UktyMTdaV3hhQ0JsWG1mZUJPSkI5dnJYOC1sRXM1cVNRVElQaFZ5QmRY?oc=5",
             "source": "extraETF",
             "published": "19.06., 18:15"
+          },
+          {
+            "title": "Star Holdings - Shares of Beneficial Interest Marktkapitalisierung – NASDAQ:STHO - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wR0dsaHh3WUtueXE4NXk4Tm5LVlZDRVYyanR0dmd1Tms1WTlVTE55cHBPdGZLMjZ3dWNnYm1KVjludDBmMl9fVFhGSmE4bDBXN25uUk84dld5NW9yNFpnMEFFZFJ1ek5saWxaNmNsRk1mRmRlZVNqMw?oc=5",
+            "source": "TradingView",
+            "published": "28.12., 03:07"
           }
         ]
       }
@@ -1240,7 +1238,7 @@
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.50 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: KI/Tech, Konjunktur, Gewinne/Analysten.",
-          "Wichtigste gefundene Headlines: Aktueller RUSSELL.JUN27 Kurs | Micro E-mini Russell 2000 Jun 27 Future] Stand & Chart - eToro | S&P 500 springt um 1,46 % auf 7.301,33 Punkte – Nasdaq und Dow beschließen die Woche mit Kursgewinnen - CEO Economy."
+          "Wichtigste gefundene Headlines: Aktueller RUSSELL.JUN27 Kurs | Micro E-mini Russell 2000 Jun 27 Future] Stand & Chart - eToro | S&P 500 steigt um 0,71% auf 7.430,93 Punkte – Nasdaq und Dow setzen Gewinnserie fort - CEO Economy."
         ],
         "headlines": [
           {
@@ -1250,10 +1248,10 @@
             "published": "25.12., 16:26"
           },
           {
-            "title": "S&P 500 springt um 1,46 % auf 7.301,33 Punkte – Nasdaq und Dow beschließen die Woche mit Kursgewinnen - CEO Economy",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hWXk4bHdXNnY3NG85Z3lFaVMxTmc0NzhGemtrUnc4ekRCa1JyWFpIWkwxWUYwbE5yQnlZYm8zMFBDdlZjVDc3Y2c5eHA4R256NGhKZ3ZQMXdyMTJWZHZtdWF3MlE1d2ZOcVcwYmxQOA?oc=5",
+            "title": "S&P 500 steigt um 0,71% auf 7.430,93 Punkte – Nasdaq und Dow setzen Gewinnserie fort - CEO Economy",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLSFJHYzU4Qnc0X1ZROXRfenlzZkV2Ry1oZ1V4a09TM2NUZ3AyVmNNQlJ0Y2Vka0JrNlNxSlh6SlVwUVdpdTBkS01hejNqTHFoSlhLSnhDRDhvTVVNdExxQmVEXzZLbkk4OW9fT3VJNA?oc=5",
             "source": "CEO Economy",
-            "published": "18.12., 09:00"
+            "published": "24.12., 23:30"
           },
           {
             "title": "Ausblick auf den US-amerikanischen Aktienmarkt: Gewinner und Verlierer im 3. Quartal - Morningstar",
@@ -1660,7 +1658,7 @@
         "bullets": [
           "Der Kurs ist deutlich gefallen: -1.23 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: KI/Tech.",
-          "Wichtigste gefundene Headlines: Introduction to Generative AI von Google, der Leitfaden zum Kurs - Pasquale Pillitteri | Angriff auf Google: Code zweier KI-Modelle entwendet - heise online."
+          "Wichtigste gefundene Headlines: Introduction to Generative AI von Google, der Leitfaden zum Kurs - Pasquale Pillitteri | Alphabet: Hacker kopieren Gemini Code aus Google-Testumgebung und werfen Fragen zur Cloud-Sicherheit auf - BörsenNEWS.de."
         ],
         "headlines": [
           {
@@ -1670,22 +1668,22 @@
             "published": "30.12., 18:01"
           },
           {
-            "title": "Angriff auf Google: Code zweier KI-Modelle entwendet - heise online",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa1psRkR3ZS1PeEFJMER6NnU2eDNUejc5OVFYaXMxeWJaa1NMNlN5R1J5V2JKRlhhczlYelBYV2ZQVXQtSFZwR25fd3BKemR1dVNvSnpNV2pnb3c5WnJGTTVQancwZlRCRXFCeEdaZkJJTTRLY3F0MVRfR0E4cGJ3bVM4RmY3M0diWHBXbFU3WmNmVWdwRFE?oc=5",
-            "source": "heise online",
-            "published": "30.12., 08:19"
+            "title": "Alphabet: Hacker kopieren Gemini Code aus Google-Testumgebung und werfen Fragen zur Cloud-Sicherheit auf - BörsenNEWS.de",
+            "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdXlUeWhlU0tIUTZBVWFfM0FmaGdWbUgyM0h2UVdWd2lONHZObVpkLXNXNlh4enBCSEpPX09WOXdXaVlfN1BMTGhfMVNmdUdNaFBZRmpWOWhsU1U2WDN2Mi1zbnQ3N1NVSE5VbE4ycmwyQ1pycjJMTWRwVW1TTURCN2ZGMmJZWUNRV0piUU1sZEdXVnJ5cXp3TnZoR3Z1QWpGTUI3Z0x5bU1HMDFjeTZaV1FZNkhNV280WjdWbXRTdzB6TThLaVAyaDVhdElxcjhHVVUzenZyd0I0RkNlYTRLWjNUbTViTUdMNnBFVHBoMzZISVBKMUtRSTFxV19CekpT?oc=5",
+            "source": "BörsenNEWS.de",
+            "published": "29.12., 15:15"
           },
           {
-            "title": "Hacker stiehlt Code von zwei Gemini-KI-Modellen aus Google-Cloud-Testumgebung - upday News",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaXRGYlI0U09qTDRURlpVMXlmcllZRU5CSEZaTWtsS01rbFhULTV0X0IyYUNIdGtyYzBvSGlja2lleVJkQTBnQ0pqblZBaUx0UTQtc3FpS1Vad1NzVFZJTm1QXzVXSkZHQXNSMHFfM0FJUnB1cG4zOUR2ZjNLbVBUNUlCclA4MWdvcmI2bEF6ZERzeUFCeVU3TXdBdUM1RjNEcDZpOGI4MHVFNjdaSFpz?oc=5",
-            "source": "upday News",
-            "published": "30.12., 09:39"
+            "title": "Google Cloud und Salesforce präsentieren Geminiforce: Informieren, verkaufen, nachbereiten ohne App-Wechsel - Report Verlag",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOFIzNURNa0F2ZlNwMVFSWGlidXVrSVNtNmZvYnJBd1U4T1BYdzMxUW5WaWQtcmFXWkFQc201T29Pd3Jmc2VKNUJNSjVCZnlzOFJybzVlRnJ1eUt2MXV1Y1dCV3ZzdHBtZ3hrMGJ4VTdsZlJYZUoxMGVpVi1pM01nZG5qaFhYQWFVTTU4V0NwdDV2Y1VidjI2RU9BVFRIb1o5VGFVQUY2ZEJvaGIwZnJlNHFEWWV3TWFxX0J6eHVweVZ1c0h4LVpMcC1SV2_SAdsBQVVfeXFMT2d4NVhZTWRjUk1WQ3E0OWdXdi1sTHFrRW02eU1WSDZndi1JR3JXMENoaU5LTnB5b0x3dWJUckRKbnR6aHVUdU1aTzEwSHh1X0xKZjFGZ3AwR1ZMaFAzaGRYRmlyUjlTcVNNV0Y4R3ZWVXFpZlRqZTRoZTZFSHJlMlQ1NGJRNE…",
+            "source": "Report Verlag",
+            "published": "10.12., 09:00"
           },
           {
-            "title": "Alphabet Aktie: Google sieht Chip-Orders gleichauf! - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSWJqU2xpZmtpdjM1a1V1LUtqeU9KQkp1eVBMamJwNGFZQ2ctTGRUaUE5ZW01Vm1qZERSTmhLYU9tVDdobVpVOU5RWTVOdVduQW8xdFdJc2IzdndUOS16WE1OMXlTdEU3UGlPNVFpSW5zNmMtRU5BTmNUU3lQLVJ2WFRSeVJrRDlSY0FLbDd5YmVEdmtIcTc0TlU2bll4XzBqMk80?oc=5",
-            "source": "Börse Express",
-            "published": "30.12., 07:09"
+            "title": "Fortinet-Aktie steigt um 2,6 % wegen Code-Diebstahls bei Google Gemini 4 - OrcaRouter",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMXY1UFRaZldOaG1kNzgwMzRlclo5T2JxODdLTmV2N3ZaTmNPSF9pcW1KVWIxMk9XbzVZNHgwVGF0eWpINmRSaG55LWVDNGNNaFlic20wb1BlVFdVQjhHVWU2YWNLa0VYZVVGWlBnX28xay1KWGQ4WkN1TGVFUUVrRzIyb1pmUQ?oc=5",
+            "source": "OrcaRouter",
+            "published": "30.12., 01:36"
           }
         ]
       }
@@ -1697,22 +1695,18 @@
       "currency": "USD/oz",
       "description": "Goldpreis, primär über Gold-Future, fallback XAU/USD",
       "price_decimals": 2,
-      "last_date": "2026-12-30",
-      "last_close": 3532.39990234375,
-      "previous_close": 3564.199951171875,
-      "change_abs": -31.8,
-      "change_pct": -0.89,
-      "change_5d_pct": -2.08,
-      "change_1m_pct": -3.64,
-      "change_3m_pct": -15.63,
+      "last_date": "2026-12-31",
+      "last_close": 3563.60009765625,
+      "previous_close": 3533.60009765625,
+      "change_abs": 30.0,
+      "change_pct": 0.85,
+      "change_5d_pct": -1.52,
+      "change_1m_pct": -1.77,
+      "change_3m_pct": -15.2,
       "change_1y_pct": null,
-      "ytd_pct": -18.63,
-      "volatility_30d_pct": 29.47,
+      "ytd_pct": -17.91,
+      "volatility_30d_pct": 29.6,
       "sparkline": [
-        {
-          "date": "2026-08-24",
-          "close": 4697.7998046875
-        },
         {
           "date": "2026-08-25",
           "close": 4694.5
@@ -2067,39 +2061,45 @@
         },
         {
           "date": "2026-12-30",
-          "close": 3532.39990234375
+          "close": 3533.60009765625
+        },
+        {
+          "date": "2026-12-31",
+          "close": 3563.60009765625
         }
       ],
       "explanation": {
-        "direction": "gefallen",
-        "confidence": "mittel",
-        "summary": "Plausibler Nachrichtenbezug: Der Kurs ist gefallen und die gefundenen Schlagzeilen enthalten überwiegend belastend wirkende Formulierungen. Die Quellen passen damit zur Richtung, beweisen aber keine Kausalität.",
+        "direction": "gestiegen",
+        "confidence": "niedrig",
+        "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
-          "Zinsen/Fed"
+          "Zinsen/Fed",
+          "US-Dollar",
+          "Regulierung"
         ],
         "bullets": [
-          "Der Kurs ist spürbar gefallen: -0.89 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: Zinsen/Fed.",
-          "Wichtigste gefundene Headlines: Kuba-Sorgen lassen Renditen steigen: Bitcoin und Gold fallen, ZEC springt um 7 % nach oben - CoinDesk | Gold: Was Experten für den Goldpreis 2027 prognostizieren - Handelsblatt."
+          "Der Kurs ist spürbar gestiegen: +0.85 % gegenüber dem vorherigen Schlusskurs.",
+          "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, Regulierung.",
+          "Wichtigste gefundene Headlines: Gold: Der Dollar drückt aufs Mehrwochentief - Börse Express | Gold steuert auf vierten Monatsverlust in Folge zu: Falkenhafter Fed-Ausblick belastet – Größtes Jahresminus seit 2013 - Investing.com Deut…."
         ],
         "headlines": [
           {
-            "title": "Kuba-Sorgen lassen Renditen steigen: Bitcoin und Gold fallen, ZEC springt um 7 % nach oben - CoinDesk",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRVdvdDZ6U3NvcFY1c0k3RFZOc1FzYk01OEdORE41QjUweTFtNE1PNVIySkJfQnJqemhndTZBcDgwNjFTcjY1SkNwTmpvRk5hbUxlaVR4Ykl0d3RtajVmWEpMX3lDUzAwd2NYYmlwX2VxS3hJajZXZTNlTlNEVl9VX0cwSEgxZEM5NVNxSmtoTXg3TlVGZEtGc2VyWTBVVDlrOWY0aEdfcm11WHI1LUNZTXJSVlYweF9xWXdTeDZyTTJoQQ?oc=5",
-            "source": "CoinDesk",
-            "published": "30.12., 20:32"
+            "title": "Gold: Der Dollar drückt aufs Mehrwochentief - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2V3eXVpN0JLTS02a2VnT0JGVnMyUTFMdVhJRkZaWGx1ejdnVXFBYjhMejhCYU1HazFzNUhQUlc2bTJsdGYtak54VXBPUGg1dVl6aTB3ZHFiSlBxLU0yT1JkUkFTVG1STi1TeWdySzZOR1FkeGxWQjZrUG1COWZzTEVtd3lIaGE2bEVnSk5aX1NYMDFBbzc0OEFsWQ?oc=5",
+            "source": "Börse Express",
+            "published": "31.12., 07:55"
           },
           {
-            "title": "Gold: Was Experten für den Goldpreis 2027 prognostizieren - Handelsblatt",
-            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLVBfZlNvRGRjQzE3QVFaMkw4YXgzWFUyRzNRRnM4TW5vUUs2YVI5Mkw4aE56dkFBeFlKbGQ5YUhhZlV2WnlmZGlkR3AtTlZkb0VYNkNGTkVESlVXR3FySUxwMzFqUl84N2I2am1XNlo0SE5aNTRKY2VLYnlkdDVieEhpVWdtRkk4WmZEbVBoYW9mRmpUUEtfa3g0Sl9BM1dhcVhOczg0YTdBa21ldVhnZTNMN3duRmp0a0xjMUl2VDd2NlBaVzR2UDFmem9ZbVNXMnc?oc=5",
-            "source": "Handelsblatt",
-            "published": "30.12., 09:15"
+            "title": "Gold steuert auf vierten Monatsverlust in Folge zu: Falkenhafter Fed-Ausblick belastet – Größtes Jahresminus seit 2013 - Investing.com Deut…",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcHV0UGNkcUtFSU1EUTFqZi1Tc0k5bTVWbTJVWWFMYlE5Ymw3ODJRb1BoUWlHdEV2dHRscWRCSEdpRklmemxxY05fUVRuTEZsdWlEc3VGX3hrSHdqYXJ6T0JhSVVOUDUwcGxjbENpdFZ2Y2U0bm5zdE5Ud2JUSW5KNWN0RzZwWkZVV1ByUDF5dUl6b3dSUXpHY2ZGaF9UMVZPWWFZb196cV8tRFlvc2o5SGJTRnd4R2k4MHZmLXNQc3MzYUlMUGNNWUdfRktOa0Q3eGVHYi0yUTUzOGdE?oc=5",
+            "source": "Investing.com Deutsch",
+            "published": "31.12., 03:05"
           },
           {
-            "title": "Goldpreis erholt sich: Hochspannung vor Fed-Protokoll - finanzen.at",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTmxTYWVabW9zOTVBWkhPXzJ5UFVZUjdPMVRrZEM2enFwTTEzZkdUSkdiOWtCUG5aeHAwbUJnVHZtZVVseW4yY0ZreFNuU0J3S0lYT1dGQ2t5Z2VyNjFoTkZLRTFUOV9oMWozdFU5Zm95RUxWeTBqc0UwTXBkWVBmWVhNdzRQd2M5NFhnMktVVnY3b2RyMlNXalRTQVE5Wi1mc1lNYzB6aW9oQVNleWc?oc=5",
-            "source": "finanzen.at",
-            "published": "30.12., 07:40"
+            "title": "Gold steht vor dem größten Jahresverlust seit 2013 - restriktiver Fed-Ausblick belastet - MarketScreener Deutschland",
+            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWVd1VU1WZFphSmFEcVBVSWh4U2lyZnc3RHh4VXhjZS1iSWJtRk5JTlVvQTk3OUV4Ml9NdXpOMFRNdDNqdzRVS1kxOGlRdnR2YXJoZzBzYWJiUm04TUdIallmMlRLVTdBdG15R1NyRUlKLXFudzBGUmdZU0JmQ2V0TDF0RWtTOVY2cWNfRUdRSGhJVmg5Ynk5bGpNR3o3bzhBeDhZT2JNUV81N0NSV29ENXVrZGpYN1pSOThxdTRiZXdMQnJrSWRNbUpMeWpTd0JhSFNjSGtDc212N1hDYVc1WlVJMnNqMi0t?oc=5",
+            "source": "MarketScreener Deutschland",
+            "published": "31.12., 01:34"
           },
           {
             "title": "Gold und Silber: Seltenes Signal macht Hoffnung, doch die Fed bremst - Finanzen.net",
