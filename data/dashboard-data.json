@@ -1,8 +1,8 @@
 {
   "is_sample": false,
   "source": "Yahoo Finance Kursdaten + Google News RSS Kontext",
-  "generated_at_utc": "2027-01-01T12:09:40+00:00",
-  "generated_at_vienna": "01.01.2027, 13:09 Uhr",
+  "generated_at_utc": "2027-01-01T21:56:53+00:00",
+  "generated_at_vienna": "01.01.2027, 22:56 Uhr",
   "market_mood_internal": "risk-on",
   "assets": [
     {
@@ -395,14 +395,20 @@
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.55 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: China/EM.",
-          "Wichtigste gefundene Headlines: Nasdaq Emerging Markets Travel and Leisure Large Mid CapIndex [Index] - boerse.de | Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net."
+          "Wichtigste gefundene Headlines: Leverage Shares 5x Long Nasdaq 100 ETP Securities | XS2399364152 | A3GWCW - extraETF | Nasdaq Emerging Markets Banks Large Mid Cap Index [Index] Charts | Jahresverlauf | Tageschart - boerse.de."
         ],
         "headlines": [
           {
-            "title": "Nasdaq Emerging Markets Travel and Leisure Large Mid CapIndex [Index] - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSDExZ29jb2o0TVJUbVNjYTZaVUp4ZDcxb2VQNEdaV2tNNHdRWlJteHNnUVdxSjVBSmhUM3E3dGJjcFI3RFlxTk9LT1ljbmRZZlVoZUpSOVhVeFc0OHdqME1Ndl9CVFJtdmxhWDlURUZhRFZtSF9xUHNQeENybTgxbWJuTlRwOWIxdkdNdHFlT3hHUlFXb3kwMlJfODhMQk9VaFJhYXJvOTgwdWc2c2ZlODR3a2VIQQ?oc=5",
+            "title": "Leverage Shares 5x Long Nasdaq 100 ETP Securities | XS2399364152 | A3GWCW - extraETF",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TSDQ1OFFTODRpTGl3eEFfY3YwcmF4aXZWZVFaV3hHMzZtbGtObVoxcFNQaXdqTEZ6ZjBsWERiWE9fcnpHYUhFV05rQW1oVmd4MGoySWh3bDFaTlBY?oc=5",
+            "source": "extraETF",
+            "published": "30.12., 09:00"
+          },
+          {
+            "title": "Nasdaq Emerging Markets Banks Large Mid Cap Index [Index] Charts | Jahresverlauf | Tageschart - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdnl6T0diSnIwYkZKMmk0NTZjYWZ6b21FVG1iLWRyREdKV3hSZ1I0Y0M4cGZNSjVmSzRiMWFYZUlHaVJiU1p0bm1XRjhCOXBfdjlUOWc4WUJ5cHE4b1FjeHpIeW9tRldNRFVDdW0zSF9NaDdxdm1Ub3UtZlo4YXBzTURqMXRYY2s3MTJGd1FRSWZ0cUN4X1NGRmVaOGNGdw?oc=5",
             "source": "boerse.de",
-            "published": "01.01., 07:39"
+            "published": "01.01., 08:19"
           },
           {
             "title": "Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net",
@@ -411,16 +417,10 @@
             "published": "29.12., 00:00"
           },
           {
-            "title": "Nasdaq Developed Markets Travel and Leisure Index [Index] - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaEs0eUVpbjIxWmEzWEttcXd6TGg1QjQ1UVdPNGNxNWZtUEtHeUxydVpqWjFDdFkxSnRRZlhxYzlMMXJCTjJ3cjNiVHhVOGxsOFo5aXZNa1lXSDdQd3RqYkp0cEUyekFVWVU4Y2pNcmg4OVVtc3UzWVBSREdBTUZzbnVwbE1KVWJEem50bW9hZGRtb3ZRenl4UlpLYUp5MnJkdkNiT2U1Y28?oc=5",
+            "title": "Nasdaq Emerging Markets Travel and Leisure NTR Index [Index] - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSW5pVmVSUUFXdnh6RlVILVItd1pSellPN09mZkVqMktXdTNWWGZUVlhxSVZQQUU4ZVlWSHR4RGUwZmg5Y0gtdExselROVVEweTBsWHQ5VFZ5cFdhanM4Q2oxQ2JNd0lBQlRGaFMtRzRaVzhXdk9vOGhVWHpFT0c5anFQQlBVcHhQRFV1cjJ1RXdVSXpxU1RzbVRWSlpITFJ5VV9wS0p2SktyTjFk?oc=5",
             "source": "boerse.de",
-            "published": "01.01., 05:58"
-          },
-          {
-            "title": "Leverage Shares -5x Short Nasdaq 100 ETP Securities | XS3373449761 | A4AU1Y - extraETF",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmZUhjNmxQU3JodWVkRkFCMUR2M3d0Y0x6NTdOTDNIU0dvWFB2OFBGaUN4UktyMTdaV3hhQ0JsWG1mZUJPSkI5dnJYOC1sRXM1cVNRVElQaFZ5QmRY?oc=5",
-            "source": "extraETF",
-            "published": "19.06., 18:15"
+            "published": "01.01., 12:41"
           }
         ]
       }
@@ -1233,11 +1233,12 @@
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
-          "Konjunktur"
+          "Konjunktur",
+          "Gewinne/Analysten"
         ],
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.50 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: Konjunktur.",
+          "Gefundene Nachrichten-Themen: Konjunktur, Gewinne/Analysten.",
           "Wichtigste gefundene Headlines: S&P 500 fällt um 0,84% auf 7.331,44 Punkte – dritter Verlusttag in Folge für die großen Indizes - CEO Economy | News von CNBC TV18 bei TradingView,2026-12-30 — cnbctv:3c7681c72094b:0 - TradingView."
         ],
         "headlines": [
@@ -1260,10 +1261,10 @@
             "published": "25.12., 16:26"
           },
           {
-            "title": "S&P 500 steigt um 0,71% auf 7.430,93 Punkte – Nasdaq und Dow setzen Gewinnserie fort - CEO Economy",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLSFJHYzU4Qnc0X1ZROXRfenlzZkV2Ry1oZ1V4a09TM2NUZ3AyVmNNQlJ0Y2Vka0JrNlNxSlh6SlVwUVdpdTBkS01hejNqTHFoSlhLSnhDRDhvTVVNdExxQmVEXzZLbkk4OW9fT3VJNA?oc=5",
-            "source": "CEO Economy",
-            "published": "24.12., 23:30"
+            "title": "Ausblick auf den US-amerikanischen Aktienmarkt: Gewinner und Verlierer im 3. Quartal - Morningstar",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYjhoZGk0NTU1MEk2WUdGZlU1cWs3U2FldVhHUVBoYVdacFZrcjhzQnZ2bkFibTJWSkhXSUN2T0VoWUhKcnB1LU9SUzBjYWxjdzlrSURfdDNqcU1jbk5DQXYwVC16Vm9iQXdBZHhMV29VVUw2aU1jcWlyR1Z0Vk1Ya09URmxwdktMc1hQOEZEY0NSR2JNSXhTWnpBMGJwZDBRNGZtSFlib1FWU0xBUy02azBoRzFrQmJlRkFZY1hn?oc=5",
+            "source": "Morningstar",
+            "published": "07.07., 09:00"
           }
         ]
       }
@@ -1650,40 +1651,41 @@
       ],
       "explanation": {
         "direction": "gefallen",
-        "confidence": "niedrig",
-        "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
+        "confidence": "mittel",
+        "summary": "Plausibler Nachrichtenbezug: Der Kurs ist gefallen und die gefundenen Schlagzeilen enthalten überwiegend belastend wirkende Formulierungen. Die Quellen passen damit zur Richtung, beweisen aber keine Kausalität.",
         "themes": [
-          "KI/Tech"
+          "KI/Tech",
+          "Regulierung"
         ],
         "bullets": [
           "Der Kurs ist leicht gefallen: -0.28 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: KI/Tech.",
-          "Wichtigste gefundene Headlines: Amazon, Alphabet oder Microsoft: Welche Cloud-Aktie ist 2027 die beste Wahl? - aktien.news | Alphabet: Hacker kopieren Gemini Code aus Google-Testumgebung und werfen Fragen zur Cloud-Sicherheit auf - BörsenNEWS.de."
+          "Gefundene Nachrichten-Themen: KI/Tech, Regulierung.",
+          "Wichtigste gefundene Headlines: KI-Hack bei Google könnte ein GAU sein - FAZ | Deutsche Börse Group case study - Google Cloud."
         ],
         "headlines": [
           {
-            "title": "Amazon, Alphabet oder Microsoft: Welche Cloud-Aktie ist 2027 die beste Wahl? - aktien.news",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY0M1dDBZcjBNRC1xV1YyWWJlVHdDOVV4RlZkVDJNSUZhak96MEx4Nm5aSS0wTjUtQS05cVdJZjVHZThkN2JsOFFBaXZ4V044aVJVc0hweTZkNmFudkhBMGFNUWF6QVB1S3Z5QWlSbWsySGNINXFWSXZUY2VVNFRfV3daZDFLU0dybjJPcnhjd0NWUkFMY2Z3S1pIZnd1UQ?oc=5",
-            "source": "aktien.news",
-            "published": "01.01., 07:06"
+            "title": "KI-Hack bei Google könnte ein GAU sein - FAZ",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMEdDWXlUQVBHbXRrekI2NXdWa01TQ21kN1FyVld5RTJOMzJzci0tVE8wZy1MdS1TWThrOUl0ZkE1NFNuamRzUWg3U3UzdHdoSDY4eGYtd25nTmR5eWMxTTd1T3dIOGJROVhWRTNPOU9RRzFqb3hTRmROZVdaQ1h1aG5UNWZzTTJ3S2lTYW9abXZTc1FObWVnN3pDdTBBTHNRUTZya3diNnpHdFN1WlFzeFJ0djR5TlV6UTlfRExMcVk?oc=5",
+            "source": "FAZ",
+            "published": "01.01., 18:45"
           },
           {
-            "title": "Alphabet: Hacker kopieren Gemini Code aus Google-Testumgebung und werfen Fragen zur Cloud-Sicherheit auf - BörsenNEWS.de",
-            "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdXlUeWhlU0tIUTZBVWFfM0FmaGdWbUgyM0h2UVdWd2lONHZObVpkLXNXNlh4enBCSEpPX09WOXdXaVlfN1BMTGhfMVNmdUdNaFBZRmpWOWhsU1U2WDN2Mi1zbnQ3N1NVSE5VbE4ycmwyQ1pycjJMTWRwVW1TTURCN2ZGMmJZWUNRV0piUU1sZEdXVnJ5cXp3TnZoR3Z1QWpGTUI3Z0x5bU1HMDFjeTZaV1FZNkhNV280WjdWbXRTdzB6TThLaVAyaDVhdElxcjhHVVUzenZyd0I0RkNlYTRLWjNUbTViTUdMNnBFVHBoMzZISVBKMUtRSTFxV19CekpT?oc=5",
-            "source": "BörsenNEWS.de",
-            "published": "29.12., 15:15"
+            "title": "Deutsche Börse Group case study - Google Cloud",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxN083LTMyTnZCQjFTVEx4Y05iMXA3dUI0SzZhNGFrM0hzSDlKM1BpY1BsWGpOT1ZjaHlNdWVDZVZxcEdFZ2NxXzNiQ2ZpWkI4RVVZb1EzMThVU0h4S0wxWTBVbmN4cEwtQ2xFZ3FHdw?oc=5",
+            "source": "Google Cloud",
+            "published": "01.01., 05:18"
           },
           {
-            "title": "Google Cloud und Salesforce präsentieren Geminiforce: Informieren, verkaufen, nachbereiten ohne App-Wechsel - Report Verlag",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOFIzNURNa0F2ZlNwMVFSWGlidXVrSVNtNmZvYnJBd1U4T1BYdzMxUW5WaWQtcmFXWkFQc201T29Pd3Jmc2VKNUJNSjVCZnlzOFJybzVlRnJ1eUt2MXV1Y1dCV3ZzdHBtZ3hrMGJ4VTdsZlJYZUoxMGVpVi1pM01nZG5qaFhYQWFVTTU4V0NwdDV2Y1VidjI2RU9BVFRIb1o5VGFVQUY2ZEJvaGIwZnJlNHFEWWV3TWFxX0J6eHVweVZ1c0h4LVpMcC1SV2_SAdsBQVVfeXFMT2d4NVhZTWRjUk1WQ3E0OWdXdi1sTHFrRW02eU1WSDZndi1JR3JXMENoaU5LTnB5b0x3dWJUckRKbnR6aHVUdU1aTzEwSHh1X0xKZjFGZ3AwR1ZMaFAzaGRYRmlyUjlTcVNNV0Y4R3ZWVXFpZlRqZTRoZTZFSHJlMlQ1NGJRNE…",
-            "source": "Report Verlag",
-            "published": "10.12., 09:00"
+            "title": "Google-KI gehackt: Vorfall löst Sicherheitsbedenken aus - ORF",
+            "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE00UXY2QUJ0czg5R0xPbjh4cEJQMXRTa1ktWDBRWTV4VlMyYklSOGt1aXBXN1ZDa1FXVVN2WEVrb1NhLXZGM0E?oc=5",
+            "source": "ORF",
+            "published": "30.12., 21:04"
           },
           {
-            "title": "AI Boost Bites von Google, der Leitfaden zu 41 Gemini-Lektionen - Pasquale Pillitteri",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObUctVW5kVl9sS0MxY1U4YURJQWtXVkVjcEw4N2JRN3ZVWERzdkpGWHh0ODg0YjB5SzVLWV96c1J5LWUyRmlOWUQ3eTZYZm5SZVlYZ3VweWhWcTVTazQzNFJnakVlOGRzazBmNlFEaEtJY2JtMjljV2huRHNiSURhZWFYb1BsYmMxSHNpQlpjamZyaVE?oc=5",
-            "source": "Pasquale Pillitteri",
-            "published": "30.12., 22:42"
+            "title": "Redwood AI Aktie: Packetlabs hat den Angriff geprobt! - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0ZVcC1JVXhmLUU2dTU3bTBGMUtYc1BNX2ZTNHhWWmVuWTNpR1pRMVM0ZmhLdzdnb2J0dVdRYl9HaVNhcE96a09oWGRHWDVfN1RJZ3hrZm1FbFU0ZFlRX3VnN0hVMDhRUlQ0ZTJtUDQ1VGQ3Y1phREZPdHdKYlh0QzZyMVRCMWhxX0gyNGxuWXdOc1pmanVPaWc5SlNSMTZxQ3dCRzhn?oc=5",
+            "source": "Börse Express",
+            "published": "01.01., 18:38"
           }
         ]
       }
@@ -2073,25 +2075,27 @@
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
-          "Zinsen/Fed"
+          "Zinsen/Fed",
+          "Inflation",
+          "Geopolitik/Sicherheit"
         ],
         "bullets": [
           "Der Kurs ist deutlich gestiegen: +1.79 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: Zinsen/Fed.",
-          "Wichtigste gefundene Headlines: Wie es mit dem Goldpreis 2027 weitergehen wird - Kurier | Gold: Fed-Protokoll zeigt Kurs auf höhere Zinsen - Börse Express."
+          "Gefundene Nachrichten-Themen: Zinsen/Fed, Inflation, Geopolitik/Sicherheit.",
+          "Wichtigste gefundene Headlines: Gold: Iran-Krieg heizt die Inflation an - Börse Express | Wie es mit dem Goldpreis 2027 weitergehen wird - Kurier."
         ],
         "headlines": [
+          {
+            "title": "Gold: Iran-Krieg heizt die Inflation an - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZnc1YUd1ck5HSmtMaE9KTlR1T0ZJZ1ZBb2tQMld4YWZiZFZXNi1yMW5VS3ZXaVlUV3NoaE9TcGJOSXZsQXZDVUVLaGd0dHNKc29IYVdSTTVSbkZ0QW1RbVIwWnhGMk9TX0tDcmZEZGNycTdqLVdCMXZwc3dOcG1rWmVoOTlYMk03VW15NUc5WWotRWIw?oc=5",
+            "source": "Börse Express",
+            "published": "01.01., 21:53"
+          },
           {
             "title": "Wie es mit dem Goldpreis 2027 weitergehen wird - Kurier",
             "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd0oyX1dlU2RkTjgxNndfcG9ieWh5ZThsQXE3WTFfWDJMcVExTnhaZU5aVlI5aURYa0hUOFo4NHVzMTczaDlpQkdBV1FZTjB2REQ5N1RxbXFHQ1BqaEtDZ1A0YjVHTlZTU3VPbHJMZ0lKOE9LaERlZEltVU1sSkNiVFVaSkdoYUlranVCb1l0NTAyRUpk?oc=5",
             "source": "Kurier",
             "published": "01.01., 05:30"
-          },
-          {
-            "title": "Gold: Fed-Protokoll zeigt Kurs auf höhere Zinsen - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT1ltM21hSTQ1N2padWNlVkV3RmxjV0E3RF8tN0x1QnJXZy1lTy0tUnBpT3p6N3VTblY0VEMtcDVMdXdkZERXUGxoSVFNQ2Fnc1lCN0VnYWdnUHNHb05sNV9WcHhKWUFYbUVPb3cwQU12ZGU4ZE8wem9JbHhoMjNPUGdfWGpTaloxSGJpVWRtWm56SGpsQ0tOTzdRcWpPdnlpeGc?oc=5",
-            "source": "Börse Express",
-            "published": "31.12., 20:19"
           },
           {
             "title": "Gold und Silber: Seltenes Signal macht Hoffnung, doch die Fed bremst - Finanzen.net",
