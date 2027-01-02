@@ -1,8 +1,8 @@
 {
   "is_sample": false,
   "source": "Yahoo Finance Kursdaten + Google News RSS Kontext",
-  "generated_at_utc": "2027-01-01T21:56:53+00:00",
-  "generated_at_vienna": "01.01.2027, 22:56 Uhr",
+  "generated_at_utc": "2027-01-02T11:04:32+00:00",
+  "generated_at_vienna": "02.01.2027, 12:04 Uhr",
   "market_mood_internal": "risk-on",
   "assets": [
     {
@@ -395,21 +395,9 @@
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.55 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: China/EM.",
-          "Wichtigste gefundene Headlines: Leverage Shares 5x Long Nasdaq 100 ETP Securities | XS2399364152 | A3GWCW - extraETF | Nasdaq Emerging Markets Banks Large Mid Cap Index [Index] Charts | Jahresverlauf | Tageschart - boerse.de."
+          "Wichtigste gefundene Headlines: Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net | Nasdaq Emerging Markets Travel and Leisure Large Mid CapIndex [Index] - boerse.de."
         ],
         "headlines": [
-          {
-            "title": "Leverage Shares 5x Long Nasdaq 100 ETP Securities | XS2399364152 | A3GWCW - extraETF",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TSDQ1OFFTODRpTGl3eEFfY3YwcmF4aXZWZVFaV3hHMzZtbGtObVoxcFNQaXdqTEZ6ZjBsWERiWE9fcnpHYUhFV05rQW1oVmd4MGoySWh3bDFaTlBY?oc=5",
-            "source": "extraETF",
-            "published": "30.12., 09:00"
-          },
-          {
-            "title": "Nasdaq Emerging Markets Banks Large Mid Cap Index [Index] Charts | Jahresverlauf | Tageschart - boerse.de",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdnl6T0diSnIwYkZKMmk0NTZjYWZ6b21FVG1iLWRyREdKV3hSZ1I0Y0M4cGZNSjVmSzRiMWFYZUlHaVJiU1p0bm1XRjhCOXBfdjlUOWc4WUJ5cHE4b1FjeHpIeW9tRldNRFVDdW0zSF9NaDdxdm1Ub3UtZlo4YXBzTURqMXRYY2s3MTJGd1FRSWZ0cUN4X1NGRmVaOGNGdw?oc=5",
-            "source": "boerse.de",
-            "published": "01.01., 08:19"
-          },
           {
             "title": "Leverage Shares -5x Short Nasdaq 100 ETP Securities - Finanzen.net",
             "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYXF1d3d4Z1NkcjFtSUo5cmNqNldPcENHYmtwb1BUR1VqX2EtVDdvZmctMm4yY0xUSUZZazNRMWR4NHk3MGIyQ1FjaGwtd2Q3QkxjS3gxeDY2M2hFYWtBcVFXdG9fNF9pdHVsd2FKUkwzUHZ1STAwcFNVbHB4VGNZYkRoa2hXa0NJVW0xTnRFVVlxT3d0TVE0?oc=5",
@@ -417,10 +405,22 @@
             "published": "29.12., 00:00"
           },
           {
+            "title": "Nasdaq Emerging Markets Travel and Leisure Large Mid CapIndex [Index] - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSDExZ29jb2o0TVJUbVNjYTZaVUp4ZDcxb2VQNEdaV2tNNHdRWlJteHNnUVdxSjVBSmhUM3E3dGJjcFI3RFlxTk9LT1ljbmRZZlVoZUpSOVhVeFc0OHdqME1Ndl9CVFJtdmxhWDlURUZhRFZtSF9xUHNQeENybTgxbWJuTlRwOWIxdkdNdHFlT3hHUlFXb3kwMlJfODhMQk9VaFJhYXJvOTgwdWc2c2ZlODR3a2VIQQ?oc=5",
+            "source": "boerse.de",
+            "published": "01.01., 07:39"
+          },
+          {
             "title": "Nasdaq Emerging Markets Travel and Leisure NTR Index [Index] - boerse.de",
             "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSW5pVmVSUUFXdnh6RlVILVItd1pSellPN09mZkVqMktXdTNWWGZUVlhxSVZQQUU4ZVlWSHR4RGUwZmg5Y0gtdExselROVVEweTBsWHQ5VFZ5cFdhanM4Q2oxQ2JNd0lBQlRGaFMtRzRaVzhXdk9vOGhVWHpFT0c5anFQQlBVcHhQRFV1cjJ1RXdVSXpxU1RzbVRWSlpITFJ5VV9wS0p2SktyTjFk?oc=5",
             "source": "boerse.de",
             "published": "01.01., 12:41"
+          },
+          {
+            "title": "Nasdaq Emerging Markets Consumer Staples Large Mid Cap Index [Index] - boerse.de",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVXlTWGNTT3JQUy1tWFhYdHhfd1p3XzRCUUxDUF9yS29QYzEzWjRJSHVDVm1reWkzYmR4LTZKMU1CbVRhdFZ1OVRLa2ZiYVI3b01vWW9WSnhmVnpNRV81MEVmMFIzM1JOLU1OTUlrSnluWkFNd1AwZmVKbGhmRHc5X1doN1Y0Y016NVdhaVgtajZ2dng5N3dNbUd2dUtPUnYzYmhCa0lCRGhWemhWRVF3Z1lHQkc?oc=5",
+            "source": "boerse.de",
+            "published": "01.01., 04:20"
           }
         ]
       }
@@ -807,17 +807,17 @@
       ],
       "explanation": {
         "direction": "gestiegen",
-        "confidence": "mittel",
-        "summary": "Plausibler Nachrichtenbezug: Der Kurs ist gestiegen und die gefundenen Schlagzeilen enthalten überwiegend positiv wirkende Formulierungen. Die Quellen passen damit zur Richtung, beweisen aber keine Kausalität.",
+        "confidence": "niedrig",
+        "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
           "Zinsen/Fed",
           "US-Dollar",
-          "KI/Tech",
-          "Konjunktur"
+          "China/EM",
+          "Geopolitik/Sicherheit"
         ],
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.68 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, KI/Tech, Konjunktur.",
+          "Gefundene Nachrichten-Themen: Zinsen/Fed, US-Dollar, China/EM, Geopolitik/Sicherheit.",
           "Wichtigste gefundene Headlines: BL Bond Emerging Markets Dollar (LU2469037274) — Kurs, Performance & Daten - FONDS professionell Österreich | BL - BOND EMERGING MARKETS DOLLAR B FONDS aktueller Kurs | A3EE6Q | LU2469037274 - Finanzen.net."
         ],
         "headlines": [
@@ -840,10 +840,10 @@
             "published": "06.12., 09:00"
           },
           {
-            "title": "William Blair Investment Managers Webinar: Emerging Markets—The New Engine of Global Growth - e-fundresearch.com",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLWJaXzdNWlRVejg0MlpfY3ZpenRIMDZKMFgxRjloM3k3dEZTMFpCTjB3TGdLVW1VZVN0RjBSYlV2YjlPVjJneU91YXB6S2Z1d1M4azdiSmoyVzhjZzBIUmdYZ0s0eTdXQ2p2aFNxRDZWdlBLR1pkTkd0SDlVNWJvUk1HaFB1bVRPeTBTT0F6UFhuRVE?oc=5",
-            "source": "e-fundresearch.com",
-            "published": "09.06., 08:33"
+            "title": "Klimafinanzierung: Emerging Markets brauchen mehr Kapital - Börsianer",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdmd5OE92Sl90MHNjVjNTMUxqSE5VYzdrLWNXdG9jVGZSSk9YSGZZMXcwUlNkV1poaUZfa2FRVFVTZEpGNVBuNGFGUUFaV3l5WlkyeXBFQ3MyTWIyWTVsXzFVNlR6cVYzV2pFeWZYMEVhTUswb0d2ZFNHV3Fud1hoQWk2M1M?oc=5",
+            "source": "Börsianer",
+            "published": "13.08., 07:28"
           }
         ]
       }
@@ -1230,23 +1230,23 @@
       ],
       "explanation": {
         "direction": "gestiegen",
-        "confidence": "niedrig",
-        "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
+        "confidence": "mittel",
+        "summary": "Plausibler Nachrichtenbezug: Der Kurs ist gestiegen und die gefundenen Schlagzeilen enthalten überwiegend positiv wirkende Formulierungen. Die Quellen passen damit zur Richtung, beweisen aber keine Kausalität.",
         "themes": [
-          "Konjunktur",
-          "Gewinne/Analysten"
+          "Zinsen/Fed",
+          "Konjunktur"
         ],
         "bullets": [
           "Der Kurs ist spürbar gestiegen: +0.50 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: Konjunktur, Gewinne/Analysten.",
-          "Wichtigste gefundene Headlines: S&P 500 fällt um 0,84% auf 7.331,44 Punkte – dritter Verlusttag in Folge für die großen Indizes - CEO Economy | News von CNBC TV18 bei TradingView,2026-12-30 — cnbctv:3c7681c72094b:0 - TradingView."
+          "Gefundene Nachrichten-Themen: Zinsen/Fed, Konjunktur.",
+          "Wichtigste gefundene Headlines: ETF-Portfolio – die besten Musterportfolios und ETF-Strategien - Finanzen.net | News von CNBC TV18 bei TradingView,2026-12-30 — cnbctv:3c7681c72094b:0 - TradingView."
         ],
         "headlines": [
           {
-            "title": "S&P 500 fällt um 0,84% auf 7.331,44 Punkte – dritter Verlusttag in Folge für die großen Indizes - CEO Economy",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nak1YLW5HVVFUMmRjQTlueVZ4VTVwaTZET1FsMXBBR1dWMmdzRm5DX0Vhb3dMdU1rLTloaTA2dm9qS3FoOUFnVWF6WU81anBGbEFVMEJMLTgtalBwUzY3VmI3aEtUNFFtMERSMTNJVQ?oc=5",
-            "source": "CEO Economy",
-            "published": "30.12., 23:30"
+            "title": "ETF-Portfolio – die besten Musterportfolios und ETF-Strategien - Finanzen.net",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzbmFxUlNtQ2wyOTBPRk5raDBsUDNYZ0dqWTk0dkQxWU5KV0VfWDB5TS1ValNJTUY3OGFMcGtEVWM4NXRMZ0Y1eE9QcG1BT0dtYmZyTDFtTGFVdTY4a2tYSWlMUE5UQ1p3Uk9OcExIbmZHTW9hYWw2Wm9n?oc=5",
+            "source": "Finanzen.net",
+            "published": "30.12., 13:56"
           },
           {
             "title": "News von CNBC TV18 bei TradingView,2026-12-30 — cnbctv:3c7681c72094b:0 - TradingView",
@@ -1261,10 +1261,10 @@
             "published": "25.12., 16:26"
           },
           {
-            "title": "Ausblick auf den US-amerikanischen Aktienmarkt: Gewinner und Verlierer im 3. Quartal - Morningstar",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYjhoZGk0NTU1MEk2WUdGZlU1cWs3U2FldVhHUVBoYVdacFZrcjhzQnZ2bkFibTJWSkhXSUN2T0VoWUhKcnB1LU9SUzBjYWxjdzlrSURfdDNqcU1jbk5DQXYwVC16Vm9iQXdBZHhMV29VVUw2aU1jcWlyR1Z0Vk1Ya09URmxwdktMc1hQOEZEY0NSR2JNSXhTWnpBMGJwZDBRNGZtSFlib1FWU0xBUy02azBoRzFrQmJlRkFZY1hn?oc=5",
-            "source": "Morningstar",
-            "published": "07.07., 09:00"
+            "title": "S&P 500 steigt um 0,71% auf 7.430,93 Punkte – Nasdaq und Dow setzen Gewinnserie fort - CEO Economy",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLSFJHYzU4Qnc0X1ZROXRfenlzZkV2Ry1oZ1V4a09TM2NUZ3AyVmNNQlJ0Y2Vka0JrNlNxSlh6SlVwUVdpdTBkS01hejNqTHFoSlhLSnhDRDhvTVVNdExxQmVEXzZLbkk4OW9fT3VJNA?oc=5",
+            "source": "CEO Economy",
+            "published": "24.12., 23:30"
           }
         ]
       }
@@ -1660,9 +1660,15 @@
         "bullets": [
           "Der Kurs ist leicht gefallen: -0.28 % gegenüber dem vorherigen Schlusskurs.",
           "Gefundene Nachrichten-Themen: KI/Tech, Regulierung.",
-          "Wichtigste gefundene Headlines: KI-Hack bei Google könnte ein GAU sein - FAZ | Deutsche Börse Group case study - Google Cloud."
+          "Wichtigste gefundene Headlines: Google-KI gehackt: Vorfall löst Sicherheitsbedenken aus - ORF | KI-Hack bei Google könnte ein GAU sein - FAZ."
         ],
         "headlines": [
+          {
+            "title": "Google-KI gehackt: Vorfall löst Sicherheitsbedenken aus - ORF",
+            "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE00UXY2QUJ0czg5R0xPbjh4cEJQMXRTa1ktWDBRWTV4VlMyYklSOGt1aXBXN1ZDa1FXVVN2WEVrb1NhLXZGM0E?oc=5",
+            "source": "ORF",
+            "published": "30.12., 21:04"
+          },
           {
             "title": "KI-Hack bei Google könnte ein GAU sein - FAZ",
             "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMEdDWXlUQVBHbXRrekI2NXdWa01TQ21kN1FyVld5RTJOMzJzci0tVE8wZy1MdS1TWThrOUl0ZkE1NFNuamRzUWg3U3UzdHdoSDY4eGYtd25nTmR5eWMxTTd1T3dIOGJROVhWRTNPOU9RRzFqb3hTRmROZVdaQ1h1aG5UNWZzTTJ3S2lTYW9abXZTc1FObWVnN3pDdTBBTHNRUTZya3diNnpHdFN1WlFzeFJ0djR5TlV6UTlfRExMcVk?oc=5",
@@ -1676,16 +1682,10 @@
             "published": "01.01., 05:18"
           },
           {
-            "title": "Google-KI gehackt: Vorfall löst Sicherheitsbedenken aus - ORF",
-            "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE00UXY2QUJ0czg5R0xPbjh4cEJQMXRTa1ktWDBRWTV4VlMyYklSOGt1aXBXN1ZDa1FXVVN2WEVrb1NhLXZGM0E?oc=5",
-            "source": "ORF",
-            "published": "30.12., 21:04"
-          },
-          {
-            "title": "Redwood AI Aktie: Packetlabs hat den Angriff geprobt! - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0ZVcC1JVXhmLUU2dTU3bTBGMUtYc1BNX2ZTNHhWWmVuWTNpR1pRMVM0ZmhLdzdnb2J0dVdRYl9HaVNhcE96a09oWGRHWDVfN1RJZ3hrZm1FbFU0ZFlRX3VnN0hVMDhRUlQ0ZTJtUDQ1VGQ3Y1phREZPdHdKYlh0QzZyMVRCMWhxX0gyNGxuWXdOc1pmanVPaWc5SlNSMTZxQ3dCRzhn?oc=5",
-            "source": "Börse Express",
-            "published": "01.01., 18:38"
+            "title": "Cybersecurity stocks jump as FBI investigates Google AI model code theft - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHBwLWltTmwzWWZkUDRyVFNJYUhTWFNfbWlKWVNrdlp6a3d1TU5ZVl9DMmNjX3dXQWZqZ3lNTHdJVTZRUDJIQVV5emFfS25QUFhFRUFqaWw3R1VqeWx3NHBNWGVfLWhMSlh6R0sxZHViLWFtRFFHUFdSYzktbW1OblFlR0h2VGRQaldCYThmSXNEc1oxYnlpUXJ1UWI1NGNabGZTMWlPVTVZRWwzZU9BTTJVTWxvMGkyb3kyTUYtd3NKY0U4Qnp1MXFYZGJiLUxIR0x1NTRRVFVqMnJaLVhUYw?oc=5",
+            "source": "TradingView",
+            "published": "30.12., 15:07"
           }
         ]
       }
@@ -2075,21 +2075,19 @@
         "confidence": "niedrig",
         "summary": "Quellenlage dünn: Es wurden zwar aktuelle Schlagzeilen gefunden, sie erklären die heutige Kursrichtung aber nicht eindeutig. Deshalb wird hier keine harte Begründung behauptet.",
         "themes": [
-          "Zinsen/Fed",
-          "Inflation",
-          "Geopolitik/Sicherheit"
+          "Zinsen/Fed"
         ],
         "bullets": [
           "Der Kurs ist deutlich gestiegen: +1.79 % gegenüber dem vorherigen Schlusskurs.",
-          "Gefundene Nachrichten-Themen: Zinsen/Fed, Inflation, Geopolitik/Sicherheit.",
-          "Wichtigste gefundene Headlines: Gold: Iran-Krieg heizt die Inflation an - Börse Express | Wie es mit dem Goldpreis 2027 weitergehen wird - Kurier."
+          "Gefundene Nachrichten-Themen: Zinsen/Fed.",
+          "Wichtigste gefundene Headlines: Gold: USA und Israel schlagen im Iran wieder zu - Börse Express | Wie es mit dem Goldpreis 2027 weitergehen wird - Kurier."
         ],
         "headlines": [
           {
-            "title": "Gold: Iran-Krieg heizt die Inflation an - Börse Express",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZnc1YUd1ck5HSmtMaE9KTlR1T0ZJZ1ZBb2tQMld4YWZiZFZXNi1yMW5VS3ZXaVlUV3NoaE9TcGJOSXZsQXZDVUVLaGd0dHNKc29IYVdSTTVSbkZ0QW1RbVIwWnhGMk9TX0tDcmZEZGNycTdqLVdCMXZwc3dOcG1rWmVoOTlYMk03VW15NUc5WWotRWIw?oc=5",
+            "title": "Gold: USA und Israel schlagen im Iran wieder zu - Börse Express",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMVprSzNXX0lPSUltU3FQdDJyMWxpSWR4eVpsQm16dlM4dWtFQ2JoOTd0SGN4UHFiOXI5ZXU0VXNjbHJCclZIQmdyemZRUnFpRzIwMUFjZ2YtZ1hFWDVlVnN0bXFrTHA0cmM1dk9GOFhCRE5BMWtWX3Q1TVQ5Ri1QaWRTTFdJb2thNWpTVzBaUDBhSVA5bVZ6eDBFN19BNWc?oc=5",
             "source": "Börse Express",
-            "published": "01.01., 21:53"
+            "published": "02.01., 07:49"
           },
           {
             "title": "Wie es mit dem Goldpreis 2027 weitergehen wird - Kurier",
